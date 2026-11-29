@@ -30,7 +30,7 @@ export const MOVEMENTS: Movement[] = [
     works: ["Cueva de Altamira", "Cueva de Lascaux", "Venus de Willendorf"],
   },
   {
-    id: "rupestre", name: "Pintura rupestre", start: -40000, end: -10000, parent: "prehistorico", art: "cave",
+    id: "rupestre", name: "Pintura rupestre", start: -40000, end: -10000, parent: "prehistorico", art: "handprints",
     place: "Europa occidental, Indonesia, Sudamérica",
     desc: "Pinturas y grabados en paredes de cuevas y abrigos rocosos que aprovechan el relieve de la piedra para dar volumen.",
     traits: ["Bisontes, caballos, ciervos", "Manos en negativo", "Uso del relieve natural"],
@@ -80,7 +80,7 @@ export const MOVEMENTS: Movement[] = [
     works: ["Ánfora del Dípylon"],
   },
   {
-    id: "arcaico", name: "Periodo arcaico", start: -700, end: -480, parent: "griego", art: "greek",
+    id: "arcaico", name: "Periodo arcaico", start: -700, end: -480, parent: "griego", art: "kouros",
     place: "Grecia",
     desc: "Aparecen los kuroi y las korai, figuras rígidas de sonrisa arcaica, y la cerámica de figuras negras.",
     traits: ["Sonrisa arcaica", "Frontalidad heredada de Egipto"],
@@ -88,7 +88,7 @@ export const MOVEMENTS: Movement[] = [
     works: ["Kouros de Anavyssos", "Moscóforo"],
   },
   {
-    id: "clasico", name: "Periodo clásico", start: -480, end: -323, parent: "griego", art: "neoclassic",
+    id: "clasico", name: "Periodo clásico", start: -480, end: -323, parent: "griego", art: "frieze",
     place: "Atenas",
     desc: "Momento de equilibrio perfecto: el contrapposto, el canon y la Acrópolis de Pericles.",
     traits: ["Contrapposto", "Idealización serena"],
@@ -96,7 +96,7 @@ export const MOVEMENTS: Movement[] = [
     works: ["Doríforo", "Frisos del Partenón"],
   },
   {
-    id: "helenistico", name: "Periodo helenístico", start: -323, end: -31, parent: "griego", art: "baroqueStone",
+    id: "helenistico", name: "Periodo helenístico", start: -323, end: -31, parent: "griego", art: "hellenistic",
     place: "Mediterráneo oriental",
     desc: "Tras Alejandro Magno, la escultura gana dramatismo, movimiento y realismo emocional.",
     traits: ["Pathos y movimiento", "Composiciones complejas"],
@@ -122,7 +122,7 @@ export const MOVEMENTS: Movement[] = [
     works: ["Santa Sofía", "Mosaicos de San Vital", "Trinidad de Rubliov"],
   },
   {
-    id: "paleocristiano", name: "Arte paleocristiano", start: 200, end: 500, parent: "bizantino", art: "romanesque",
+    id: "paleocristiano", name: "Arte paleocristiano", start: 200, end: 500, parent: "bizantino", art: "catacomb",
     place: "Roma",
     desc: "Las primeras imágenes cristianas en catacumbas y basílicas, con símbolos como el pez, el crismón y el Buen Pastor.",
     traits: ["Simbolismo", "Planta basilical"],
@@ -138,7 +138,7 @@ export const MOVEMENTS: Movement[] = [
     works: ["Mezquita de Córdoba", "Alhambra", "Taj Mahal"],
   },
   {
-    id: "mudejar", name: "Arte mudéjar", start: 1100, end: 1600, parent: "islamico", art: "islamic",
+    id: "mudejar", name: "Arte mudéjar", start: 1100, end: 1600, parent: "islamico", art: "mudejar",
     place: "Península ibérica",
     desc: "Fusión de técnicas islámicas con edificios cristianos: ladrillo, yesería y techos de madera tallada.",
     traits: ["Ladrillo decorativo", "Artesonados"],
@@ -162,7 +162,7 @@ export const MOVEMENTS: Movement[] = [
     works: ["Notre-Dame de París", "Capilla Scrovegni", "Maestà de Duccio"],
   },
   {
-    id: "gotico_int", name: "Gótico internacional", start: 1375, end: 1425, parent: "gotico", art: "gothic",
+    id: "gotico_int", name: "Gótico internacional", start: 1375, end: 1425, parent: "gotico", art: "illumination",
     place: "Cortes europeas",
     desc: "Estilo cortesano elegante y detallista, rico en oro y miniaturas.",
     traits: ["Líneas curvas elegantes", "Riqueza decorativa"],
@@ -180,7 +180,7 @@ export const MOVEMENTS: Movement[] = [
 
   // ───────── EDAD MODERNA ─────────
   {
-    id: "renacimiento", name: "Renacimiento", start: 1400, end: 1600, parent: null, art: "perspective",
+    id: "renacimiento", name: "Renacimiento", start: 1400, end: 1600, parent: null, art: "vitruvian",
     place: "Florencia, Roma, Venecia",
     desc: "Recupera la Antigüedad y pone al ser humano en el centro. La perspectiva lineal, la anatomía y la proporción convierten la pintura en una ventana.",
     traits: ["Perspectiva lineal", "Humanismo", "Proporción y armonía"],
@@ -220,7 +220,7 @@ export const MOVEMENTS: Movement[] = [
     works: ["La Virgen del cuello largo", "El entierro del conde de Orgaz"],
   },
   {
-    id: "barroco", name: "Barroco", start: 1600, end: 1750, parent: null, art: "chiaroscuro",
+    id: "barroco", name: "Barroco", start: 1600, end: 1750, parent: null, art: "baroque",
     place: "Roma, España, Flandes, Países Bajos",
     desc: "Arte del drama y la emoción: luz violenta, movimiento y teatralidad al servicio de la Contrarreforma y las monarquías.",
     traits: ["Claroscuro", "Diagonales y movimiento", "Realismo intenso"],
@@ -244,7 +244,7 @@ export const MOVEMENTS: Movement[] = [
     works: ["La joven de la perla", "La lechera"],
   },
   {
-    id: "siglo_oro_es", name: "Siglo de Oro español", start: 1580, end: 1680, parent: "barroco", art: "chiaroscuro",
+    id: "siglo_oro_es", name: "Siglo de Oro español", start: 1580, end: 1680, parent: "barroco", art: "bodegon",
     place: "España",
     desc: "Pintura religiosa y cortesana de gran realismo y sobriedad.",
     traits: ["Sobriedad", "Religiosidad"],
@@ -278,7 +278,7 @@ export const MOVEMENTS: Movement[] = [
     works: ["La libertad guiando al pueblo", "El caminante sobre el mar de nubes", "La balsa de la Medusa"],
   },
   {
-    id: "prerrafaelitas", name: "Prerrafaelitas", start: 1848, end: 1900, parent: "romanticismo", art: "symbolism",
+    id: "prerrafaelitas", name: "Prerrafaelitas", start: 1848, end: 1900, parent: "romanticismo", art: "ophelia",
     place: "Inglaterra",
     desc: "Hermandad que vuelve al detalle y el color de antes de Rafael, con temas literarios y medievales.",
     traits: ["Colores brillantes", "Temas medievales"],
@@ -350,7 +350,7 @@ export const MOVEMENTS: Movement[] = [
     works: ["Casa Batlló", "Carteles de Mucha"],
   },
   {
-    id: "nabis", name: "Nabis", start: 1888, end: 1900, parent: "simbolismo", art: "fauve",
+    id: "nabis", name: "Nabis", start: 1888, end: 1900, parent: "simbolismo", art: "nabis",
     place: "París",
     desc: "Jóvenes pintores que siguen a Gauguin con colores planos y patrones decorativos.",
     traits: ["Color plano", "Decorativismo"],
@@ -376,7 +376,7 @@ export const MOVEMENTS: Movement[] = [
     works: ["Calle de Berlín", "El grito (precursor)"],
   },
   {
-    id: "die_brucke", name: "Die Brücke", start: 1905, end: 1913, parent: "expresionismo", art: "expression",
+    id: "die_brucke", name: "Die Brücke", start: 1905, end: 1913, parent: "expresionismo", art: "woodcut",
     place: "Dresde, Berlín",
     desc: "\"El puente\": formas angulosas, grabado en madera y la ciudad como escenario de alienación.",
     traits: ["Xilografía", "Formas angulosas"],
@@ -384,7 +384,7 @@ export const MOVEMENTS: Movement[] = [
     works: ["Calle de Berlín"],
   },
   {
-    id: "blaue_reiter", name: "Der Blaue Reiter", start: 1911, end: 1914, parent: "expresionismo", art: "abstract",
+    id: "blaue_reiter", name: "Der Blaue Reiter", start: 1911, end: 1914, parent: "expresionismo", art: "blaue",
     place: "Múnich",
     desc: "\"El jinete azul\": color espiritual y camino hacia la abstracción.",
     traits: ["Simbolismo del color", "Espiritualidad"],
@@ -400,7 +400,7 @@ export const MOVEMENTS: Movement[] = [
     works: ["Tríptico de la guerra"],
   },
   {
-    id: "cubismo", name: "Cubismo", start: 1907, end: 1922, parent: null, art: "cubism",
+    id: "cubismo", name: "Cubismo", start: 1907, end: 1922, parent: null, art: "cubismStill",
     place: "París",
     desc: "Rompe con la perspectiva renacentista: muestra los objetos desde varios puntos de vista a la vez, descompuestos en planos.",
     traits: ["Múltiples puntos de vista", "Geometrización", "Paleta reducida"],
@@ -440,7 +440,7 @@ export const MOVEMENTS: Movement[] = [
     works: ["Formas únicas de continuidad en el espacio", "Dinamismo de un perro con correa"],
   },
   {
-    id: "vorticismo", name: "Vorticismo", start: 1914, end: 1918, parent: "futurismo", art: "futurism",
+    id: "vorticismo", name: "Vorticismo", start: 1914, end: 1918, parent: "futurismo", art: "vortex",
     place: "Londres",
     desc: "Versión británica, angulosa y mecánica, del dinamismo futurista.",
     traits: ["Ángulos duros", "Energía mecánica"],
@@ -514,7 +514,7 @@ export const MOVEMENTS: Movement[] = [
 
   // ───────── POSGUERRA ─────────
   {
-    id: "exp_abstracto", name: "Expresionismo abstracto", start: 1943, end: 1965, parent: null, art: "drip",
+    id: "exp_abstracto", name: "Expresionismo abstracto", start: 1943, end: 1965, parent: null, art: "gesture",
     place: "Nueva York",
     desc: "Nueva York se vuelve el centro del arte: grandes lienzos donde el gesto o el campo de color son el tema.",
     traits: ["Gran formato", "Gesto y emoción", "Abstracción total"],
@@ -554,7 +554,7 @@ export const MOVEMENTS: Movement[] = [
     works: ["Latas de sopa Campbell", "Whaam!"],
   },
   {
-    id: "nuevo_realismo", name: "Nuevo realismo", start: 1960, end: 1970, parent: "pop_art", art: "collage",
+    id: "nuevo_realismo", name: "Nuevo realismo", start: 1960, end: 1970, parent: "pop_art", art: "klein",
     place: "París",
     desc: "Equivalente europeo: apropiación directa de objetos y carteles de la ciudad.",
     traits: ["Objetos reales", "Décollage"],
@@ -586,7 +586,7 @@ export const MOVEMENTS: Movement[] = [
     works: ["Una y tres sillas"],
   },
   {
-    id: "fluxus", name: "Fluxus", start: 1960, end: 1978, parent: "conceptual", art: "dada",
+    id: "fluxus", name: "Fluxus", start: 1960, end: 1978, parent: "conceptual", art: "fluxus",
     place: "Internacional",
     desc: "Red de artistas que mezcla música, humor y acciones cotidianas: heredero de Dadá.",
     traits: ["Eventos", "Humor"],
@@ -602,7 +602,7 @@ export const MOVEMENTS: Movement[] = [
     works: ["The Artist Is Present"],
   },
   {
-    id: "arte_povera", name: "Arte povera", start: 1967, end: 1972, parent: "conceptual", art: "informal",
+    id: "arte_povera", name: "Arte povera", start: 1967, end: 1972, parent: "conceptual", art: "povera",
     place: "Italia",
     desc: "\"Arte pobre\": materiales humildes y naturales contra el consumo.",
     traits: ["Materiales pobres", "Naturaleza"],
@@ -620,7 +620,7 @@ export const MOVEMENTS: Movement[] = [
     works: ["Shibboleth", "Infinity Mirror Rooms"],
   },
   {
-    id: "neoexpresionismo", name: "Neoexpresionismo", start: 1978, end: 1990, parent: "contemporaneo", art: "expression",
+    id: "neoexpresionismo", name: "Neoexpresionismo", start: 1978, end: 1990, parent: "contemporaneo", art: "neoexp",
     place: "Alemania, Italia, EE. UU.",
     desc: "Regreso de la pintura figurativa, cruda y emocional.",
     traits: ["Vuelta a la pintura", "Gesto violento"],

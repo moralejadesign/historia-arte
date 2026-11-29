@@ -1,7 +1,6 @@
 "use client";
 
 import { memo, useCallback, useEffect, useRef, useState, type MouseEvent } from "react";
-import { artSVG } from "@/lib/art";
 import {
   ERAS, LAYOUT, MAJOR_TICKS, TICKS, TOTAL_X, eraOf, fmtRange, fmtYear, yearToX, type Node,
 } from "@/lib/timeline";
@@ -9,6 +8,7 @@ import { createEngine, type Engine } from "./engine";
 
 const { byId, principals, secondaries, links } = LAYOUT;
 const SITE_TITLE = "Historia del Arte";
+const artSrc = (id: string) => `/art/${id}.svg`;
 const pathFor = (id: string | null) => (id ? `/corriente/${id}` : "/");
 const idFromPath = (p: string) => {
   const m = p.match(/^\/corriente\/([^/]+)/);
@@ -56,7 +56,7 @@ const Canvas = memo(function Canvas() {
             if (e.detail === 0) window.dispatchEvent(new CustomEvent("timeline:open", { detail: m.id }));
           }}
         >
-          <span className="frame" dangerouslySetInnerHTML={{ __html: artSVG(m) }} />
+          <span className="frame"><img src={artSrc(m.id)} alt="" width={300} height={200} decoding="async" draggable={false} /></span>
           <span className="cap">
             <span className="cap-meta">
               {m.parent ? (
@@ -142,7 +142,7 @@ function Panel({ id, onGo, onClose }: { id: string | null; onGo: (id: string) =>
             <div className="p-bar" title="Posición en la línea de tiempo">
               <i style={{ left: `${(s0 * 100).toFixed(2)}%`, width: `${((s1 - s0) * 100).toFixed(2)}%` }} />
             </div>
-            <div className="p-art" dangerouslySetInnerHTML={{ __html: artSVG(m, "p") }} />
+            <div className="p-art"><img src={artSrc(m.id)} alt={`Composición que evoca ${m.name}`} width={300} height={200} /></div>
             <p className="p-desc">{m.desc}</p>
             {m.parent && (
               <div className="p-sec">

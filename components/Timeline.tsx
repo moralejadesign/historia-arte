@@ -8,7 +8,7 @@ import { createEngine, type Engine } from "./engine";
 
 const { byId, principals, secondaries, links } = LAYOUT;
 const SITE_TITLE = "Historia del Arte";
-const artSrc = (id: string) => `/art/${id}.svg`;
+const artSrc = (id: string, animated = false) => `/art/${id}${animated ? ".anim" : ""}.svg`;
 const pathFor = (id: string | null) => (id ? `/corriente/${id}` : "/");
 const idFromPath = (p: string) => {
   const m = p.match(/^\/corriente\/([^/]+)/);
@@ -56,7 +56,9 @@ const Canvas = memo(function Canvas() {
             if (e.detail === 0) window.dispatchEvent(new CustomEvent("timeline:open", { detail: m.id }));
           }}
         >
-          <span className="frame"><img src={artSrc(m.id)} alt="" width={300} height={200} decoding="async" draggable={false} /></span>
+          <span className="frame">
+            <span className="pic"><img src={artSrc(m.id)} alt="" width={300} height={200} decoding="async" draggable={false} /></span>
+          </span>
           <span className="cap">
             <span className="cap-meta">
               {m.parent ? (
@@ -121,9 +123,15 @@ function go(e: MouseEvent, id: string, onGo: (id: string) => void) {
 function Panel({ id, onGo, onClose }: { id: string | null; onGo: (id: string) => void; onClose: () => void }) {
   const bodyRef = useRef<HTMLDivElement>(null);
   const [shown, setShown] = useState(id);
-  if (id && id !== shown) setShown(id); // conserva el contenido durante la animación de cierre
+  const [prev, setPrev] = useState<string | null>(null);
+  if (id && id !== shown) { // conserva el contenido durante la animación de cierre
+    setPrev(shown);
+    setShown(id);
+  }
   useEffect(() => { bodyRef.current?.scrollTo(0, 0); }, [id]);
   const m = shown ? byId[shown] : null;
+  // El barrido de la imagen sigue el sentido del tiempo: hacia adelante entra desde la izquierda.
+  const dir = m && prev ? (m.start >= byId[prev].start ? "fwd" : "rev") : "";
   const s0 = m ? yearToX(m.start) / TOTAL_X : 0, s1 = m ? yearToX(m.end) / TOTAL_X : 0;
 
   return (
@@ -142,7 +150,14 @@ function Panel({ id, onGo, onClose }: { id: string | null; onGo: (id: string) =>
             <div className="p-bar" title="Posición en la línea de tiempo">
               <i style={{ left: `${(s0 * 100).toFixed(2)}%`, width: `${((s1 - s0) * 100).toFixed(2)}%` }} />
             </div>
-            <div className="p-art"><img src={artSrc(m.id)} alt={`Composición que evoca ${m.name}`} width={300} height={200} /></div>
+            <div className="p-art">
+              <div className="p-pic">
+                {prev && prev !== m.id && (
+                  <img key={`out-${prev}`} className="out" src={artSrc(prev, true)} alt="" width={300} height={200} onAnimationEnd={() => setPrev(null)} />
+                )}
+                <img key={m.id} className={dir ? `in ${dir}` : ""} src={artSrc(m.id, true)} alt={`Composición que evoca ${m.name}`} width={300} height={200} />
+              </div>
+            </div>
             <p className="p-desc">{m.desc}</p>
             {m.parent && (
               <div className="p-sec">

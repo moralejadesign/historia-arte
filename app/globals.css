@@ -71,7 +71,16 @@ a { color: inherit; text-decoration: none; }
 .links { position: absolute; left: 0; top: 0; width: 1px; height: 1px; overflow: visible; pointer-events: none; }
 .links path { fill: none; stroke: #2a2a28; stroke-width: 1; stroke-dasharray: 3 4; transition: stroke 0.3s, opacity 0.3s; }
 .links path.rel { stroke: var(--accent); stroke-dasharray: none; stroke-width: 1.4; }
-.world.focus .links path:not(.rel) { opacity: 0.25; }
+.world.focus .links path:not(.rel):not(.pulse) { opacity: 0.25; }
+/* Pulso de linaje: un destello recorre la conexión en la dirección del salto */
+.links path.pulse {
+  stroke: #a9bfff; stroke-width: 2.6; stroke-linecap: round; stroke-dasharray: 90 2000;
+  filter: drop-shadow(0 0 5px var(--accent)) drop-shadow(0 0 2px #fff);
+}
+.links path.pulse.fwd { animation: pulseFwd 1.15s cubic-bezier(0.5, 0, 0.3, 1) both; }
+.links path.pulse.rev { animation: pulseRev 1.15s cubic-bezier(0.5, 0, 0.3, 1) both; }
+@keyframes pulseFwd { from { stroke-dashoffset: 90; } to { stroke-dashoffset: -1000; } }
+@keyframes pulseRev { from { stroke-dashoffset: -1000; } to { stroke-dashoffset: 90; } }
 
 /* Era markers */
 .era-layer { position: fixed; left: 0; top: 56px; bottom: 42px; width: 0; pointer-events: none; will-change: transform; }
@@ -106,13 +115,33 @@ a { color: inherit; text-decoration: none; }
   opacity: 0; animation: cardIn 0.9s var(--ease) forwards;
 }
 @keyframes cardIn { from { opacity: 0; translate: 0 18px; } to { opacity: 1; translate: 0 0; } }
+/* Marco con inclinación 3D hacia el cursor; la imagen se desplaza en sentido contrario (parallax) */
 .card .frame {
-  display: block; padding: 10px; background: var(--mat);
-  transition: transform 0.5s var(--ease), box-shadow 0.5s var(--ease);
+  position: relative; display: block; padding: 10px; background: var(--mat);
+  transform: perspective(800px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition: transform 0.6s var(--ease), box-shadow 0.6s var(--ease);
 }
 .card.sec .frame { padding: 6px; background: #161615; outline: 1px solid #2a2a28; }
-.card .frame img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; }
-.card:hover .frame { transform: translateY(-4px) scale(1.035); box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6); }
+.card .pic { position: relative; display: block; overflow: hidden; aspect-ratio: 3 / 2; }
+.card .pic img {
+  display: block; width: 100%; height: 100%;
+  transform: translate(var(--px, 0px), var(--py, 0px)) scale(var(--zoom, 1));
+  transition: transform 0.6s var(--ease);
+}
+.card .pic img.anim { position: absolute; inset: 0; opacity: 0; transition: transform 0.6s var(--ease), opacity 0.4s var(--ease); }
+.card .pic img.anim.on { opacity: 1; }
+.card .frame::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0;
+  background: radial-gradient(circle at var(--gx, 50%) var(--gy, 50%), rgba(255, 255, 255, 0.28), transparent 55%);
+  mix-blend-mode: soft-light; transition: opacity 0.4s var(--ease);
+}
+.card:hover .frame {
+  transform: perspective(800px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-4px) scale(1.035);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+  transition-duration: 0.18s, 0.6s;
+}
+.card:hover .pic img { --zoom: 1.08; transition-duration: 0.18s, 0.4s; }
+.card:hover .frame::after { opacity: 1; }
 .card .cap { display: block; margin-top: 10px; }
 .card .cap-meta {
   display: flex; gap: 8px; align-items: center;
@@ -184,7 +213,15 @@ a { color: inherit; text-decoration: none; }
 .p-dates { font-family: var(--mono); font-size: 13px; color: var(--fg); letter-spacing: 0.04em; }
 .p-place { font-size: 13px; color: var(--muted); margin-top: 4px; }
 .p-art { margin: 22px 0; padding: 10px; background: var(--mat); }
-.p-art img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; }
+.p-pic { position: relative; overflow: hidden; aspect-ratio: 3 / 2; }
+.p-pic img { display: block; width: 100%; height: 100%; }
+.p-pic img.out { position: absolute; inset: 0; animation: picOut 0.7s var(--ease) forwards; }
+.p-pic img.in { position: relative; z-index: 1; }
+.p-pic img.in.fwd { animation: wipeFwd 0.8s var(--ease) both; }
+.p-pic img.in.rev { animation: wipeRev 0.8s var(--ease) both; }
+@keyframes wipeFwd { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes wipeRev { from { clip-path: inset(0 0 0 100%); } to { clip-path: inset(0 0 0 0); } }
+@keyframes picOut { to { transform: scale(1.08); filter: blur(3px) brightness(0.7); } }
 .p-desc { font-size: 16px; line-height: 1.55; color: #d6d6d2; }
 .p-sec { margin-top: 26px; }
 .p-sec h3 { font-family: var(--mono); font-size: 11px; font-weight: 400; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; }

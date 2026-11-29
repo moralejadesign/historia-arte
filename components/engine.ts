@@ -69,8 +69,28 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
       linkEls.get(f)?.classList.add("rel");
     });
   }
+  // ───────── Pulso de linaje: una luz recorre la conexión entre madre y derivada ─────────
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function pulse(childId: string, dir: "fwd" | "rev", delay = 0) {
+    const base = linkEls.get(childId);
+    if (!base || reduced) return;
+    const p = base.cloneNode() as SVGPathElement;
+    p.setAttribute("class", `pulse ${dir}`);
+    p.setAttribute("pathLength", "1000");
+    p.style.animationDelay = `${delay}ms`;
+    p.addEventListener("animationend", () => p.remove(), { once: true });
+    base.parentNode!.appendChild(p);
+  }
+  function lineage(from: string, to: string) {
+    const a = LAYOUT.byId[from], b = LAYOUT.byId[to];
+    if (b.parent === a.id) pulse(b.id, "fwd");
+    else if (a.parent === b.id) pulse(a.id, "rev");
+    else if (a.parent && a.parent === b.parent) { pulse(a.id, "rev"); pulse(b.id, "fwd", 650); }
+  }
+
   function setActive(id: string | null, { instant = false } = {}) {
     if (activeId) cards.get(activeId)?.classList.remove("active");
+    if (activeId && id && activeId !== id) lineage(activeId, id);
     activeId = id;
     setFocus(id);
     if (!id) return;
@@ -186,14 +206,62 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
     else tgt.x += (horizontal ? e.deltaX : e.deltaY) / tgt.s;
     clampTarget();
   };
+  // ───────── Hover: familia, versión animada y parallax ─────────
+  // La versión animada se superpone a la imagen fija y se funde al cargar; al salir se desvanece y se elimina.
+  function showAnim(card: HTMLElement) {
+    if (reduced || card.querySelector(".anim")) return;
+    const pic = card.querySelector(".pic");
+    if (!pic) return;
+    const img = document.createElement("img");
+    img.className = "anim";
+    img.alt = "";
+    img.decoding = "async";
+    img.draggable = false;
+    img.onload = () => requestAnimationFrame(() => img.classList.add("on"));
+    img.src = `/art/${card.dataset.id}.anim.svg`;
+    pic.appendChild(img);
+  }
+  function hideAnim(card: HTMLElement) {
+    card.querySelectorAll<HTMLImageElement>(".anim").forEach((img) => {
+      img.classList.remove("on");
+      setTimeout(() => img.remove(), 450);
+    });
+  }
+  function tilt(card: HTMLElement, e: PointerEvent) {
+    const r = card.querySelector(".frame")!.getBoundingClientRect();
+    const nx = clamp((e.clientX - r.left) / r.width, 0, 1) - 0.5;
+    const ny = clamp((e.clientY - r.top) / r.height, 0, 1) - 0.5;
+    const s = card.style;
+    s.setProperty("--rx", `${(-ny * 9).toFixed(2)}deg`);
+    s.setProperty("--ry", `${(nx * 11).toFixed(2)}deg`);
+    s.setProperty("--px", `${(-nx * 10).toFixed(1)}px`);
+    s.setProperty("--py", `${(-ny * 8).toFixed(1)}px`);
+    s.setProperty("--gx", `${((nx + 0.5) * 100).toFixed(1)}%`);
+    s.setProperty("--gy", `${((ny + 0.5) * 100).toFixed(1)}%`);
+  }
+  function untilt(card: HTMLElement) {
+    ["--rx", "--ry", "--px", "--py"].forEach((v) => card.style.removeProperty(v));
+  }
+
   const onOver = (e: PointerEvent) => {
     if (drag) return;
     const c = (e.target as HTMLElement).closest<HTMLElement>(".card");
-    if (c) setFocus(c.dataset.id!);
+    if (!c) return;
+    setFocus(c.dataset.id!);
+    if (e.pointerType === "mouse") showAnim(c);
   };
   const onOut = (e: PointerEvent) => {
     const c = (e.target as HTMLElement).closest<HTMLElement>(".card");
-    if (c && !c.contains(e.relatedTarget as Node | null)) setFocus(activeId);
+    if (c && !c.contains(e.relatedTarget as Node | null)) {
+      setFocus(activeId);
+      hideAnim(c);
+      untilt(c);
+    }
+  };
+  const onHoverMove = (e: PointerEvent) => {
+    if (drag || reduced || e.pointerType !== "mouse") return;
+    const c = (e.target as HTMLElement).closest<HTMLElement>(".card");
+    if (c) tilt(c, e);
   };
   const onKey = (e: KeyboardEvent) => {
     if (e.key === "Escape") return cb.onEscape();
@@ -214,6 +282,7 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
   stage.addEventListener("wheel", onWheel, { passive: false });
   world.addEventListener("pointerover", onOver);
   world.addEventListener("pointerout", onOut);
+  world.addEventListener("pointermove", onHoverMove);
   addEventListener("keydown", onKey);
   addEventListener("resize", clampTarget);
 
@@ -235,6 +304,7 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
       stage.removeEventListener("wheel", onWheel);
       world.removeEventListener("pointerover", onOver);
       world.removeEventListener("pointerout", onOut);
+      world.removeEventListener("pointermove", onHoverMove);
       removeEventListener("keydown", onKey);
       removeEventListener("resize", clampTarget);
     },

@@ -1,0 +1,332 @@
+"use client";
+
+import { memo, useCallback, useEffect, useRef, useState, type MouseEvent } from "react";
+import { artSVG } from "@/lib/art";
+import {
+  ERAS, LAYOUT, MAJOR_TICKS, TICKS, TOTAL_X, eraOf, fmtRange, fmtYear, yearToX, type Node,
+} from "@/lib/timeline";
+import { createEngine, type Engine } from "./engine";
+
+const { byId, principals, secondaries, links } = LAYOUT;
+const SITE_TITLE = "Historia del Arte";
+const pathFor = (id: string | null) => (id ? `/corriente/${id}` : "/");
+const idFromPath = (p: string) => {
+  const m = p.match(/^\/corriente\/([^/]+)/);
+  return m && byId[m[1]] ? m[1] : null;
+};
+
+// ───────── Lienzo estático (nunca se vuelve a renderizar; el motor lo mueve) ─────────
+const Canvas = memo(function Canvas() {
+  const ordered = [...principals, ...secondaries];
+  return (
+    <>
+      <svg className="links" aria-hidden="true">
+        {links.map((l) => <path key={l.id} data-id={l.id} d={l.d} />)}
+      </svg>
+
+      <div className="intro" style={{ left: LAYOUT.bounds.minX + 100, top: 0 }}>
+        <span className="mono">
+          40.000 años · {principals.length} corrientes principales · {secondaries.length} derivadas
+        </span>
+        <h1>Historia<br />del arte</h1>
+        <p>
+          De las paredes de una cueva a los modelos generativos. Cada tarjeta clara es una corriente principal;
+          las oscuras nacieron de ella y se conectan con una línea.
+        </p>
+        <div className="legend">
+          <span><i className="lp" />Principal</span>
+          <span><i className="ls" />Derivada</span>
+          <span><i className="ll" />Linaje</span>
+        </div>
+      </div>
+
+      {ordered.map((m, i) => (
+        <a
+          key={m.id}
+          href={pathFor(m.id)}
+          className={"card" + (m.parent ? " sec" : "")}
+          data-id={m.id}
+          draggable={false}
+          aria-label={`${m.name}, ${fmtRange(m)}`}
+          style={{ left: m.x, top: m.y, width: m.w, animationDelay: `${Math.min(i * 25, 900)}ms` }}
+          onClick={(e) => {
+            // El clic de ratón lo resuelve el motor (distingue arrastre de clic). Aquí solo teclado y ⌘/Ctrl+clic.
+            if (e.metaKey || e.ctrlKey) return;
+            e.preventDefault();
+            if (e.detail === 0) window.dispatchEvent(new CustomEvent("timeline:open", { detail: m.id }));
+          }}
+        >
+          <span className="frame" dangerouslySetInnerHTML={{ __html: artSVG(m) }} />
+          <span className="cap">
+            <span className="cap-meta">
+              {m.parent ? (
+                <span>↳ {byId[m.parent].name}</span>
+              ) : (
+                <>
+                  <b>{m.n}</b>
+                  <span>{fmtRange(m)}</span>
+                </>
+              )}
+            </span>
+            <span className="cap-name">{m.name}</span>
+          </span>
+        </a>
+      ))}
+    </>
+  );
+});
+
+const Ruler = memo(function Ruler() {
+  return (
+    <>
+      {TICKS.map((t) => (
+        <div key={t} className={"tick" + (MAJOR_TICKS.has(t) ? " major" : "")} data-x={yearToX(t)}>
+          <span>{fmtYear(t)}</span>
+        </div>
+      ))}
+    </>
+  );
+});
+
+const EraMarks = memo(function EraMarks() {
+  return (
+    <>
+      {ERAS.map((e, i) => (
+        <div key={e.id} className="era" data-x={yearToX(e.start) - (i === 0 ? 0 : 40)}>
+          <span className="era-label">
+            {String(i + 1).padStart(2, "0")} / {e.name} · {fmtYear(e.start)}
+          </span>
+          <span className="era-big">{e.name}</span>
+        </div>
+      ))}
+    </>
+  );
+});
+
+// ───────── Panel de detalle ─────────
+function Chip({ m, onGo }: { m: Node; onGo: (id: string) => void }) {
+  return (
+    <a className="chip" href={pathFor(m.id)} onClick={(e) => go(e, m.id, onGo)}>
+      {m.name}
+      <small>{fmtYear(m.start)}</small>
+    </a>
+  );
+}
+function go(e: MouseEvent, id: string, onGo: (id: string) => void) {
+  if (e.metaKey || e.ctrlKey) return;
+  e.preventDefault();
+  onGo(id);
+}
+
+function Panel({ id, onGo, onClose }: { id: string | null; onGo: (id: string) => void; onClose: () => void }) {
+  const bodyRef = useRef<HTMLDivElement>(null);
+  const [shown, setShown] = useState(id);
+  if (id && id !== shown) setShown(id); // conserva el contenido durante la animación de cierre
+  useEffect(() => { bodyRef.current?.scrollTo(0, 0); }, [id]);
+  const m = shown ? byId[shown] : null;
+  const s0 = m ? yearToX(m.start) / TOTAL_X : 0, s1 = m ? yearToX(m.end) / TOTAL_X : 0;
+
+  return (
+    <aside className={"panel" + (id ? " open" : "")} aria-hidden={!id} aria-labelledby="pTitle">
+      <button className="panel-close" onClick={onClose} aria-label="Cerrar">×</button>
+      <div className="panel-body" ref={bodyRef}>
+        {m && (
+          <>
+            <div className="p-meta mono">
+              <span className="tag">{m.parent ? "Derivada" : `Principal ${m.n}`}</span>
+              <span>{eraOf(m.start).name}</span>
+            </div>
+            <h2 className="p-title" id="pTitle">{m.name}</h2>
+            <div className="p-dates">{fmtRange(m)}</div>
+            <div className="p-place">{m.place}</div>
+            <div className="p-bar" title="Posición en la línea de tiempo">
+              <i style={{ left: `${(s0 * 100).toFixed(2)}%`, width: `${((s1 - s0) * 100).toFixed(2)}%` }} />
+            </div>
+            <div className="p-art" dangerouslySetInnerHTML={{ __html: artSVG(m, "p") }} />
+            <p className="p-desc">{m.desc}</p>
+            {m.parent && (
+              <div className="p-sec">
+                <h3>Nace de</h3>
+                <div className="chips"><Chip m={byId[m.parent]} onGo={onGo} /></div>
+              </div>
+            )}
+            {m.children.length > 0 && (
+              <div className="p-sec">
+                <h3>Corrientes que derivan</h3>
+                <div className="chips">{m.children.map((c) => <Chip key={c.id} m={c} onGo={onGo} />)}</div>
+              </div>
+            )}
+            <List title="Rasgos" items={m.traits} />
+            <List title="Artistas" items={m.artists} />
+            <List title="Obras clave" items={m.works} />
+          </>
+        )}
+      </div>
+    </aside>
+  );
+}
+function List({ title, items }: { title: string; items: string[] }) {
+  return (
+    <div className="p-sec">
+      <h3>{title}</h3>
+      <ul>{items.map((t) => <li key={t}>{t}</li>)}</ul>
+    </div>
+  );
+}
+
+// ───────── Índice ─────────
+const IndexList = memo(function IndexList({ onGo }: { onGo: (id: string) => void }) {
+  return (
+    <>
+      {ERAS.map((era, i) => {
+        const next = ERAS[i + 1]?.start ?? Infinity;
+        const ps = principals.filter((p) => p.start >= era.start && p.start < next);
+        if (!ps.length) return null;
+        return (
+          <div className="ix-era" key={era.id}>
+            <span className="mono">{String(i + 1).padStart(2, "0")} / {era.name}</span>
+            {ps.map((p) => (
+              <div key={p.id}>
+                <a className="ix-row" href={pathFor(p.id)} onClick={(e) => go(e, p.id, onGo)}>
+                  <span>{p.name}</span><span>{fmtYear(p.start)}</span>
+                </a>
+                {p.children.map((c) => (
+                  <a key={c.id} className="ix-row sec" href={pathFor(c.id)} onClick={(e) => go(e, c.id, onGo)}>
+                    <span>{c.name}</span><span>{fmtYear(c.start)}</span>
+                  </a>
+                ))}
+              </div>
+            ))}
+          </div>
+        );
+      })}
+    </>
+  );
+});
+
+// ───────── Componente principal ─────────
+export default function Timeline({ initialId = null }: { initialId?: string | null }) {
+  const [activeId, setActiveId] = useState<string | null>(initialId);
+  const [indexOpen, setIndexOpen] = useState(false);
+  const [hideSec, setHideSec] = useState(false);
+
+  const engine = useRef<Engine | null>(null);
+  const stage = useRef<HTMLElement>(null);
+  const world = useRef<HTMLDivElement>(null);
+  const rulerTrack = useRef<HTMLDivElement>(null);
+  const eraLayer = useRef<HTMLDivElement>(null);
+  const hudYear = useRef<HTMLSpanElement>(null);
+  const zoomVal = useRef<HTMLSpanElement>(null);
+  const eraNav = useRef<HTMLElement>(null);
+  const panelRef = useRef<HTMLDivElement>(null);
+  const state = useRef({ indexOpen, hideSec });
+  state.current = { indexOpen, hideSec };
+
+  const open = useCallback((id: string | null, push = true) => {
+    if (id && state.current.hideSec && byId[id].parent) setHideSec(false);
+    setIndexOpen(false);
+    setActiveId(id);
+    if (push && location.pathname !== pathFor(id)) history.pushState(null, "", pathFor(id));
+    document.title = id ? `${byId[id].name} · ${SITE_TITLE}` : SITE_TITLE;
+  }, []);
+  const close = useCallback(() => open(null), [open]);
+
+  // Motor
+  useEffect(() => {
+    const e = createEngine(
+      {
+        stage: stage.current!, world: world.current!, rulerTrack: rulerTrack.current!, eraLayer: eraLayer.current!,
+        hudYear: hudYear.current!, zoomVal: zoomVal.current!, eraNav: eraNav.current!,
+      },
+      {
+        onOpen: (id) => open(id),
+        onEscape: () => (state.current.indexOpen ? setIndexOpen(false) : open(null)),
+        isBlocked: () => state.current.indexOpen,
+        panelWidth: () => panelRef.current?.querySelector<HTMLElement>(".panel")?.offsetWidth ?? 460,
+      },
+    );
+    engine.current = e;
+    if (initialId) e.setActive(initialId, { instant: true });
+    const onKeyOpen = (ev: Event) => open((ev as CustomEvent<string>).detail);
+    const onPop = () => open(idFromPath(location.pathname), false);
+    addEventListener("timeline:open", onKeyOpen);
+    addEventListener("popstate", onPop);
+    return () => {
+      e.destroy();
+      removeEventListener("timeline:open", onKeyOpen);
+      removeEventListener("popstate", onPop);
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  // Sincroniza la tarjeta activa con el motor
+  const first = useRef(true);
+  useEffect(() => {
+    if (first.current) { first.current = false; return; }
+    engine.current?.setActive(activeId);
+  }, [activeId]);
+
+  // Si se ocultan las derivadas con una derivada abierta, se cierra
+  useEffect(() => {
+    if (hideSec && activeId && byId[activeId].parent) close();
+  }, [hideSec, activeId, close]);
+
+  return (
+    <div className={"app" + (hideSec ? " hide-sec" : "")}>
+      <header className="topbar">
+        <a className="brand" href="/" aria-label="Volver al inicio" onClick={(e) => { e.preventDefault(); close(); engine.current?.goHome(); }}>
+          <span className="brand-mark" aria-hidden="true" />
+          <span className="brand-name">{SITE_TITLE}</span>
+        </a>
+        <nav className="eras" ref={eraNav} aria-label="Épocas">
+          {ERAS.map((e, i) => (
+            <button key={e.id} onClick={() => engine.current?.goEra(i)}>{e.name}</button>
+          ))}
+        </nav>
+        <div className="actions">
+          <button className="btn-ghost" aria-pressed={hideSec} onClick={() => setHideSec((v) => !v)}>
+            Solo principales
+          </button>
+          <button className="btn-primary" onClick={() => setIndexOpen(true)}>
+            Índice <span aria-hidden="true">›</span>
+          </button>
+        </div>
+      </header>
+
+      <div className="era-layer" ref={eraLayer} aria-hidden="true"><EraMarks /></div>
+
+      <main className="stage" ref={stage} tabIndex={0} aria-label="Línea de tiempo. Arrastra o usa la rueda para moverte.">
+        <div className="world" ref={world}><Canvas /></div>
+      </main>
+
+      <div className="ruler" aria-hidden="true">
+        <div className="ruler-track" ref={rulerTrack}><Ruler /></div>
+        <div className="ruler-needle" />
+      </div>
+
+      <div className="hud">
+        <span className="hud-hint">Arrastra / scroll para moverte</span>
+        <span className="hud-sep">/</span>
+        <span className="hud-year" ref={hudYear}>—</span>
+      </div>
+
+      <div className="zoom" aria-label="Zoom">
+        <button onClick={() => engine.current?.zoomBy(0.8)} aria-label="Alejar">−</button>
+        <span ref={zoomVal}>100%</span>
+        <button onClick={() => engine.current?.zoomBy(1.25)} aria-label="Acercar">+</button>
+      </div>
+
+      <div ref={panelRef}>
+        <Panel id={activeId} onGo={open} onClose={close} />
+      </div>
+
+      <div className={"index" + (indexOpen ? " open" : "")} aria-hidden={!indexOpen}>
+        <div className="index-head">
+          <span className="mono">Índice de corrientes</span>
+          <button className="panel-close" onClick={() => setIndexOpen(false)} aria-label="Cerrar índice">×</button>
+        </div>
+        <div className="index-body"><IndexList onGo={open} /></div>
+      </div>
+    </div>
+  );
+}

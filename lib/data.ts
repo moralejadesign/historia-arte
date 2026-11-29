@@ -1,8 +1,14 @@
+export type Era = { id: string; name: string; start: number };
+export type Movement = {
+  id: string; name: string; start: number; end: number; parent: string | null; art: string;
+  place: string; desc: string; traits: string[]; artists: string[]; works: string[];
+};
+
 // Datos de la línea de tiempo.
 // parent: null => corriente principal. parent: "id" => corriente secundaria que nace de ella.
 // art: clave del generador visual (art.js).
 
-export const ERAS = [
+export const ERAS: Era[] = [
   { id: "prehistoria", name: "Prehistoria", start: -40000 },
   { id: "antiguedad", name: "Antigüedad", start: -3500 },
   { id: "medieval", name: "Edad Media", start: 476 },
@@ -13,7 +19,7 @@ export const ERAS = [
   { id: "contemporaneo", name: "Contemporáneo", start: 1980 },
 ];
 
-export const MOVEMENTS = [
+export const MOVEMENTS: Movement[] = [
   // ───────── PREHISTORIA ─────────
   {
     id: "prehistorico", name: "Arte prehistórico", start: -40000, end: -3000, parent: null, art: "cave",

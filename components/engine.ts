@@ -1,0 +1,242 @@
+// Motor del lienzo: cámara con inercia, arrastre, rueda, pellizco, zoom y teclado.
+// Trabaja directamente sobre el DOM que renderiza React para mantener 60 fps sin re-renders.
+import { LAYOUT, ERAS, familyIds, fmtYear, xToYear, yearToX, eraIndexOf } from "@/lib/timeline";
+
+export type EngineEls = {
+  stage: HTMLElement;
+  world: HTMLElement;
+  rulerTrack: HTMLElement;
+  eraLayer: HTMLElement;
+  hudYear: HTMLElement;
+  zoomVal: HTMLElement;
+  eraNav: HTMLElement;
+};
+export type EngineCallbacks = {
+  onOpen: (id: string) => void;
+  onEscape: () => void;
+  isBlocked: () => boolean; // índice abierto: ignora teclado
+  panelWidth: () => number;
+};
+export type Engine = ReturnType<typeof createEngine>;
+
+const clamp = (v: number, a: number, b: number) => Math.max(a, Math.min(b, v));
+
+export function createEngine(els: EngineEls, cb: EngineCallbacks) {
+  const { stage, world, rulerTrack, eraLayer, hudYear, zoomVal, eraNav } = els;
+  const { minX, maxX, minY, maxY } = LAYOUT.bounds;
+  const cards = new Map<string, HTMLElement>();
+  world.querySelectorAll<HTMLElement>(".card").forEach((el) => cards.set(el.dataset.id!, el));
+  const linkEls = new Map<string, Element>();
+  world.querySelectorAll<SVGPathElement>(".links path").forEach((el) => linkEls.set(el.dataset.id!, el));
+  const ticks = [...rulerTrack.querySelectorAll<HTMLElement>(".tick")];
+  const eras = [...eraLayer.querySelectorAll<HTMLElement>(".era")];
+  const eraBtns = [...eraNav.querySelectorAll<HTMLElement>("button")];
+
+  // ───────── Cámara ─────────
+  const homeX = () => minX + 100 + innerWidth / 2 - Math.min(innerWidth * 0.08, 120);
+  const cam = { x: homeX(), y: 0, s: 1 };
+  const tgt = { ...cam };
+
+  function clampTarget() {
+    const hw = innerWidth / 2 / tgt.s, hh = innerHeight / 2 / tgt.s;
+    tgt.x = clamp(tgt.x, minX + hw * 0.5, maxX - hw * 0.5);
+    const yMin = minY + hh - 60, yMax = maxY - hh + 60;
+    tgt.y = yMin > yMax ? 0 : clamp(tgt.y, yMin, yMax);
+  }
+  function flyTo(x: number, y: number, s?: number) {
+    if (s) tgt.s = s;
+    tgt.x = x; tgt.y = y;
+    clampTarget();
+  }
+  function zoomAt(cx: number, cy: number, factor: number) {
+    const s0 = tgt.s, s1 = clamp(s0 * factor, 0.3, 1.4);
+    const wx = tgt.x + (cx - innerWidth / 2) / s0, wy = tgt.y + (cy - innerHeight / 2) / s0;
+    tgt.s = s1;
+    tgt.x = wx - (cx - innerWidth / 2) / s1;
+    tgt.y = wy - (cy - innerHeight / 2) / s1;
+    clampTarget();
+  }
+
+  // ───────── Resaltado de familia y tarjeta activa ─────────
+  let activeId: string | null = null;
+  function setFocus(id: string | null) {
+    cards.forEach((e) => e.classList.remove("rel"));
+    linkEls.forEach((e) => e.classList.remove("rel"));
+    if (!id) return world.classList.remove("focus");
+    world.classList.add("focus");
+    familyIds(id).forEach((f) => {
+      cards.get(f)?.classList.add("rel");
+      linkEls.get(f)?.classList.add("rel");
+    });
+  }
+  function setActive(id: string | null, { instant = false } = {}) {
+    if (activeId) cards.get(activeId)?.classList.remove("active");
+    activeId = id;
+    setFocus(id);
+    if (!id) return;
+    cards.get(id)?.classList.add("active");
+    const m = LAYOUT.byId[id];
+    const pw = innerWidth > 700 ? cb.panelWidth() : 0;
+    flyTo(m.x + m.w / 2 + pw / 2 / tgt.s, m.y + m.h / 2 - 20);
+    if (instant) Object.assign(cam, tgt);
+  }
+
+  // ───────── Regla y épocas escaladas ─────────
+  let laidScale = 0;
+  function layoutScaled(s: number) {
+    let lastX = -Infinity;
+    ticks.forEach((el) => {
+      const x = Number(el.dataset.x) * s;
+      el.style.left = `${x}px`;
+      const show = el.classList.contains("major") || x - lastX > 64;
+      el.style.visibility = show ? "visible" : "hidden";
+      if (show) lastX = x;
+    });
+    eras.forEach((el) => (el.style.left = `${Number(el.dataset.x) * s}px`));
+    laidScale = s;
+  }
+
+  // ───────── Bucle ─────────
+  let lastEra = -2, lastYearTxt = "", lastZoom = "", vel = 0, raf = 0;
+  function frame() {
+    const px = cam.x;
+    cam.x += (tgt.x - cam.x) * 0.1;
+    cam.y += (tgt.y - cam.y) * 0.1;
+    cam.s += (tgt.s - cam.s) * 0.12;
+    vel = vel * 0.8 + (cam.x - px) * 0.2;
+
+    const k = 1 - Math.min(Math.abs(vel) * 0.0025, 0.06);
+    world.style.transform = `translate3d(${innerWidth / 2 - cam.x * cam.s}px, ${innerHeight / 2 + 8 - cam.y * cam.s}px, 0) scale(${cam.s})`;
+    world.style.setProperty("--k", k.toFixed(4));
+    if (Math.abs(cam.s - laidScale) > 0.0008) layoutScaled(cam.s);
+    const sx = `translate3d(${innerWidth / 2 - cam.x * cam.s}px,0,0)`;
+    rulerTrack.style.transform = sx;
+    eraLayer.style.transform = sx;
+
+    const year = xToYear(cam.x);
+    const txt = cam.x < 0 ? "Inicio" : fmtYear(year);
+    if (txt !== lastYearTxt) { hudYear.textContent = txt; lastYearTxt = txt; }
+    const ei = cam.x < 0 ? -1 : eraIndexOf(year);
+    if (ei !== lastEra) { eraBtns.forEach((b, i) => b.classList.toggle("active", i === ei)); lastEra = ei; }
+    const z = `${Math.round(cam.s * 100)}%`;
+    if (z !== lastZoom) { zoomVal.textContent = z; lastZoom = z; }
+    raf = requestAnimationFrame(frame);
+  }
+
+  // ───────── Entrada ─────────
+  type Drag =
+    | { pinch: number; s0: number }
+    | { pinch?: undefined; sx: number; sy: number; tx: number; ty: number; moved: number; lx: number; lt: number; v: number };
+  let drag: Drag | null = null;
+  const pointers = new Map<number, { x: number; y: number }>();
+
+  const onDown = (e: PointerEvent) => {
+    if (e.button !== 0 && e.pointerType === "mouse") return;
+    pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (pointers.size === 2) {
+      const [a, b] = [...pointers.values()];
+      drag = { pinch: Math.hypot(a.x - b.x, a.y - b.y), s0: tgt.s };
+      return;
+    }
+    drag = { sx: e.clientX, sy: e.clientY, tx: tgt.x, ty: tgt.y, moved: 0, lx: e.clientX, lt: performance.now(), v: 0 };
+    stage.setPointerCapture(e.pointerId);
+  };
+  const onMove = (e: PointerEvent) => {
+    if (!pointers.has(e.pointerId)) return;
+    pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (!drag) return;
+    if (drag.pinch) {
+      const [a, b] = [...pointers.values()];
+      tgt.s = clamp(drag.s0 * (Math.hypot(a.x - b.x, a.y - b.y) / drag.pinch), 0.3, 1.4);
+      clampTarget();
+      return;
+    }
+    const d = drag as Extract<Drag, { sx: number }>;
+    const dx = e.clientX - d.sx, dy = e.clientY - d.sy;
+    d.moved = Math.max(d.moved, Math.hypot(dx, dy));
+    if (d.moved > 4) stage.classList.add("dragging");
+    tgt.x = d.tx - dx / tgt.s;
+    tgt.y = d.ty - dy / tgt.s;
+    const now = performance.now();
+    d.v = (e.clientX - d.lx) / Math.max(now - d.lt, 1);
+    d.lx = e.clientX; d.lt = now;
+    clampTarget();
+  };
+  const onUp = (e: PointerEvent) => {
+    pointers.delete(e.pointerId);
+    if (!drag) return;
+    const d = drag;
+    drag = null;
+    stage.classList.remove("dragging");
+    if (d.pinch) return;
+    const dd = d as Extract<Drag, { sx: number }>;
+    if (dd.moved > 4) {
+      tgt.x -= (dd.v * 260) / tgt.s;
+      clampTarget();
+    } else {
+      const card = (document.elementFromPoint(e.clientX, e.clientY) as HTMLElement | null)?.closest<HTMLElement>(".card");
+      if (card && !e.metaKey && !e.ctrlKey) cb.onOpen(card.dataset.id!);
+    }
+  };
+  const onWheel = (e: WheelEvent) => {
+    e.preventDefault();
+    if (e.ctrlKey || e.metaKey) return zoomAt(e.clientX, e.clientY, Math.exp(-e.deltaY * 0.01));
+    const horizontal = Math.abs(e.deltaX) > Math.abs(e.deltaY);
+    if (e.shiftKey && !horizontal) tgt.y += e.deltaY / tgt.s;
+    else tgt.x += (horizontal ? e.deltaX : e.deltaY) / tgt.s;
+    clampTarget();
+  };
+  const onOver = (e: PointerEvent) => {
+    if (drag) return;
+    const c = (e.target as HTMLElement).closest<HTMLElement>(".card");
+    if (c) setFocus(c.dataset.id!);
+  };
+  const onOut = (e: PointerEvent) => {
+    const c = (e.target as HTMLElement).closest<HTMLElement>(".card");
+    if (c && !c.contains(e.relatedTarget as Node | null)) setFocus(activeId);
+  };
+  const onKey = (e: KeyboardEvent) => {
+    if (e.key === "Escape") return cb.onEscape();
+    if (cb.isBlocked()) return;
+    const step = 420 / tgt.s;
+    if (e.key === "ArrowRight") { tgt.x += step; clampTarget(); }
+    if (e.key === "ArrowLeft") { tgt.x -= step; clampTarget(); }
+    if (e.key === "ArrowDown") { tgt.y += step * 0.5; clampTarget(); }
+    if (e.key === "ArrowUp") { tgt.y -= step * 0.5; clampTarget(); }
+    if (e.key === "+" || e.key === "=") zoomAt(innerWidth / 2, innerHeight / 2, 1.25);
+    if (e.key === "-") zoomAt(innerWidth / 2, innerHeight / 2, 0.8);
+  };
+
+  stage.addEventListener("pointerdown", onDown);
+  stage.addEventListener("pointermove", onMove);
+  stage.addEventListener("pointerup", onUp);
+  stage.addEventListener("pointercancel", onUp);
+  stage.addEventListener("wheel", onWheel, { passive: false });
+  world.addEventListener("pointerover", onOver);
+  world.addEventListener("pointerout", onOut);
+  addEventListener("keydown", onKey);
+  addEventListener("resize", clampTarget);
+
+  clampTarget();
+  Object.assign(cam, tgt);
+  raf = requestAnimationFrame(frame);
+
+  return {
+    setActive,
+    zoomBy: (f: number) => zoomAt(innerWidth / 2, innerHeight / 2, f),
+    goEra: (i: number) => flyTo(yearToX(ERAS[i].start) + innerWidth / 2 / tgt.s - 120, 0),
+    goHome: () => flyTo(homeX(), 0, 1),
+    destroy() {
+      cancelAnimationFrame(raf);
+      stage.removeEventListener("pointerdown", onDown);
+      stage.removeEventListener("pointermove", onMove);
+      stage.removeEventListener("pointerup", onUp);
+      stage.removeEventListener("pointercancel", onUp);
+      stage.removeEventListener("wheel", onWheel);
+      world.removeEventListener("pointerover", onOver);
+      world.removeEventListener("pointerout", onOut);
+      removeEventListener("keydown", onKey);
+      removeEventListener("resize", clampTarget);
+    },
+  };
+}

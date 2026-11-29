@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Historia del Arte</title>
+  <meta name="description" content="Línea de tiempo interactiva de las corrientes del arte: de la pintura rupestre al arte con IA." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" data-home aria-label="Volver al inicio">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">Historia del Arte</span>
+    </a>
+    <nav class="eras" id="eraNav" aria-label="Épocas"></nav>
+    <div class="actions">
+      <button class="btn-ghost" id="toggleSecondary" aria-pressed="false">Solo principales</button>
+      <button class="btn-primary" id="openIndex">Índice <span aria-hidden="true">›</span></button>
+    </div>
+  </header>
+
+  <div class="era-layer" id="eraLayer" aria-hidden="true"></div>
+
+  <main class="stage" id="stage" tabindex="0" aria-label="Línea de tiempo. Arrastra o usa la rueda para moverte.">
+    <div class="world" id="world">
+      <svg class="links" id="links" aria-hidden="true"></svg>
+    </div>
+  </main>
+
+  <div class="ruler" id="ruler" aria-hidden="true">
+    <div class="ruler-track" id="rulerTrack"></div>
+    <div class="ruler-needle"></div>
+  </div>
+
+  <div class="hud">
+    <span class="hud-hint">Arrastra / scroll para moverte</span>
+    <span class="hud-sep">/</span>
+    <span class="hud-year" id="hudYear">—</span>
+  </div>
+
+  <div class="zoom" aria-label="Zoom">
+    <button id="zoomOut" aria-label="Alejar">−</button>
+    <span id="zoomVal">100%</span>
+    <button id="zoomIn" aria-label="Acercar">+</button>
+  </div>
+
+  <aside class="panel" id="panel" aria-hidden="true" aria-labelledby="pTitle">
+    <button class="panel-close" id="panelClose" aria-label="Cerrar">×</button>
+    <div class="panel-body" id="panelBody"></div>
+  </aside>
+
+  <div class="index" id="index" aria-hidden="true">
+    <div class="index-head">
+      <span class="mono">Índice de corrientes</span>
+      <button class="panel-close" id="indexClose" aria-label="Cerrar índice">×</button>
+    </div>
+    <div class="index-body" id="indexBody"></div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="art.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

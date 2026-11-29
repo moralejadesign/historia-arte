@@ -112,7 +112,12 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
       el.style.visibility = show ? "visible" : "hidden";
       if (show) lastX = x;
     });
-    eras.forEach((el) => (el.style.left = `${Number(el.dataset.x) * s}px`));
+    eras.forEach((el, i) => {
+      const x = Number(el.dataset.x) * s;
+      el.style.left = `${x}px`;
+      // Cada época se recorta a su propio tramo para que los nombres no se solapen al alejar el zoom
+      el.style.width = eras[i + 1] ? `${Number(eras[i + 1].dataset.x) * s - x}px` : "";
+    });
     laidScale = s;
   }
 

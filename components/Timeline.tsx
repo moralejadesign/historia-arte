@@ -2,8 +2,9 @@
 
 import { memo, useCallback, useEffect, useRef, useState, type MouseEvent } from "react";
 import {
-  ERAS, LAYOUT, MAJOR_TICKS, TICKS, TOTAL_X, eraOf, fmtRange, fmtYear, yearToX, type Node,
+  ERAS, LAYOUT, MAJOR_TICKS, TICKS, TOTAL_X, eraFor, fmtRange, fmtYear, frameOf, yearToX, type Node,
 } from "@/lib/timeline";
+import type { Extra } from "@/lib/extras";
 import { createEngine, type Engine } from "./engine";
 
 const { byId, principals, secondaries, links } = LAYOUT;
@@ -30,8 +31,8 @@ const Canvas = memo(function Canvas() {
         </span>
         <h1>Historia<br />del arte</h1>
         <p>
-          De las paredes de una cueva a los modelos generativos. Cada tarjeta clara es una corriente principal;
-          las oscuras nacieron de ella y se conectan con una línea.
+          De las paredes de una cueva a los modelos generativos. Las tarjetas grandes son corrientes principales;
+          las pequeñas nacieron de ellas y se conectan con una línea. Cada marco cambia con la época.
         </p>
         <div className="legend">
           <span><i className="lp" />Principal</span>
@@ -56,7 +57,7 @@ const Canvas = memo(function Canvas() {
             if (e.detail === 0) window.dispatchEvent(new CustomEvent("timeline:open", { detail: m.id }));
           }}
         >
-          <span className="frame">
+          <span className="frame" data-frame={frameOf(m)}>
             <span className="pic"><img src={artSrc(m.id)} alt="" width={300} height={200} decoding="async" draggable={false} /></span>
           </span>
           <span className="cap">
@@ -120,18 +121,21 @@ function go(e: MouseEvent, id: string, onGo: (id: string) => void) {
   onGo(id);
 }
 
-function Panel({ id, onGo, onClose }: { id: string | null; onGo: (id: string) => void; onClose: () => void }) {
+function Panel({ id, extras, onGo, onClose }: { id: string | null; extras: Record<string, Extra>; onGo: (id: string) => void; onClose: () => void }) {
   const bodyRef = useRef<HTMLDivElement>(null);
+  const [spot, setSpot] = useState<number | null>(null);
   const [shown, setShown] = useState(id);
   const [prev, setPrev] = useState<string | null>(null);
   if (id && id !== shown) { // conserva el contenido durante la animación de cierre
     setPrev(shown);
     setShown(id);
+    setSpot(null);
   }
   useEffect(() => { bodyRef.current?.scrollTo(0, 0); }, [id]);
   const m = shown ? byId[shown] : null;
   // El barrido de la imagen sigue el sentido del tiempo: hacia adelante entra desde la izquierda.
   const dir = m && prev ? (m.start >= byId[prev].start ? "fwd" : "rev") : "";
+  const ex = m ? extras[m.id] : null;
   const s0 = m ? yearToX(m.start) / TOTAL_X : 0, s1 = m ? yearToX(m.end) / TOTAL_X : 0;
 
   return (
@@ -142,7 +146,7 @@ function Panel({ id, onGo, onClose }: { id: string | null; onGo: (id: string) =>
           <>
             <div className="p-meta mono">
               <span className="tag">{m.parent ? "Derivada" : `Principal ${m.n}`}</span>
-              <span>{eraOf(m.start).name}</span>
+              <span>{eraFor(m).name}</span>
             </div>
             <h2 className="p-title" id="pTitle">{m.name}</h2>
             <div className="p-dates">{fmtRange(m)}</div>
@@ -150,15 +154,46 @@ function Panel({ id, onGo, onClose }: { id: string | null; onGo: (id: string) =>
             <div className="p-bar" title="Posición en la línea de tiempo">
               <i style={{ left: `${(s0 * 100).toFixed(2)}%`, width: `${((s1 - s0) * 100).toFixed(2)}%` }} />
             </div>
-            <div className="p-art">
-              <div className="p-pic">
+            <div className="p-art frame" data-frame={frameOf(m)}>
+              <div className="pic p-pic">
                 {prev && prev !== m.id && (
                   <img key={`out-${prev}`} className="out" src={artSrc(prev, true)} alt="" width={300} height={200} onAnimationEnd={() => setPrev(null)} />
                 )}
                 <img key={m.id} className={dir ? `in ${dir}` : ""} src={artSrc(m.id, true)} alt={`Composición que evoca ${m.name}`} width={300} height={200} />
               </div>
+              <div className="hotspots" key={`hs-${m.id}`}>
+                {ex?.ann.map((a, i) => (
+                  <button
+                    key={i}
+                    className={"hs" + (spot === i ? " on" : "")}
+                    style={{ left: `${a.x}%`, top: `${a.y}%`, animationDelay: `${500 + i * 120}ms` }}
+                    onPointerEnter={() => setSpot(i)}
+                    onPointerLeave={() => setSpot(null)}
+                    onFocus={() => setSpot(i)}
+                    onBlur={() => setSpot(null)}
+                    aria-label={`${i + 1}. ${a.title}`}
+                  >
+                    {i + 1}
+                    <span className="hs-tip" data-side={a.x > 60 ? "l" : "r"}>{a.title}</span>
+                  </button>
+                ))}
+              </div>
             </div>
+            {ex && ex.palette.length > 0 && <Palette colors={ex.palette} />}
             <p className="p-desc">{m.desc}</p>
+            {ex && ex.ann.length > 0 && (
+              <div className="p-sec">
+                <h3>Qué mirar</h3>
+                <ol className="p-ann">
+                  {ex.ann.map((a, i) => (
+                    <li key={`${m.id}-${i}`} className={spot === i ? "on" : ""} onPointerEnter={() => setSpot(i)} onPointerLeave={() => setSpot(null)}>
+                      <b>{i + 1}</b>
+                      <span><strong>{a.title}</strong>{a.note}</span>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+            )}
             {m.parent && (
               <div className="p-sec">
                 <h3>Nace de</h3>
@@ -180,6 +215,33 @@ function Panel({ id, onGo, onClose }: { id: string | null; onGo: (id: string) =>
     </aside>
   );
 }
+function Palette({ colors }: { colors: Extra["palette"] }) {
+  const [copied, setCopied] = useState<string | null>(null);
+  const copy = (hex: string) => {
+    navigator.clipboard?.writeText(hex).then(() => {
+      setCopied(hex);
+      setTimeout(() => setCopied((c) => (c === hex ? null : c)), 1200);
+    });
+  };
+  return (
+    <div className="palette" aria-label="Paleta de la composición">
+      <div className="pal-bar">
+        {colors.map((c) => (
+          <button key={c.hex} style={{ background: c.hex, flexGrow: Math.max(c.share, 0.06) }} onClick={() => copy(c.hex)} title={`Copiar ${c.hex}`} aria-label={`Copiar ${c.hex}`} />
+        ))}
+      </div>
+      <div className="pal-hex">
+        {colors.map((c) => (
+          <button key={c.hex} onClick={() => copy(c.hex)}>
+            <i style={{ background: c.hex }} />
+            {copied === c.hex ? "Copiado" : c.hex}
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 function List({ title, items }: { title: string; items: string[] }) {
   return (
     <div className="p-sec">
@@ -194,8 +256,7 @@ const IndexList = memo(function IndexList({ onGo }: { onGo: (id: string) => void
   return (
     <>
       {ERAS.map((era, i) => {
-        const next = ERAS[i + 1]?.start ?? Infinity;
-        const ps = principals.filter((p) => p.start >= era.start && p.start < next);
+        const ps = principals.filter((p) => eraFor(p).id === era.id);
         if (!ps.length) return null;
         return (
           <div className="ix-era" key={era.id}>
@@ -220,7 +281,7 @@ const IndexList = memo(function IndexList({ onGo }: { onGo: (id: string) => void
 });
 
 // ───────── Componente principal ─────────
-export default function Timeline({ initialId = null }: { initialId?: string | null }) {
+export default function Timeline({ initialId = null, extras }: { initialId?: string | null; extras: Record<string, Extra> }) {
   const [activeId, setActiveId] = useState<string | null>(initialId);
   const [indexOpen, setIndexOpen] = useState(false);
   const [hideSec, setHideSec] = useState(false);
@@ -332,7 +393,7 @@ export default function Timeline({ initialId = null }: { initialId?: string | nu
       </div>
 
       <div ref={panelRef}>
-        <Panel id={activeId} onGo={open} onClose={close} />
+        <Panel id={activeId} extras={extras} onGo={open} onClose={close} />
       </div>
 
       <div className={"index" + (indexOpen ? " open" : "")} aria-hidden={!indexOpen}>

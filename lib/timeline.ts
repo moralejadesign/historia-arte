@@ -35,6 +35,8 @@ export const fmtYear = (y: number) => {
 export const fmtRange = (m: Movement) => `${fmtYear(m.start)} — ${m.end >= 2026 ? "hoy" : fmtYear(m.end)}`;
 export const eraOf = (year: number): Era => [...ERAS].reverse().find((e) => year >= e.start) || ERAS[0];
 export const eraIndexOf = (year: number) => ERAS.indexOf(eraOf(year));
+/** Época de una corriente: la explícita si la tiene, si no la de su año de inicio. */
+export const eraFor = (m: Movement): Era => (m.era && ERAS.find((e) => e.id === m.era)) || eraOf(m.start);
 
 // ───────── Nodos posicionados ─────────
 export type Node = Movement & {
@@ -123,3 +125,10 @@ export function familyIds(id: string) {
 }
 
 export { ERAS };
+
+/** Marco de la tarjeta según la época: cada era se presenta como se exhibía (o se exhibe) su arte. */
+const FRAME_OF_ERA: Record<string, string> = {
+  prehistoria: "rock", antiguedad: "tablet", medieval: "gilt", moderna: "ornate",
+  xix: "salon", vanguardias: "strip", posguerra: "float", contemporaneo: "bezel",
+};
+export const frameOf = (m: Movement) => FRAME_OF_ERA[eraFor(m).id];

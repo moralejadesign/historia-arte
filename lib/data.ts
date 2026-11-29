@@ -2,6 +2,7 @@ export type Era = { id: string; name: string; start: number };
 export type Movement = {
   id: string; name: string; start: number; end: number; parent: string | null; art: string;
   place: string; desc: string; traits: string[]; artists: string[]; works: string[];
+  era?: string; // época explícita cuando el año de inicio no la representa bien
 };
 
 // Datos de la línea de tiempo.
@@ -114,7 +115,7 @@ export const MOVEMENTS: Movement[] = [
 
   // ───────── EDAD MEDIA ─────────
   {
-    id: "bizantino", name: "Arte bizantino", start: 330, end: 1453, parent: null, art: "byzantine",
+    id: "bizantino", name: "Arte bizantino", start: 330, end: 1453, parent: null, art: "byzantine", era: "medieval",
     place: "Constantinopla, Rávena",
     desc: "Arte cristiano de Oriente: mosaicos dorados, iconos y cúpulas que buscan lo espiritual por encima de lo terrenal.",
     traits: ["Fondos dorados", "Figuras planas y frontales", "Iconografía rígida"],

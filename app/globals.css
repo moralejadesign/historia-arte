@@ -84,7 +84,7 @@ a { color: inherit; text-decoration: none; }
 
 /* Era markers */
 .era-layer { position: fixed; left: 0; top: 56px; bottom: 42px; width: 0; pointer-events: none; will-change: transform; }
-.era { position: absolute; top: 0; bottom: 0; border-left: 1px solid var(--line); }
+.era { position: absolute; top: 0; bottom: 0; border-left: 1px solid var(--line); overflow: hidden; }
 .era-label {
   position: absolute; left: 14px; top: 16px;
   font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted);
@@ -103,8 +103,8 @@ a { color: inherit; text-decoration: none; }
 .intro p { font-size: 18px; line-height: 1.5; color: var(--muted); max-width: 520px; }
 .intro .legend { display: flex; gap: 28px; margin-top: 36px; font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
 .intro .legend i { display: inline-block; vertical-align: -2px; margin-right: 8px; }
-.legend .lp { width: 18px; height: 12px; background: var(--mat); }
-.legend .ls { width: 14px; height: 10px; border: 1px solid #555; }
+.legend .lp { width: 20px; height: 14px; background: linear-gradient(135deg, #6b4c12, #e9c96a 40%, #a57a22); }
+.legend .ls { width: 12px; height: 8px; background: #555; }
 .legend .ll { width: 22px; height: 0; border-top: 1px dashed #666; vertical-align: 3px !important; }
 
 /* Cards */
@@ -115,14 +115,67 @@ a { color: inherit; text-decoration: none; }
   opacity: 0; animation: cardIn 0.9s var(--ease) forwards;
 }
 @keyframes cardIn { from { opacity: 0; translate: 0 18px; } to { opacity: 1; translate: 0 0; } }
-/* Marco con inclinación 3D hacia el cursor; la imagen se desplaza en sentido contrario (parallax) */
+/* ───────── Marcos por época ───────── */
+.frame {
+  --fw: 12px;
+  position: relative; display: block; padding: var(--fw); background: var(--mat);
+  box-shadow: var(--fs, 0 0 #0000), 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+.card.sec .frame { --fw: 7px; }
+.frame .pic { position: relative; display: block; overflow: hidden; aspect-ratio: 3 / 2; }
+
+/* Prehistoria: fragmento de roca, sin marco */
+.frame[data-frame="rock"] {
+  --fw: 0px; background: none; box-shadow: none;
+  clip-path: polygon(1% 5%, 18% 0, 46% 3%, 74% 0, 99% 4%, 100% 38%, 97% 68%, 100% 95%, 72% 100%, 44% 97%, 14% 100%, 0 93%, 3% 62%, 0 32%);
+}
+/* Antigüedad: tablilla de piedra */
+.frame[data-frame="tablet"] {
+  background: linear-gradient(160deg, #dccba6, #a89170 70%, #94805f);
+  --fs: inset 0 0 0 1px rgba(60, 40, 20, 0.55), inset 2px 2px 0 1px rgba(255, 255, 255, 0.28), inset -2px -2px 0 1px rgba(0, 0, 0, 0.18);
+  border-radius: 2px;
+}
+/* Edad Media: retablo dorado con arco y bol rojo */
+.frame[data-frame="gilt"] {
+  background: linear-gradient(135deg, #7a5a14, #e8c766 32%, #b8902e 58%, #f1d98a 82%, #9a7420);
+  --fs: inset 0 0 0 1px #4a3208, inset 1px 1px 0 2px rgba(255, 245, 200, 0.35);
+  border-radius: 50% 50% 2px 2px / 16% 16% 2px 2px;
+}
+.frame[data-frame="gilt"] .pic { border-radius: 50% 50% 0 0 / 14% 14% 0 0; box-shadow: 0 0 0 2px #8a1f1a; }
+/* Edad Moderna: marco dorado ornamentado */
+.frame[data-frame="ornate"] {
+  --fw: 16px;
+  background:
+    radial-gradient(ellipse at center, transparent 55%, rgba(40, 20, 0, 0.35)),
+    repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.1) 0 2px, transparent 2px 5px),
+    repeating-linear-gradient(-45deg, rgba(60, 30, 0, 0.12) 0 1px, transparent 1px 6px),
+    linear-gradient(135deg, #6b4c12, #e9c96a 22%, #a57a22 45%, #f6dc8a 62%, #8a6418 85%, #d9b555);
+  --fs: inset 0 0 0 1px #3a2808, inset 0 0 0 4px #c99a3a, inset 0 0 0 5px #3a2808, inset 0 0 0 7px rgba(255, 236, 180, 0.4), 0 0 0 1px #2a1a04;
+}
+.card.sec .frame[data-frame="ornate"] { --fw: 10px; }
+.frame[data-frame="ornate"] .pic { box-shadow: 0 0 0 2px #3a2808, 0 0 0 3px #e9c96a; }
+/* Siglo XIX: nogal de salón con filete dorado */
+.frame[data-frame="salon"] {
+  background: linear-gradient(145deg, #4a2e1a, #1f1108 55%, #36200f);
+  --fs: inset 0 0 0 1px #000, inset 1px 1px 0 1px rgba(255, 220, 160, 0.16);
+}
+.frame[data-frame="salon"] .pic { box-shadow: 0 0 0 3px #c9a24a, 0 0 0 4px #5a3a12; }
+/* Vanguardias: listón negro fino */
+.frame[data-frame="strip"] { --fw: 5px; background: #121212; --fs: inset 0 0 0 1px #2c2c2c; }
+.card.sec .frame[data-frame="strip"] { --fw: 4px; }
+/* Posguerra: lienzo sin marco, con canto */
+.frame[data-frame="float"] { --fw: 0px; background: none; box-shadow: none; }
+.frame[data-frame="float"] .pic { box-shadow: 4px 4px 0 #1d1d1c, 0 10px 26px rgba(0, 0, 0, 0.5); overflow: hidden; }
+/* Contemporáneo: pantalla */
+.frame[data-frame="bezel"] { --fw: 6px; background: #1b1b1e; border-radius: 8px; --fs: inset 0 0 0 1px #34343a; }
+.frame[data-frame="bezel"] .pic { border-radius: 3px; }
+.card.sec .frame[data-frame="bezel"] { --fw: 4px; border-radius: 6px; }
+
+/* Inclinación 3D hacia el cursor; la imagen se desplaza en sentido contrario (parallax) */
 .card .frame {
-  position: relative; display: block; padding: 10px; background: var(--mat);
   transform: perspective(800px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
   transition: transform 0.6s var(--ease), box-shadow 0.6s var(--ease);
 }
-.card.sec .frame { padding: 6px; background: #161615; outline: 1px solid #2a2a28; }
-.card .pic { position: relative; display: block; overflow: hidden; aspect-ratio: 3 / 2; }
 .card .pic img {
   display: block; width: 100%; height: 100%;
   transform: translate(var(--px, 0px), var(--py, 0px)) scale(var(--zoom, 1));
@@ -131,15 +184,16 @@ a { color: inherit; text-decoration: none; }
 .card .pic img.anim { position: absolute; inset: 0; opacity: 0; transition: transform 0.6s var(--ease), opacity 0.4s var(--ease); }
 .card .pic img.anim.on { opacity: 1; }
 .card .frame::after {
-  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0;
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; border-radius: inherit;
   background: radial-gradient(circle at var(--gx, 50%) var(--gy, 50%), rgba(255, 255, 255, 0.28), transparent 55%);
   mix-blend-mode: soft-light; transition: opacity 0.4s var(--ease);
 }
 .card:hover .frame {
   transform: perspective(800px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-4px) scale(1.035);
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+  box-shadow: var(--fs, 0 0 #0000), 0 24px 60px rgba(0, 0, 0, 0.65);
   transition-duration: 0.18s, 0.6s;
 }
+.card:hover .frame[data-frame="rock"], .card:hover .frame[data-frame="float"] { box-shadow: none; }
 .card:hover .pic img { --zoom: 1.08; transition-duration: 0.18s, 0.4s; }
 .card:hover .frame::after { opacity: 1; }
 .card .cap { display: block; margin-top: 10px; }
@@ -212,7 +266,8 @@ a { color: inherit; text-decoration: none; }
 .p-title { font-size: 40px; font-weight: 600; letter-spacing: -0.035em; line-height: 1; margin: 14px 0 8px; }
 .p-dates { font-family: var(--mono); font-size: 13px; color: var(--fg); letter-spacing: 0.04em; }
 .p-place { font-size: 13px; color: var(--muted); margin-top: 4px; }
-.p-art { margin: 22px 0; padding: 10px; background: var(--mat); }
+.p-art.frame { --fw: 14px; margin: 22px 0 14px; }
+.p-art.frame[data-frame="ornate"] { --fw: 18px; }
 .p-pic { position: relative; overflow: hidden; aspect-ratio: 3 / 2; }
 .p-pic img { display: block; width: 100%; height: 100%; }
 .p-pic img.out { position: absolute; inset: 0; animation: picOut 0.7s var(--ease) forwards; }
@@ -285,3 +340,55 @@ a { color: inherit; text-decoration: none; }
   .card { animation: none; opacity: 1; }
   * { transition-duration: 0.01ms !important; }
 }
+
+/* ───────── Anotaciones sobre la imagen ───────── */
+.hotspots { position: absolute; inset: var(--fw); z-index: 2; }
+.hs {
+  position: absolute; width: 22px; height: 22px; margin: -11px 0 0 -11px; border-radius: 50%;
+  font-family: var(--mono); font-size: 11px; font-weight: 500; color: #fff;
+  background: var(--accent); box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.9), 0 4px 12px rgba(0, 0, 0, 0.45);
+  opacity: 0; animation: hsIn 0.5s var(--ease) both;
+  transition: transform 0.25s var(--ease), background 0.2s;
+}
+.hs::before {
+  content: ""; position: absolute; inset: -6px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, 0.8);
+  animation: hsPing 2.4s ease-out infinite; animation-delay: inherit;
+}
+.hs:hover, .hs.on { transform: scale(1.2); background: #fff; color: var(--accent); }
+.hs-tip {
+  position: absolute; top: 50%; transform: translateY(-50%); white-space: nowrap; pointer-events: none;
+  padding: 5px 8px; border-radius: 3px; background: rgba(0, 0, 0, 0.85); color: #fff;
+  font-family: var(--sans); font-size: 12px; font-weight: 500; opacity: 0; transition: opacity 0.2s;
+}
+.hs-tip[data-side="r"] { left: calc(100% + 8px); }
+.hs-tip[data-side="l"] { right: calc(100% + 8px); }
+.hs:hover .hs-tip, .hs.on .hs-tip { opacity: 1; }
+@keyframes hsIn { from { opacity: 0; scale: 0.3; } to { opacity: 1; scale: 1; } }
+@keyframes hsPing { 0% { opacity: 0.8; transform: scale(0.8); } 70%, 100% { opacity: 0; transform: scale(1.6); } }
+
+.p-ann { list-style: none; counter-reset: none; }
+.p-ann li {
+  display: flex; gap: 12px; padding: 9px 0; border-top: 1px solid var(--line);
+  font-size: 14px; line-height: 1.45; color: #bdbdb8; transition: color 0.2s;
+}
+.p-ann li b {
+  flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; margin-top: 1px;
+  display: grid; place-items: center; font-family: var(--mono); font-size: 10.5px; font-weight: 500;
+  color: var(--accent); border: 1px solid var(--accent); transition: background 0.2s, color 0.2s;
+}
+.p-ann li strong { display: block; color: var(--fg); font-weight: 500; }
+.p-ann li.on { color: #e6e6e2; }
+.p-ann li.on b { background: var(--accent); color: #fff; }
+
+/* ───────── Paleta ───────── */
+.palette { margin: 0 0 22px; }
+.pal-bar { display: flex; height: 30px; border-radius: 3px; overflow: hidden; }
+.pal-bar button { flex-basis: 0; min-width: 8px; transition: flex-grow 0.4s var(--ease), filter 0.2s; }
+.pal-bar button:hover { filter: brightness(1.12); }
+.pal-hex { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 8px; }
+.pal-hex button {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted);
+}
+.pal-hex button:hover { color: var(--fg); }
+.pal-hex i { width: 9px; height: 9px; border-radius: 2px; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.15); }

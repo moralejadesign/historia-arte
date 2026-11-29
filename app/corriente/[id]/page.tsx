@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Timeline from "@/components/Timeline";
+import { getExtras } from "@/lib/extras";
 import { LAYOUT, fmtRange } from "@/lib/timeline";
 
 type Props = { params: Promise<{ id: string }> };
@@ -26,5 +27,5 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function CorrientePage({ params }: Props) {
   const { id } = await params;
   if (!LAYOUT.byId[id]) notFound();
-  return <Timeline initialId={id} />;
+  return <Timeline initialId={id} extras={getExtras()} />;
 }

@@ -1,4 +1,7 @@
-(() => {
+import { ERAS, MOVEMENTS } from "./data.js";
+import { artSVG } from "./art.js";
+
+{
   // ───────── Escala temporal no lineal (año → px) ─────────
   // La prehistoria se comprime; los siglos XIX y XX se expanden porque concentran más corrientes.
   const STOPS = [
@@ -431,4 +434,4 @@
   clampTarget();
   cam.x = tgt.x; cam.y = tgt.y;
   requestAnimationFrame(frame);
-})();
+}

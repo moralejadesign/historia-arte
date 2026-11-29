@@ -618,7 +618,7 @@ const GEN = {
 };
 
 let __uid = 0;
-function artSVG(mov) {
+export function artSVG(mov) {
   const r = rng(hashStr(mov.id));
   const u = "a" + (__uid++).toString(36);
   const gen = GEN[mov.art] || GEN.abstract;

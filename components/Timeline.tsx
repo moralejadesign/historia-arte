@@ -4,7 +4,7 @@ import { memo, useCallback, useEffect, useRef, useState, type MouseEvent } from 
 import {
   ERAS, LAYOUT, MAJOR_TICKS, TICKS, TOTAL_X, eraFor, fmtRange, fmtYear, frameOf, yearToX, type Node,
 } from "@/lib/timeline";
-import type { Extra } from "@/lib/extras";
+import type { Extra, Work } from "@/lib/extras";
 import { createEngine, type Engine } from "./engine";
 
 const { byId, principals, secondaries, links } = LAYOUT;
@@ -206,6 +206,7 @@ function Panel({ id, extras, onGo, onClose }: { id: string | null; extras: Recor
                 <div className="chips">{m.children.map((c) => <Chip key={c.id} m={c} onGo={onGo} />)}</div>
               </div>
             )}
+            <Works works={ex?.works ?? []} empty={ex?.noWorks} />
             <List title="Rasgos" items={m.traits} />
             <List title="Artistas" items={m.artists} />
             <List title="Obras clave" items={m.works} />
@@ -238,6 +239,70 @@ function Palette({ colors }: { colors: Extra["palette"] }) {
           </button>
         ))}
       </div>
+    </div>
+  );
+}
+
+// ───────── Obras reales de dominio público ─────────
+function Works({ works, empty }: { works: Work[]; empty?: string }) {
+  const [open, setOpen] = useState<number | null>(null);
+  useEffect(() => setOpen(null), [works]);
+  useEffect(() => {
+    if (open === null) return;
+    // Captura: Esc y flechas se resuelven aquí antes que el lienzo y el panel
+    const onKey = (e: KeyboardEvent) => {
+      if (!["Escape", "ArrowLeft", "ArrowRight"].includes(e.key)) return;
+      e.stopImmediatePropagation();
+      e.preventDefault();
+      if (e.key === "Escape") setOpen(null);
+      else setOpen((i) => (i === null ? i : (i + (e.key === "ArrowRight" ? 1 : -1) + works.length) % works.length));
+    };
+    addEventListener("keydown", onKey, true);
+    return () => removeEventListener("keydown", onKey, true);
+  }, [open, works.length]);
+  const w = open !== null ? works[open] : null;
+
+  return (
+    <div className="p-sec">
+      <h3>Obras en museos</h3>
+      {works.length === 0 ? (
+        <p className="works-empty">{empty}</p>
+      ) : (
+        <>
+          <div className="works">
+            {works.map((wk, i) => (
+              <button key={wk.url} className="work" onClick={() => setOpen(i)} aria-label={`Ver ${wk.title}`}>
+                <span className="work-img"><img src={wk.thumb} alt="" loading="lazy" decoding="async" /></span>
+                <span className="work-title">{wk.title}</span>
+                <span className="work-meta">{[wk.artist, wk.date].filter(Boolean).join(" · ")}</span>
+              </button>
+            ))}
+          </div>
+          <p className="works-credit">Imágenes de dominio público (CC0) de The Met y el Art Institute of Chicago.</p>
+        </>
+      )}
+      {w && (
+        <div className="lightbox" role="dialog" aria-modal="true" aria-label={w.title} onClick={() => setOpen(null)}>
+          <figure onClick={(e) => e.stopPropagation()}>
+            <img key={w.image} src={w.image} alt={w.title} />
+            <figcaption>
+              <div>
+                <strong>{w.title}</strong>
+                <span>{[w.artist, w.date].filter(Boolean).join(" · ")}</span>
+              </div>
+              <a href={w.url} target="_blank" rel="noopener noreferrer">{w.museum} ↗</a>
+            </figcaption>
+          </figure>
+          {works.length > 1 && (
+            <>
+              <button className="lb-nav prev" aria-label="Anterior" onClick={(e) => { e.stopPropagation(); setOpen((open! - 1 + works.length) % works.length); }}>‹</button>
+              <button className="lb-nav next" aria-label="Siguiente" onClick={(e) => { e.stopPropagation(); setOpen((open! + 1) % works.length); }}>›</button>
+            </>
+          )}
+          <button className="panel-close lb-close" aria-label="Cerrar" onClick={() => setOpen(null)}>×</button>
+          <span className="lb-count mono">{open! + 1} / {works.length}</span>
+        </div>
+      )}
     </div>
   );
 }

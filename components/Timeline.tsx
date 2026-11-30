@@ -122,8 +122,93 @@ function go(e: MouseEvent, id: string, onGo: (id: string) => void) {
   onGo(id);
 }
 
-function Panel({ id, extras, onGo, onClose }: { id: string | null; extras: Record<string, Extra>; onGo: (id: string) => void; onClose: () => void }) {
+// ───────── Ancho del panel: riel arrastrable medido en caracteres ─────────
+const PANEL_DEFAULT = 460, PANEL_MIN = 380, PANEL_PAD = 56; // PANEL_PAD = relleno horizontal del cuerpo
+const WIDTH_KEY = "historia-arte:panel-width";
+
+function usePanelWidth(onResized: () => void) {
+  const [width, setWidth] = useState(PANEL_DEFAULT);
+  const [dragging, setDragging] = useState(false);
+  const chPx = useRef(8.6);
+  const maxW = () => Math.max(PANEL_MIN, Math.min(innerWidth - 120, 1200));
+  // Ajusta al carácter entero más cercano para que el ancho avance "por muescas"
+  const snap = (w: number) => {
+    const c = chPx.current;
+    return Math.round(PANEL_PAD + Math.round((Math.min(Math.max(w, PANEL_MIN), maxW()) - PANEL_PAD) / c) * c);
+  };
+  const toCh = (w: number) => Math.round((w - PANEL_PAD) / chPx.current);
+
+  useEffect(() => {
+    // Ancho real de 1ch con la tipografía del panel
+    const probe = document.createElement("span");
+    probe.style.cssText = "position:absolute;visibility:hidden;font:16px var(--sans);width:10ch";
+    document.body.appendChild(probe);
+    chPx.current = probe.getBoundingClientRect().width / 10 || 8.6;
+    probe.remove();
+    try {
+      const saved = Number(localStorage.getItem(WIDTH_KEY));
+      if (saved) setWidth(snap(saved));
+    } catch {}
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  const commit = (w: number) => {
+    try { localStorage.setItem(WIDTH_KEY, String(w)); } catch {}
+    onResized();
+  };
+  const set = (w: number, sound = true) => {
+    setWidth((cur) => {
+      const next = snap(w);
+      if (next !== cur && sound) sfx().play(toCh(next) % 10 === 0 ? "tickMajor" : "tick", { minGap: 0.012 });
+      return next;
+    });
+  };
+
+  const onPointerDown = (e: React.PointerEvent) => {
+    if (e.button !== 0) return;
+    e.preventDefault();
+    sfx().unlock();
+    const startX = e.clientX, startW = width;
+    let last = startW;
+    setDragging(true);
+    const move = (ev: PointerEvent) => {
+      last = snap(startW + (startX - ev.clientX));
+      set(last);
+    };
+    const up = () => {
+      removeEventListener("pointermove", move);
+      removeEventListener("pointerup", up);
+      setDragging(false);
+      commit(last);
+    };
+    addEventListener("pointermove", move);
+    addEventListener("pointerup", up);
+  };
+  const onKeyDown = (e: React.KeyboardEvent) => {
+    const step = (e.shiftKey ? 10 : 1) * chPx.current;
+    if (e.key === "ArrowLeft") { e.preventDefault(); e.stopPropagation(); const w = snap(width + step); set(w); commit(w); }
+    if (e.key === "ArrowRight") { e.preventDefault(); e.stopPropagation(); const w = snap(width - step); set(w); commit(w); }
+  };
+  const reset = () => { set(PANEL_DEFAULT); commit(PANEL_DEFAULT); };
+
+  return { width, ch: toCh(width), dragging, onPointerDown, onKeyDown, reset, maxCh: () => toCh(maxW()) };
+}
+
+function PanelRuler({ ch }: { ch: number }) {
+  const marks = [];
+  for (let i = 0; i <= Math.max(ch + 10, 60); i += 10) marks.push(i);
+  return (
+    <div className="p-ruler" aria-hidden="true">
+      {marks.map((n) => (
+        <i key={n} style={{ left: `${n}ch` }}><span>{n}</span></i>
+      ))}
+    </div>
+  );
+}
+
+function Panel({ id, extras, onGo, onClose, onResized }: { id: string | null; extras: Record<string, Extra>; onGo: (id: string) => void; onClose: () => void; onResized: () => void }) {
   const bodyRef = useRef<HTMLDivElement>(null);
+  const size = usePanelWidth(onResized);
   const [spot, setSpot] = useState<number | null>(null);
   const [shown, setShown] = useState(id);
   const [prev, setPrev] = useState<string | null>(null);
@@ -140,11 +225,32 @@ function Panel({ id, extras, onGo, onClose }: { id: string | null; extras: Recor
   const s0 = m ? yearToX(m.start) / TOTAL_X : 0, s1 = m ? yearToX(m.end) / TOTAL_X : 0;
 
   return (
-    <aside className={"panel" + (id ? " open" : "")} aria-hidden={!id} aria-labelledby="pTitle">
+    <aside
+      className={"panel" + (id ? " open" : "") + (size.dragging ? " resizing" : "")}
+      style={{ "--pw": `${size.width}px` } as React.CSSProperties}
+      aria-hidden={!id}
+      aria-labelledby="pTitle"
+    >
+      <div className="p-rail" onPointerDown={size.onPointerDown} onDoubleClick={size.reset}>
+        <span
+          className="p-handle"
+          role="separator"
+          aria-orientation="vertical"
+          aria-label="Ancho del panel"
+          aria-valuenow={size.ch}
+          aria-valuemin={Math.round((PANEL_MIN - PANEL_PAD) / 8.6)}
+          tabIndex={0}
+          onKeyDown={size.onKeyDown}
+          title="Arrastra para ampliar · doble clic para restablecer"
+        />
+        <span className="p-readout">{size.ch}ch</span>
+      </div>
+      <PanelRuler ch={size.ch} />
       <button className="panel-close" onClick={onClose} aria-label="Cerrar">×</button>
       <div className="panel-body" ref={bodyRef}>
         {m && (
           <>
+            <header className="p-head">
             <div className="p-meta mono">
               <span className="tag">{m.parent ? "Derivada" : `Principal ${m.n}`}</span>
               <span>{eraFor(m).name}</span>
@@ -155,6 +261,9 @@ function Panel({ id, extras, onGo, onClose }: { id: string | null; extras: Recor
             <div className="p-bar" title="Posición en la línea de tiempo">
               <i style={{ left: `${(s0 * 100).toFixed(2)}%`, width: `${((s1 - s0) * 100).toFixed(2)}%` }} />
             </div>
+            </header>
+            <div className="p-cols">
+            <div className="p-visual">
             <div className="p-art frame" data-frame={frameOf(m)}>
               <div className="pic p-pic">
                 {prev && prev !== m.id && (
@@ -181,6 +290,8 @@ function Panel({ id, extras, onGo, onClose }: { id: string | null; extras: Recor
               </div>
             </div>
             {ex && ex.palette.length > 0 && <Palette colors={ex.palette} />}
+            </div>
+            <div className="p-text">
             <p className="p-desc">{m.desc}</p>
             {ex && ex.ann.length > 0 && (
               <div className="p-sec">
@@ -211,6 +322,8 @@ function Panel({ id, extras, onGo, onClose }: { id: string | null; extras: Recor
             <List title="Rasgos" items={m.traits} />
             <List title="Artistas" items={m.artists} />
             <List title="Obras clave" items={m.works} />
+            </div>
+            </div>
           </>
         )}
       </div>
@@ -279,7 +392,7 @@ function Works({ works, empty }: { works: Work[]; empty?: string }) {
               </button>
             ))}
           </div>
-          <p className="works-credit">Imágenes de dominio público (CC0) de The Met y el Art Institute of Chicago.</p>
+          <p className="works-credit">Imágenes de dominio público (CC0) de The Met y el Cleveland Museum of Art.</p>
         </>
       )}
       {w && (
@@ -417,7 +530,8 @@ export default function Timeline({ initialId = null, extras }: { initialId?: str
       },
     );
     engine.current = e;
-    if (initialId) e.setActive(initialId, { instant: true });
+    // Se espera a que el panel aplique su ancho guardado antes de centrar la tarjeta
+    if (initialId) requestAnimationFrame(() => requestAnimationFrame(() => e.setActive(initialId, { instant: true })));
     const onKeyOpen = (ev: Event) => open((ev as CustomEvent<string>).detail);
     const onPop = () => open(idFromPath(location.pathname), false);
     addEventListener("timeline:open", onKeyOpen);
@@ -489,7 +603,7 @@ export default function Timeline({ initialId = null, extras }: { initialId?: str
       </div>
 
       <div ref={panelRef}>
-        <Panel id={activeId} extras={extras} onGo={open} onClose={close} />
+        <Panel id={activeId} extras={extras} onGo={open} onClose={close} onResized={() => engine.current?.refocus()} />
       </div>
 
       <div className={"index" + (indexOpen ? " open" : "")} aria-hidden={!indexOpen}>

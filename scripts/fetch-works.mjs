@@ -1,5 +1,6 @@
-// Resuelve las obras de scripts/works-queries.mjs contra las APIs abiertas del Met y del Art Institute of Chicago
+// Resuelve las obras de scripts/works-queries.mjs contra las APIs abiertas del Met y del Cleveland Museum of Art
 // y escribe lib/works.json. Solo guarda obras marcadas como dominio público y con imagen.
+// (El Art Institute of Chicago bloquea las imágenes con un desafío anti-bots, por eso no se usa.)
 // Uso: node scripts/fetch-works.mjs [id1,id2…]   (sin argumentos, todas las corrientes)
 import fs from "node:fs";
 import { QUERIES } from "./works-queries.mjs";
@@ -47,23 +48,23 @@ async function fromMet(q, want, seen) {
   return null;
 }
 
-async function fromAic(q, want, seen) {
-  const fields = "id,title,artist_display,artist_title,date_display,image_id,is_public_domain,place_of_origin,department_title";
-  const s = await json(`https://api.artic.edu/api/v1/artworks/search?q=${encodeURIComponent(q)}&limit=25&fields=${fields}`, { "AIC-User-Agent": UA });
+// Cleveland Museum of Art: API abierta y CDN de imágenes sin restricciones (CC0)
+async function fromCma(q, want, seen) {
+  const s = await json(`https://openaccess-api.clevelandart.org/api/artworks/?q=${encodeURIComponent(q)}&cc0=1&has_image=1&limit=25`);
   for (const o of s?.data ?? []) {
-    if (!o.is_public_domain || !o.image_id) continue;
-    const f = { title: o.title, artist: o.artist_display, context: [o.place_of_origin, o.department_title, o.title].join(" ") };
-    const url = `https://www.artic.edu/artworks/${o.id}`;
-    if (!matches(f, want) || seen.has(url)) continue;
-    const iiif = `https://www.artic.edu/iiif/2/${o.image_id}/full`;
+    const img = o.images?.web?.url;
+    if (o.share_license_status !== "CC0" || !img) continue;
+    const artist = (o.creators?.[0]?.description || "").replace(/\s*\(.*$/, "");
+    const f = { title: o.title, artist: o.creators?.map((c) => c.description).join(" ") || "", context: [o.culture?.join(" "), o.department, o.type, o.title].join(" ") };
+    if (!matches(f, want) || seen.has(o.url)) continue;
     return {
       title: o.title,
-      artist: o.artist_title || o.artist_display.split("\n")[0],
-      date: o.date_display,
-      museum: "Art Institute of Chicago",
-      url,
-      thumb: `${iiif}/400,/0/default.jpg`,
-      image: `${iiif}/1200,/0/default.jpg`,
+      artist: artist || o.culture?.[0] || "",
+      date: o.creation_date,
+      museum: "Cleveland Museum of Art",
+      url: o.url,
+      thumb: img,
+      image: o.images?.print?.url || img,
     };
   }
   return null;
@@ -81,7 +82,7 @@ for (const [id, queries] of Object.entries(QUERIES)) {
   for (const [museum, q, want] of queries) {
     if (works.length >= MAX_PER_MOVEMENT) break;
     try {
-      const w = museum === "met" ? await fromMet(q, want, seen) : await fromAic(q, want, seen);
+      const w = museum === "met" ? await fromMet(q, want, seen) : await fromCma(q, want, seen);
       if (w) { works.push(w); seen.add(w.url); }
     } catch (e) {
       console.warn(`  ! ${id}: ${q}: ${e.message}`);

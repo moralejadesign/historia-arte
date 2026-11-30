@@ -250,7 +250,8 @@ a { color: inherit; text-decoration: none; }
 /* ───────── Panel ───────── */
 .panel {
   position: fixed; top: 56px; right: 0; bottom: 42px; z-index: 40;
-  width: min(460px, 100vw);
+  width: min(var(--pw, 460px), 100vw);
+  container-type: inline-size;
   background: #0a0a0a; border-left: 1px solid var(--line);
   transform: translateX(102%); transition: transform 0.6s var(--ease);
   display: flex; flex-direction: column;
@@ -262,7 +263,7 @@ a { color: inherit; text-decoration: none; }
   border: 1px solid var(--faint); border-radius: 3px; background: #0a0a0a;
 }
 .panel-close:hover { color: var(--fg); border-color: var(--muted); }
-.panel-body { overflow-y: auto; padding: 24px 28px 40px; scrollbar-width: thin; scrollbar-color: #333 transparent; }
+.panel-body { overflow-y: auto; padding: 30px 28px 40px; scrollbar-width: thin; scrollbar-color: #333 transparent; }
 .p-meta { display: flex; gap: 10px; padding-right: 44px; }
 .p-meta .tag { color: var(--accent); }
 .p-title { font-size: 40px; font-weight: 600; letter-spacing: -0.035em; line-height: 1; margin: 14px 0 8px; }
@@ -434,4 +435,69 @@ a { color: inherit; text-decoration: none; }
 @media (max-width: 560px) {
   .lightbox { padding: 60px 16px; }
   .lb-nav { display: none; }
+}
+
+/* ───────── Riel para ampliar el panel ───────── */
+.p-rail {
+  position: absolute; left: -7px; top: 0; bottom: 0; width: 15px; z-index: 5; cursor: ew-resize; touch-action: none;
+}
+.p-rail::before {
+  content: ""; position: absolute; left: 7px; top: 0; bottom: 0; width: 1px;
+  background: var(--line); transition: background 0.2s;
+}
+.p-rail:hover::before, .panel.resizing .p-rail::before { background: var(--accent); }
+.p-handle {
+  position: absolute; left: 2px; top: 50%; width: 11px; height: 64px; margin-top: -32px; border-radius: 6px;
+  background: #0a0a0a; border: 1px solid #3a3a38; outline: none;
+  transition: border-color 0.2s, background 0.2s, height 0.3s var(--ease), margin 0.3s var(--ease);
+}
+.p-handle::after {
+  content: ""; position: absolute; left: 50%; top: 50%; width: 1px; height: 22px; translate: -50% -50%;
+  background: #555; box-shadow: -2px 0 0 #2a2a2a, 2px 0 0 #2a2a2a; transition: background 0.2s;
+}
+.p-rail:hover .p-handle, .panel.resizing .p-handle, .p-handle:focus-visible {
+  border-color: var(--accent); background: #0d1430; height: 80px; margin-top: -40px;
+}
+.p-rail:hover .p-handle::after, .panel.resizing .p-handle::after { background: var(--accent); }
+.p-readout {
+  position: absolute; left: 20px; top: 50%; translate: 0 -50%; pointer-events: none; white-space: nowrap;
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.04em; color: var(--accent);
+  opacity: 0; transition: opacity 0.2s;
+}
+.p-rail:hover .p-readout, .panel.resizing .p-readout, .p-rail:has(.p-handle:focus-visible) .p-readout { opacity: 1; }
+.panel.resizing { transition: none; user-select: none; }
+.panel > .panel-close { top: 30px; }
+.panel.resizing * { cursor: ew-resize !important; }
+
+/* Regla en caracteres, alineada con el texto */
+.p-ruler {
+  position: absolute; left: 28px; right: 0; top: 0; height: 20px; z-index: 1; pointer-events: none; overflow: hidden;
+  font-size: 16px; font-family: var(--sans);
+  background:
+    repeating-linear-gradient(90deg, #3a3a38 0 1px, transparent 1px 10ch) 0 0 / 100% 9px no-repeat,
+    repeating-linear-gradient(90deg, #262624 0 1px, transparent 1px 1ch) 0 0 / 100% 5px no-repeat;
+  border-bottom: 1px solid var(--line);
+}
+.p-ruler i { position: absolute; top: 0; font-size: 16px; font-style: normal; }
+.p-ruler span {
+  position: absolute; top: 7px; left: 3px;
+  font-family: var(--mono); font-size: 9px; line-height: 1; color: #5a5a56;
+}
+.panel.resizing .p-ruler span, .p-rail:hover ~ .p-ruler span { color: #8a8a86; }
+
+/* Panel amplio: imagen fija a la izquierda, texto a la derecha */
+.p-cols { display: block; }
+@container (min-width: 780px) {
+  .p-cols { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 0 36px; align-items: start; }
+  .p-visual { position: sticky; top: 0; }
+  .p-text .p-desc { margin-top: 22px; }
+  .p-title { font-size: 52px; }
+  .works { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+}
+@container (min-width: 1040px) {
+  .p-cols { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 0 48px; }
+}
+@media (max-width: 700px) {
+  .p-rail, .p-ruler { display: none; }
+  .panel-body { padding-top: 24px; }
 }

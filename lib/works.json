@@ -744,24 +744,6 @@
       "image": "https://images.metmuseum.org/CRDImages/dp/original/DP289717.jpg"
     },
     {
-      "title": "Cupid's Hunting Fields",
-      "artist": "Sir Edward Burne-Jones",
-      "date": "1885",
-      "museum": "Art Institute of Chicago",
-      "url": "https://www.artic.edu/artworks/12977",
-      "thumb": "https://www.artic.edu/iiif/2/4bdff9ea-3a92-cde8-b3a2-0bde3f0d717a/full/400,/0/default.jpg",
-      "image": "https://www.artic.edu/iiif/2/4bdff9ea-3a92-cde8-b3a2-0bde3f0d717a/full/1200,/0/default.jpg"
-    },
-    {
-      "title": "Beata Beatrix",
-      "artist": "Dante Gabriel Rossetti",
-      "date": "1871–72",
-      "museum": "Art Institute of Chicago",
-      "url": "https://www.artic.edu/artworks/16551",
-      "thumb": "https://www.artic.edu/iiif/2/194674a2-f451-65f7-ba46-6aac4d894f0b/full/400,/0/default.jpg",
-      "image": "https://www.artic.edu/iiif/2/194674a2-f451-65f7-ba46-6aac4d894f0b/full/1200,/0/default.jpg"
-    },
-    {
       "title": "The Love Song",
       "artist": "Sir Edward Burne-Jones",
       "date": "1868–77",
@@ -791,13 +773,13 @@
       "image": "https://images.metmuseum.org/CRDImages/ep/original/DP-21027-001.jpg"
     },
     {
-      "title": "Geese in a Farmyard",
-      "artist": "Jean François Millet",
-      "date": "c. 1871",
-      "museum": "Art Institute of Chicago",
-      "url": "https://www.artic.edu/artworks/93",
-      "thumb": "https://www.artic.edu/iiif/2/b0fa4234-a3a4-8db1-60e6-55b6fb046fac/full/400,/0/default.jpg",
-      "image": "https://www.artic.edu/iiif/2/b0fa4234-a3a4-8db1-60e6-55b6fb046fac/full/1200,/0/default.jpg"
+      "title": "First Steps",
+      "artist": "Jean-François Millet",
+      "date": "c. 1859–66",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1962.407",
+      "thumb": "https://openaccess-cdn.clevelandart.org/1962.407/1962.407_web.jpg",
+      "image": "https://openaccess-cdn.clevelandart.org/1962.407/1962.407_print.jpg"
     }
   ],
   "barbizon": [
@@ -823,31 +805,31 @@
   "muralismo": [],
   "impresionismo": [
     {
-      "title": "Water Lilies",
+      "title": "Madame Georges Charpentier (Marguerite-Louise Lemonnier, 1848–1904) and Her Children, Georgette-Berthe (1872–1945) and Paul-Emile-Charles (1875–1895)",
+      "artist": "Auguste Renoir",
+      "date": "1878",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/438815",
+      "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-35674-001.jpg",
+      "image": "https://images.metmuseum.org/CRDImages/ep/original/DP-35674-001.jpg"
+    },
+    {
+      "title": "The Dance Class",
+      "artist": "Edgar Degas",
+      "date": "1874",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/438817",
+      "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-20101-001.jpg",
+      "image": "https://images.metmuseum.org/CRDImages/ep/original/DP-20101-001.jpg"
+    },
+    {
+      "title": "Water Lilies (Agapanthus)",
       "artist": "Claude Monet",
-      "date": "1906",
-      "museum": "Art Institute of Chicago",
-      "url": "https://www.artic.edu/artworks/16568",
-      "thumb": "https://www.artic.edu/iiif/2/3c27b499-af56-f0d5-93b5-a7f2f1ad5813/full/400,/0/default.jpg",
-      "image": "https://www.artic.edu/iiif/2/3c27b499-af56-f0d5-93b5-a7f2f1ad5813/full/1200,/0/default.jpg"
-    },
-    {
-      "title": "Paris Street; Rainy Day",
-      "artist": "Gustave Caillebotte",
-      "date": "1877",
-      "museum": "Art Institute of Chicago",
-      "url": "https://www.artic.edu/artworks/20684",
-      "thumb": "https://www.artic.edu/iiif/2/f8fd76e9-c396-5678-36ed-6a348c904d27/full/400,/0/default.jpg",
-      "image": "https://www.artic.edu/iiif/2/f8fd76e9-c396-5678-36ed-6a348c904d27/full/1200,/0/default.jpg"
-    },
-    {
-      "title": "Two Sisters (On the Terrace)",
-      "artist": "Pierre-Auguste Renoir",
-      "date": "1881",
-      "museum": "Art Institute of Chicago",
-      "url": "https://www.artic.edu/artworks/14655",
-      "thumb": "https://www.artic.edu/iiif/2/3a608f55-d76e-fa96-d0b1-0789fbc48f1e/full/400,/0/default.jpg",
-      "image": "https://www.artic.edu/iiif/2/3a608f55-d76e-fa96-d0b1-0789fbc48f1e/full/1200,/0/default.jpg"
+      "date": "c. 1915–26",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1960.81",
+      "thumb": "https://openaccess-cdn.clevelandart.org/1960.81/1960.81_web.jpg",
+      "image": "https://openaccess-cdn.clevelandart.org/1960.81/1960.81_print.jpg"
     },
     {
       "title": "The Drawing Lesson (Berthe Morisot and her Daughter)",
@@ -861,15 +843,6 @@
   ],
   "neoimpresionismo": [
     {
-      "title": "A Sunday on La Grande Jatte — 1884",
-      "artist": "Georges Seurat",
-      "date": "1884–86, border added 1888–89",
-      "museum": "Art Institute of Chicago",
-      "url": "https://www.artic.edu/artworks/27992",
-      "thumb": "https://www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/400,/0/default.jpg",
-      "image": "https://www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/1200,/0/default.jpg"
-    },
-    {
       "title": "Circus Sideshow (Parade de cirque)",
       "artist": "Georges Seurat",
       "date": "1887–88",
@@ -879,51 +852,51 @@
       "image": "https://images.metmuseum.org/CRDImages/ep/original/DP375450_cropped.jpg"
     },
     {
-      "title": "Les Andelys, Côte d'Aval",
+      "title": "Saint-Tropez:  The Port",
       "artist": "Paul Signac",
-      "date": "1886",
-      "museum": "Art Institute of Chicago",
-      "url": "https://www.artic.edu/artworks/122130",
-      "thumb": "https://www.artic.edu/iiif/2/43fcfad0-8256-4923-9f9c-03ca90417907/full/400,/0/default.jpg",
-      "image": "https://www.artic.edu/iiif/2/43fcfad0-8256-4923-9f9c-03ca90417907/full/1200,/0/default.jpg"
+      "date": "1897–98",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1953.346",
+      "thumb": "https://openaccess-cdn.clevelandart.org/1953.346/1953.346_web.jpg",
+      "image": "https://openaccess-cdn.clevelandart.org/1953.346/1953.346_print.jpg"
     }
   ],
   "postimpresionismo": [
     {
-      "title": "The Bedroom",
+      "title": "Wheat Field with Cypresses",
       "artist": "Vincent van Gogh",
       "date": "1889",
-      "museum": "Art Institute of Chicago",
-      "url": "https://www.artic.edu/artworks/28560",
-      "thumb": "https://www.artic.edu/iiif/2/6644829f-f292-c5c4-a73c-0356a6fdbf0d/full/400,/0/default.jpg",
-      "image": "https://www.artic.edu/iiif/2/6644829f-f292-c5c4-a73c-0356a6fdbf0d/full/1200,/0/default.jpg"
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/436535",
+      "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-42549-001.jpg",
+      "image": "https://images.metmuseum.org/CRDImages/ep/original/DP-42549-001.jpg"
     },
     {
-      "title": "The Basket of Apples",
-      "artist": "Paul Cezanne",
-      "date": "c. 1893",
-      "museum": "Art Institute of Chicago",
-      "url": "https://www.artic.edu/artworks/111436",
-      "thumb": "https://www.artic.edu/iiif/2/52ac8996-3460-cf71-cb42-5c4d0aa29b74/full/400,/0/default.jpg",
-      "image": "https://www.artic.edu/iiif/2/52ac8996-3460-cf71-cb42-5c4d0aa29b74/full/1200,/0/default.jpg"
+      "title": "The Card Players",
+      "artist": "Paul Cézanne",
+      "date": "1890–92",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/435868",
+      "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP231550.jpg",
+      "image": "https://images.metmuseum.org/CRDImages/ep/original/DP231550.jpg"
     },
     {
-      "title": "Mahana no atua (Day of the God)",
+      "title": "Ia Orana Maria (Hail Mary)",
       "artist": "Paul Gauguin",
-      "date": "1894",
-      "museum": "Art Institute of Chicago",
-      "url": "https://www.artic.edu/artworks/27943",
-      "thumb": "https://www.artic.edu/iiif/2/a4bef587-48a4-d186-813d-f297441b1ab3/full/400,/0/default.jpg",
-      "image": "https://www.artic.edu/iiif/2/a4bef587-48a4-d186-813d-f297441b1ab3/full/1200,/0/default.jpg"
+      "date": "1891",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/438821",
+      "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1025.jpg",
+      "image": "https://images.metmuseum.org/CRDImages/ep/original/DT1025.jpg"
     },
     {
-      "title": "At the Moulin Rouge",
+      "title": "May Milton",
       "artist": "Henri de Toulouse-Lautrec",
-      "date": "1892–95",
-      "museum": "Art Institute of Chicago",
-      "url": "https://www.artic.edu/artworks/61128",
-      "thumb": "https://www.artic.edu/iiif/2/defb4004-b500-218d-3d9b-9a02423f097d/full/400,/0/default.jpg",
-      "image": "https://www.artic.edu/iiif/2/defb4004-b500-218d-3d9b-9a02423f097d/full/1200,/0/default.jpg"
+      "date": "1895",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1952.10",
+      "thumb": "https://openaccess-cdn.clevelandart.org/1952.10/1952.10_web.jpg",
+      "image": "https://openaccess-cdn.clevelandart.org/1952.10/1952.10_print.jpg"
     }
   ],
   "simbolismo": [
@@ -966,114 +939,86 @@
       "image": "https://images.metmuseum.org/CRDImages/ep/original/DP243354.jpg"
     },
     {
-      "title": "Mausoleums",
-      "artist": "Tiffany Studios",
-      "date": "1914",
-      "museum": "The Met",
-      "url": "https://www.metmuseum.org/art/collection/search/980034",
-      "thumb": "https://images.metmuseum.org/CRDImages/li/web-large/b1779844_004.jpg",
-      "image": "https://images.metmuseum.org/CRDImages/li/original/b1779844_004.jpg"
-    },
-    {
-      "title": "Zodiaque (\"La Plume\")",
-      "artist": "Alphonse Marie Mucha",
-      "date": "1896–97",
-      "museum": "Art Institute of Chicago",
-      "url": "https://www.artic.edu/artworks/111986",
-      "thumb": "https://www.artic.edu/iiif/2/119dba14-acf2-cdcd-e9e6-b9cd38bc3aad/full/400,/0/default.jpg",
-      "image": "https://www.artic.edu/iiif/2/119dba14-acf2-cdcd-e9e6-b9cd38bc3aad/full/1200,/0/default.jpg"
+      "title": "Documents Decoratifs:  Plate 38",
+      "artist": "Alphonse Mucha",
+      "date": "1901–2",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1969.237",
+      "thumb": "https://openaccess-cdn.clevelandart.org/1969.237/1969.237_web.jpg",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.237/1969.237_print.jpg"
     }
   ],
   "nabis": [
     {
-      "title": "Landscape: Window Overlooking the Woods",
-      "artist": "Édouard Jean Vuillard",
-      "date": "1899",
-      "museum": "Art Institute of Chicago",
-      "url": "https://www.artic.edu/artworks/109926",
-      "thumb": "https://www.artic.edu/iiif/2/a1dc6109-6e0c-7801-ebe8-8c95fec2c4e4/full/400,/0/default.jpg",
-      "image": "https://www.artic.edu/iiif/2/a1dc6109-6e0c-7801-ebe8-8c95fec2c4e4/full/1200,/0/default.jpg"
+      "title": "Under the Trees (from \"The Public Gardens\")",
+      "artist": "Édouard Vuillard",
+      "date": "1894",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1953.212",
+      "thumb": "https://openaccess-cdn.clevelandart.org/1953.212/1953.212_web.jpg",
+      "image": "https://openaccess-cdn.clevelandart.org/1953.212/1953.212_print.jpg"
     },
     {
-      "title": "France-Champagne",
+      "title": "Family Scene",
       "artist": "Pierre Bonnard",
-      "date": "1889–91",
-      "museum": "Art Institute of Chicago",
-      "url": "https://www.artic.edu/artworks/116238",
-      "thumb": "https://www.artic.edu/iiif/2/c8586651-ca04-0f5b-c312-5cbf059bb276/full/400,/0/default.jpg",
-      "image": "https://www.artic.edu/iiif/2/c8586651-ca04-0f5b-c312-5cbf059bb276/full/1200,/0/default.jpg"
+      "date": "1893",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/2020.150",
+      "thumb": "https://openaccess-cdn.clevelandart.org/2020.150/2020.150_web.jpg",
+      "image": "https://openaccess-cdn.clevelandart.org/2020.150/2020.150_print.jpg"
     },
     {
-      "title": "The Pilgrims at Emmaus",
+      "title": "Eva Meurier in a Green Dress",
       "artist": "Maurice Denis",
-      "date": "1895",
-      "museum": "Art Institute of Chicago",
-      "url": "https://www.artic.edu/artworks/80606",
-      "thumb": "https://www.artic.edu/iiif/2/109dc910-c7d4-56b8-b4b8-402623fbeaa3/full/400,/0/default.jpg",
-      "image": "https://www.artic.edu/iiif/2/109dc910-c7d4-56b8-b4b8-402623fbeaa3/full/1200,/0/default.jpg"
+      "date": "1891",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/2002.92",
+      "thumb": "https://openaccess-cdn.clevelandart.org/2002.92/2002.92_web.jpg",
+      "image": "https://openaccess-cdn.clevelandart.org/2002.92/2002.92_print.jpg"
     }
   ],
-  "fauvismo": [
-    {
-      "title": "Woman before an Aquarium",
-      "artist": "Henri Matisse",
-      "date": "1921–23",
-      "museum": "Art Institute of Chicago",
-      "url": "https://www.artic.edu/artworks/27984",
-      "thumb": "https://www.artic.edu/iiif/2/d0e36029-27fc-bf4e-357a-55cfbaf7bdfd/full/400,/0/default.jpg",
-      "image": "https://www.artic.edu/iiif/2/d0e36029-27fc-bf4e-357a-55cfbaf7bdfd/full/1200,/0/default.jpg"
-    },
-    {
-      "title": "Apples",
-      "artist": "Henri Matisse",
-      "date": "1916",
-      "museum": "Art Institute of Chicago",
-      "url": "https://www.artic.edu/artworks/64001",
-      "thumb": "https://www.artic.edu/iiif/2/b2bc0fc2-8d17-1fcd-8cae-8626421c11ef/full/400,/0/default.jpg",
-      "image": "https://www.artic.edu/iiif/2/b2bc0fc2-8d17-1fcd-8cae-8626421c11ef/full/1200,/0/default.jpg"
-    }
-  ],
+  "fauvismo": [],
   "expresionismo": [
     {
-      "title": "Squatting Woman",
+      "title": "Self-Portrait",
       "artist": "Egon Schiele",
-      "date": "1914",
+      "date": "1911",
       "museum": "The Met",
-      "url": "https://www.metmuseum.org/art/collection/search/360182",
-      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP275005.jpg",
-      "image": "https://images.metmuseum.org/CRDImages/dp/original/DP275005.jpg"
+      "url": "https://www.metmuseum.org/art/collection/search/483438",
+      "thumb": "https://images.metmuseum.org/CRDImages/ma/web-large/DP279450.jpg",
+      "image": "https://images.metmuseum.org/CRDImages/ma/original/DP279450.jpg"
     },
     {
-      "title": "Man's Head with Nude",
+      "title": "Wrestlers in a Circus",
       "artist": "Ernst Ludwig Kirchner",
-      "date": "1908",
-      "museum": "Art Institute of Chicago",
-      "url": "https://www.artic.edu/artworks/90123",
-      "thumb": "https://www.artic.edu/iiif/2/b8e7fe7d-5882-3735-619b-ed3e858bb96a/full/400,/0/default.jpg",
-      "image": "https://www.artic.edu/iiif/2/b8e7fe7d-5882-3735-619b-ed3e858bb96a/full/1200,/0/default.jpg"
+      "date": "1909",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1966.49",
+      "thumb": "https://openaccess-cdn.clevelandart.org/1966.49/1966.49_web.jpg",
+      "image": "https://openaccess-cdn.clevelandart.org/1966.49/1966.49_print.jpg"
     }
   ],
   "die_brucke": [
     {
-      "title": "Poster for Die Brücke",
+      "title": "Dune Landscape with a Curving Bay",
       "artist": "Ernst Ludwig Kirchner",
-      "date": "1907",
-      "museum": "Art Institute of Chicago",
-      "url": "https://www.artic.edu/artworks/29979",
-      "thumb": "https://www.artic.edu/iiif/2/9bf21a68-9419-5128-8513-2e07712d5e25/full/400,/0/default.jpg",
-      "image": "https://www.artic.edu/iiif/2/9bf21a68-9419-5128-8513-2e07712d5e25/full/1200,/0/default.jpg"
+      "date": "1913",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1973.235",
+      "thumb": "https://openaccess-cdn.clevelandart.org/1973.235/1973.235_web.jpg",
+      "image": "https://openaccess-cdn.clevelandart.org/1973.235/1973.235_print.jpg"
+    },
+    {
+      "title": "Head of a Fisherman",
+      "artist": "Max Pechstein",
+      "date": "1922",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1955.507",
+      "thumb": "https://openaccess-cdn.clevelandart.org/1955.507/1955.507_web.jpg",
+      "image": "https://openaccess-cdn.clevelandart.org/1955.507/1955.507_print.jpg"
     }
   ],
   "blaue_reiter": [
-    {
-      "title": "Improvisation No. 30 (Cannons)",
-      "artist": "Vasily Kandinsky",
-      "date": "1913",
-      "museum": "Art Institute of Chicago",
-      "url": "https://www.artic.edu/artworks/8991",
-      "thumb": "https://www.artic.edu/iiif/2/b5bc6b66-9e6e-fe57-dcec-fc49e820e904/full/400,/0/default.jpg",
-      "image": "https://www.artic.edu/iiif/2/b5bc6b66-9e6e-fe57-dcec-fc49e820e904/full/1200,/0/default.jpg"
-    },
     {
       "title": "The Riding School",
       "artist": "Franz Marc",
@@ -1100,36 +1045,17 @@
       "image": "https://images.metmuseum.org/CRDImages/ma/original/DT6411.jpg"
     },
     {
-      "title": "Sketches of Four Heads and a Child",
+      "title": "Movement",
       "artist": "Umberto Boccioni",
-      "date": "1907",
-      "museum": "Art Institute of Chicago",
-      "url": "https://www.artic.edu/artworks/11096",
-      "thumb": "https://www.artic.edu/iiif/2/0c3c4603-73f4-50e5-5af6-04cff1fde3ad/full/400,/0/default.jpg",
-      "image": "https://www.artic.edu/iiif/2/0c3c4603-73f4-50e5-5af6-04cff1fde3ad/full/1200,/0/default.jpg"
+      "date": "early 1900s",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1971.38",
+      "thumb": "https://openaccess-cdn.clevelandart.org/1971.38/1971.38_web.jpg",
+      "image": "https://openaccess-cdn.clevelandart.org/1971.38/1971.38_print.jpg"
     }
   ],
   "vorticismo": [],
-  "abstraccion": [
-    {
-      "title": "Landscape with Two Poplars",
-      "artist": "Vasily Kandinsky",
-      "date": "1912",
-      "museum": "Art Institute of Chicago",
-      "url": "https://www.artic.edu/artworks/8980",
-      "thumb": "https://www.artic.edu/iiif/2/9694ca0c-c4c4-e48d-566f-4d248990cff4/full/400,/0/default.jpg",
-      "image": "https://www.artic.edu/iiif/2/9694ca0c-c4c4-e48d-566f-4d248990cff4/full/1200,/0/default.jpg"
-    },
-    {
-      "title": "Painting with Green Center",
-      "artist": "Vasily Kandinsky",
-      "date": "1913",
-      "museum": "Art Institute of Chicago",
-      "url": "https://www.artic.edu/artworks/8987",
-      "thumb": "https://www.artic.edu/iiif/2/c68f33ec-feb1-5277-334b-b71ac15ae394/full/400,/0/default.jpg",
-      "image": "https://www.artic.edu/iiif/2/c68f33ec-feb1-5277-334b-b71ac15ae394/full/1200,/0/default.jpg"
-    }
-  ],
+  "abstraccion": [],
   "suprematismo": [],
   "constructivismo": [],
   "de_stijl": [],

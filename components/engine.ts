@@ -324,6 +324,8 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
     zoomBy: (f: number) => zoomAt(innerWidth / 2, innerHeight / 2, f),
     goEra: (i: number) => flyTo(yearToX(ERAS[i].start) + innerWidth / 2 / tgt.s - 120, 0),
     goHome: () => flyTo(homeX(), 0, 1),
+    /** Vuelve a centrar la tarjeta activa en el espacio libre (p. ej. tras cambiar el ancho del panel). */
+    refocus: () => { if (activeId) { const id = activeId; setActive(null); setActive(id); } },
     destroy() {
       cancelAnimationFrame(raf);
       stage.removeEventListener("pointerdown", onDown);

@@ -194,18 +194,6 @@ function usePanelWidth(onResized: () => void) {
   return { width, ch: toCh(width), dragging, onPointerDown, onKeyDown, reset, maxCh: () => toCh(maxW()) };
 }
 
-function PanelRuler({ ch }: { ch: number }) {
-  const marks = [];
-  for (let i = 0; i <= Math.max(ch + 10, 60); i += 10) marks.push(i);
-  return (
-    <div className="p-ruler" aria-hidden="true">
-      {marks.map((n) => (
-        <i key={n} style={{ left: `${n}ch` }}><span>{n}</span></i>
-      ))}
-    </div>
-  );
-}
-
 function Panel({ id, extras, onGo, onClose, onResized }: { id: string | null; extras: Record<string, Extra>; onGo: (id: string) => void; onClose: () => void; onResized: () => void }) {
   const bodyRef = useRef<HTMLDivElement>(null);
   const size = usePanelWidth(onResized);
@@ -245,7 +233,6 @@ function Panel({ id, extras, onGo, onClose, onResized }: { id: string | null; ex
         />
         <span className="p-readout">{size.ch}ch</span>
       </div>
-      <PanelRuler ch={size.ch} />
       <button className="panel-close" onClick={onClose} aria-label="Cerrar">×</button>
       <div className="panel-body" ref={bodyRef}>
         {m && (

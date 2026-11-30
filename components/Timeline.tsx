@@ -6,6 +6,7 @@ import {
 } from "@/lib/timeline";
 import type { Extra, Work } from "@/lib/extras";
 import { createEngine, type Engine } from "./engine";
+import { sfx } from "@/lib/sound";
 
 const { byId, principals, secondaries, links } = LAYOUT;
 const SITE_TITLE = "Historia del Arte";
@@ -345,6 +346,35 @@ const IndexList = memo(function IndexList({ onGo }: { onGo: (id: string) => void
   );
 });
 
+// ───────── Sonido ─────────
+function SoundToggle() {
+  const [on, setOn] = useState(true);
+  useEffect(() => setOn(sfx().enabled), []);
+  return (
+    <button
+      className={"sound" + (on ? " on" : "")}
+      aria-pressed={on}
+      aria-label={on ? "Silenciar sonido" : "Activar sonido"}
+      title={on ? "Silenciar" : "Activar sonido"}
+      onClick={() => {
+        const next = !on;
+        sfx().setEnabled(next);
+        setOn(next);
+        if (next) setTimeout(() => sfx().play("tickMajor", { minGap: 0 }), 30);
+      }}
+    >
+      <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+        <path d="M2 6h3l4-3v10L5 10H2z" fill="currentColor" />
+        {on ? (
+          <path d="M11 5.5a3.5 3.5 0 0 1 0 5M12.8 3.6a6 6 0 0 1 0 8.8" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" />
+        ) : (
+          <path d="M11 6l4 4M15 6l-4 4" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" />
+        )}
+      </svg>
+    </button>
+  );
+}
+
 // ───────── Componente principal ─────────
 export default function Timeline({ initialId = null, extras }: { initialId?: string | null; extras: Record<string, Extra> }) {
   const [activeId, setActiveId] = useState<string | null>(initialId);
@@ -455,6 +485,7 @@ export default function Timeline({ initialId = null, extras }: { initialId?: str
         <button onClick={() => engine.current?.zoomBy(0.8)} aria-label="Alejar">−</button>
         <span ref={zoomVal}>100%</span>
         <button onClick={() => engine.current?.zoomBy(1.25)} aria-label="Acercar">+</button>
+        <SoundToggle />
       </div>
 
       <div ref={panelRef}>

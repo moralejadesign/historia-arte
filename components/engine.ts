@@ -1,6 +1,7 @@
 // Motor del lienzo: cámara con inercia, arrastre, rueda, pellizco, zoom y teclado.
 // Trabaja directamente sobre el DOM que renderiza React para mantener 60 fps sin re-renders.
-import { LAYOUT, ERAS, familyIds, fmtYear, xToYear, yearToX, eraIndexOf } from "@/lib/timeline";
+import { LAYOUT, ERAS, MAJOR_TICKS, TICKS, familyIds, fmtYear, xToYear, yearToX, eraIndexOf } from "@/lib/timeline";
+import { sfx } from "@/lib/sound";
 
 export type EngineEls = {
   stage: HTMLElement;
@@ -123,6 +124,19 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
 
   // ───────── Bucle ─────────
   let lastEra = -2, lastYearTxt = "", lastZoom = "", vel = 0, raf = 0;
+
+  // ───────── Sonido: un tic cada vez que la aguja cruza una marca de la regla ─────────
+  const tickXs = TICKS.map((t) => ({ x: yearToX(t), major: MAJOR_TICKS.has(t) }));
+  const sound = sfx();
+  function soundCrossings(from: number, to: number) {
+    if (from === to) return;
+    const lo = Math.min(from, to), hi = Math.max(from, to);
+    let hit: { major: boolean } | null = null;
+    for (const t of tickXs) if (t.x > lo && t.x <= hi) { hit = t; if (t.major) break; }
+    if (!hit) return;
+    const speed = Math.min(Math.abs(to - from) / 60, 1);
+    sound.play(hit.major ? "tickMajor" : "tick", { pitch: 1 + speed * 0.12, volume: 0.75 + speed * 0.25 });
+  }
   function frame() {
     const px = cam.x;
     cam.x += (tgt.x - cam.x) * 0.1;
@@ -142,7 +156,11 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
     const txt = cam.x < 0 ? "Inicio" : fmtYear(year);
     if (txt !== lastYearTxt) { hudYear.textContent = txt; lastYearTxt = txt; }
     const ei = cam.x < 0 ? -1 : eraIndexOf(year);
-    if (ei !== lastEra) { eraBtns.forEach((b, i) => b.classList.toggle("active", i === ei)); lastEra = ei; }
+    if (ei !== lastEra) {
+      eraBtns.forEach((b, i) => b.classList.toggle("active", i === ei));
+      if (lastEra !== -2) sound.play("era", { minGap: 0 });
+      lastEra = ei;
+    } else soundCrossings(px, cam.x);
     const z = `${Math.round(cam.s * 100)}%`;
     if (z !== lastZoom) { zoomVal.textContent = z; lastZoom = z; }
     raf = requestAnimationFrame(frame);
@@ -155,7 +173,9 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
   let drag: Drag | null = null;
   const pointers = new Map<number, { x: number; y: number }>();
 
+  const unlockAudio = () => sound.unlock();
   const onDown = (e: PointerEvent) => {
+    unlockAudio();
     if (e.button !== 0 && e.pointerType === "mouse") return;
     pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
     if (pointers.size === 2) {
@@ -269,6 +289,7 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
     if (c) tilt(c, e);
   };
   const onKey = (e: KeyboardEvent) => {
+    unlockAudio();
     if (e.key === "Escape") return cb.onEscape();
     if (cb.isBlocked()) return;
     const step = 420 / tgt.s;
@@ -290,6 +311,9 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
   world.addEventListener("pointermove", onHoverMove);
   addEventListener("keydown", onKey);
   addEventListener("resize", clampTarget);
+  // Cualquier clic en la página (panel, menú) habilita el audio; la rueda lo intenta, aunque no siempre cuenta como gesto
+  document.addEventListener("pointerdown", unlockAudio, { capture: true, passive: true });
+  stage.addEventListener("wheel", unlockAudio, { passive: true });
 
   clampTarget();
   Object.assign(cam, tgt);
@@ -311,6 +335,8 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
       world.removeEventListener("pointerout", onOut);
       world.removeEventListener("pointermove", onHoverMove);
       removeEventListener("keydown", onKey);
+      document.removeEventListener("pointerdown", unlockAudio, { capture: true });
+      stage.removeEventListener("wheel", unlockAudio);
       removeEventListener("resize", clampTarget);
     },
   };

@@ -431,6 +431,7 @@ export default function Timeline({ initialId = null, extras }: { initialId?: str
   const world = useRef<HTMLDivElement>(null);
   const rulerTrack = useRef<HTMLDivElement>(null);
   const eraLayer = useRef<HTMLDivElement>(null);
+  const dots = useRef<HTMLDivElement>(null);
   const hudYear = useRef<HTMLSpanElement>(null);
   const zoomVal = useRef<HTMLSpanElement>(null);
   const eraNav = useRef<HTMLElement>(null);
@@ -460,7 +461,7 @@ export default function Timeline({ initialId = null, extras }: { initialId?: str
   useEffect(() => {
     const e = createEngine(
       {
-        stage: stage.current!, world: world.current!, rulerTrack: rulerTrack.current!, eraLayer: eraLayer.current!,
+        stage: stage.current!, world: world.current!, rulerTrack: rulerTrack.current!, eraLayer: eraLayer.current!, dots: dots.current!,
         hudYear: hudYear.current!, zoomVal: zoomVal.current!, eraNav: eraNav.current!,
       },
       {
@@ -528,6 +529,7 @@ export default function Timeline({ initialId = null, extras }: { initialId?: str
         </div>
       </header>
 
+      <div className="dots" ref={dots} aria-hidden="true"><i /><i /></div>
       <div className="era-layer" ref={eraLayer} aria-hidden="true"><EraMarks /></div>
 
       <main className="stage" ref={stage} tabIndex={0} aria-label="Línea de tiempo. Arrastra o usa la rueda para moverte.">

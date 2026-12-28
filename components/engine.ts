@@ -8,6 +8,7 @@ export type EngineEls = {
   world: HTMLElement;
   rulerTrack: HTMLElement;
   eraLayer: HTMLElement;
+  dots: HTMLElement;
   hudYear: HTMLElement;
   zoomVal: HTMLElement;
   eraNav: HTMLElement;
@@ -23,7 +24,7 @@ export type Engine = ReturnType<typeof createEngine>;
 const clamp = (v: number, a: number, b: number) => Math.max(a, Math.min(b, v));
 
 export function createEngine(els: EngineEls, cb: EngineCallbacks) {
-  const { stage, world, rulerTrack, eraLayer, hudYear, zoomVal, eraNav } = els;
+  const { stage, world, rulerTrack, eraLayer, dots, hudYear, zoomVal, eraNav } = els;
   const { maxX, minY, maxY } = LAYOUT.bounds;
   const cards = new Map<string, HTMLElement>();
   world.querySelectorAll<HTMLElement>(".card").forEach((el) => cards.set(el.dataset.id!, el));
@@ -150,6 +151,19 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
     const speed = Math.min(Math.abs(to - from) / 60, 1);
     sound.play(hit.major ? "tickMajor" : "tick", { pitch: 1 + speed * 0.12, volume: 0.75 + speed * 0.25 });
   }
+  // Trama de puntos del fondo: sigue a la cámara y, al alejar, los puntos intermedios se desvanecen para que no se amontone
+  let dotStep = 0;
+  function moveDots(x: number, y: number) {
+    let step = 16 * cam.s;
+    while (step < 12) step *= 2;
+    if (step !== dotStep) {
+      dotStep = step;
+      dots.style.setProperty("--step", `${step}px`);
+      dots.style.setProperty("--fine", clamp((step - 12) / 3, 0, 1).toFixed(3));
+    }
+    const tile = step * 2, wrap = (v: number) => ((v % tile) + tile) % tile;
+    dots.style.transform = `translate3d(${wrap(x)}px, ${wrap(y)}px, 0)`;
+  }
   function frame() {
     const px = cam.x;
     cam.x += (tgt.x - cam.x) * ease.pos;
@@ -160,10 +174,12 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
     if (still) { Object.assign(cam, tgt); vel = 0; }
 
     const k = reduced ? 1 : 1 - Math.min(Math.abs(vel) * 0.0025, 0.06);
-    world.style.transform = `translate3d(${innerWidth / 2 - cam.x * cam.s}px, ${innerHeight / 2 + 8 - cam.y * cam.s}px, 0) scale(${cam.s})`;
+    const ox = innerWidth / 2 - cam.x * cam.s, oy = innerHeight / 2 + 8 - cam.y * cam.s;
+    world.style.transform = `translate3d(${ox}px, ${oy}px, 0) scale(${cam.s})`;
+    moveDots(ox, oy);
     world.style.setProperty("--k", k.toFixed(4));
     if (Math.abs(cam.s - laidScale) > 0.0008) layoutScaled(cam.s);
-    const sx = `translate3d(${innerWidth / 2 - cam.x * cam.s}px,0,0)`;
+    const sx = `translate3d(${ox}px,0,0)`;
     rulerTrack.style.transform = sx;
     eraLayer.style.transform = sx;
 

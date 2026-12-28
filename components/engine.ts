@@ -24,7 +24,7 @@ const clamp = (v: number, a: number, b: number) => Math.max(a, Math.min(b, v));
 
 export function createEngine(els: EngineEls, cb: EngineCallbacks) {
   const { stage, world, rulerTrack, eraLayer, hudYear, zoomVal, eraNav } = els;
-  const { minX, maxX, minY, maxY } = LAYOUT.bounds;
+  const { maxX, minY, maxY } = LAYOUT.bounds;
   const cards = new Map<string, HTMLElement>();
   world.querySelectorAll<HTMLElement>(".card").forEach((el) => cards.set(el.dataset.id!, el));
   const linkEls = new Map<string, Element>();
@@ -34,13 +34,16 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
   const eraBtns = [...eraNav.querySelectorAll<HTMLElement>("button")];
 
   // ───────── Cámara ─────────
-  const homeX = () => minX + 100 + innerWidth / 2 - Math.min(innerWidth * 0.08, 120);
+  // La posición de la portada depende del ancho de pantalla (en móvil se acerca a la primera tarjeta)
+  const intro = world.querySelector<HTMLElement>(".intro")!;
+  let introX = intro.offsetLeft;
+  const homeX = () => introX + innerWidth / 2 - Math.min(innerWidth * 0.08, 120);
   const cam = { x: homeX(), y: 0, s: 1 };
   const tgt = { ...cam };
 
   function clampTarget() {
     const hw = innerWidth / 2 / tgt.s, hh = innerHeight / 2 / tgt.s;
-    tgt.x = clamp(tgt.x, minX + hw * 0.5, maxX - hw * 0.5);
+    tgt.x = clamp(tgt.x, introX - 100 + hw * 0.5, maxX - hw * 0.5);
     const yMin = minY + hh - 60, yMax = maxY - hh + 60;
     tgt.y = yMin > yMax ? 0 : clamp(tgt.y, yMin, yMax);
   }
@@ -158,10 +161,17 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
 
     const year = xToYear(cam.x);
     const txt = cam.x < 0 ? "Inicio" : fmtYear(year);
-    if (txt !== lastYearTxt) { hudYear.textContent = txt; lastYearTxt = txt; }
+    if (txt !== lastYearTxt) {
+      hudYear.textContent = txt;
+      hudYear.parentElement!.classList.toggle("home", cam.x < 0);
+      lastYearTxt = txt;
+    }
     const ei = cam.x < 0 ? -1 : eraIndexOf(year);
     if (ei !== lastEra) {
       eraBtns.forEach((b, i) => b.classList.toggle("active", i === ei));
+      // En pantallas estrechas el menú se desplaza: mantiene centrada la época activa
+      const btn = eraBtns[ei];
+      eraNav.scrollTo({ left: btn ? btn.offsetLeft - (eraNav.clientWidth - btn.offsetWidth) / 2 : 0, behavior: reduced ? "auto" : "smooth" });
       if (lastEra !== -2) sound.play("era", { minGap: 0 });
       lastEra = ei;
     } else soundCrossings(px, cam.x);
@@ -274,6 +284,10 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
     ["--rx", "--ry", "--px", "--py"].forEach((v) => card.style.removeProperty(v));
   }
 
+  const onResize = () => {
+    introX = intro.offsetLeft;
+    clampTarget();
+  };
   const onOver = (e: PointerEvent) => {
     if (drag) return;
     const c = (e.target as HTMLElement).closest<HTMLElement>(".card");
@@ -324,7 +338,7 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
   world.addEventListener("pointermove", onHoverMove);
   world.addEventListener("focusin", onFocusIn);
   addEventListener("keydown", onKey);
-  addEventListener("resize", clampTarget);
+  addEventListener("resize", onResize);
   // Cualquier clic en la página (panel, menú) habilita el audio; la rueda lo intenta, aunque no siempre cuenta como gesto
   document.addEventListener("pointerdown", unlockAudio, { capture: true, passive: true });
   stage.addEventListener("wheel", unlockAudio, { passive: true });
@@ -354,7 +368,7 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
       removeEventListener("keydown", onKey);
       document.removeEventListener("pointerdown", unlockAudio, { capture: true });
       stage.removeEventListener("wheel", unlockAudio);
-      removeEventListener("resize", clampTarget);
+      removeEventListener("resize", onResize);
     },
   };
 }

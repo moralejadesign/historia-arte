@@ -581,6 +581,7 @@ export default function Timeline({ initialId = null, extras }: { initialId?: str
       </div>
 
       <div className="hud">
+        <span className="hud-swipe">Desliza <i aria-hidden="true">→</i></span>
         <span className="hud-hint">Arrastra / scroll para moverte</span>
         <span className="hud-sep">/</span>
         <span className="hud-year" ref={hudYear}>—</span>

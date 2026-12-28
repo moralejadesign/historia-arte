@@ -1,6 +1,5 @@
 // "Qué mirar": puntos sobre la composición (coordenadas en el lienzo de 300×200) con lo que hay que observar.
-// La posición puede ser fija [x, y] o un ancla que registra el generador cuando el elemento cae en un lugar aleatorio.
-type Pos = [number, number] | string;
+type Pos = [number, number];
 export type Annotation = { at: Pos; title: string; note: string };
 
 const a = (at: Pos, title: string, note: string): Annotation => ({ at, title, note });
@@ -12,8 +11,8 @@ export const ANNOTATIONS: Record<string, Annotation[]> = {
     a([40, 175], "Roca", "La pared de la cueva es el soporte y su relieve da volumen."),
   ],
   rupestre: [
-    a("h0", "Mano en negativo", "Se soplaba pigmento alrededor de la mano apoyada en la roca."),
-    a("h1", "Pigmentos minerales", "Ocre rojo, carbón y caolín: los colores de la tierra."),
+    a([112, 96], "Mano en negativo", "Se soplaba pigmento alrededor de la mano apoyada en la roca."),
+    a([196, 96], "Pigmentos minerales", "Ocre rojo, carbón y caolín: los colores de la tierra."),
   ],
   megalitico: [
     a([52, 72], "Dintel", "Una piedra horizontal sobre dos verticales: el trilito."),
@@ -33,7 +32,7 @@ export const ANNOTATIONS: Record<string, Annotation[]> = {
     a([150, 13], "Greca", "El meandro, motivo geométrico griego por excelencia."),
   ],
   geometrico: [
-    a([150, 23], "Meandro", "Líneas quebradas continuas, sin principio ni fin."),
+    a([150, 24], "Meandro", "Líneas quebradas continuas, sin principio ni fin."),
     a([150, 100], "Franjas", "La vasija se decora en bandas horizontales."),
   ],
   arcaico: [
@@ -42,7 +41,7 @@ export const ANNOTATIONS: Record<string, Annotation[]> = {
     a([138, 160], "Pierna adelantada", "El primer paso hacia el movimiento."),
   ],
   clasico: [
-    a([150, 110], "Relieve", "Jinetes en procesión, como en el friso del Partenón."),
+    a([124, 100], "Relieve", "Jinetes en procesión, como en el friso del Partenón."),
     a([150, 10], "Policromía", "Los relieves griegos estaban pintados, no eran blancos."),
   ],
   helenistico: [
@@ -65,7 +64,7 @@ export const ANNOTATIONS: Record<string, Annotation[]> = {
   ],
   islamico: [
     a([150, 100], "Estrella de ocho puntas", "Geometría que se repite hasta el infinito."),
-    a([175, 100], "Teselado", "Sin figura humana en lo religioso: solo patrón."),
+    a([175, 125], "Teselado", "Sin figura humana en lo religioso: solo patrón."),
   ],
   mudejar: [
     a([150, 96], "Sebka", "Red de rombos de ladrillo de origen islámico."),
@@ -130,7 +129,7 @@ export const ANNOTATIONS: Record<string, Annotation[]> = {
     a([20, 20], "Rocalla", "Curvas y conchas decorativas."),
   ],
   neoclasicismo: [
-    a([150, 40], "Frontón", "Vuelta a la Antigüedad clásica."),
+    a([150, 42], "Frontón", "Vuelta a la Antigüedad clásica."),
     a([150, 106], "Columnas", "Orden, simetría y razón."),
   ],
   romanticismo: [
@@ -156,7 +155,7 @@ export const ANNOTATIONS: Record<string, Annotation[]> = {
   impresionismo: [
     a([200, 92], "Sol", "Color puro, sin mezclar en la paleta."),
     a([200, 140], "Reflejo", "Pinceladas sueltas que vibran sobre el agua."),
-    a([90, 148], "Instante", "Una escena captada al aire libre."),
+    a([88, 150], "Instante", "Una escena captada al aire libre."),
   ],
   neoimpresionismo: [
     a([60, 40], "Puntos de color", "Los colores se mezclan en el ojo, no en la paleta."),
@@ -219,10 +218,10 @@ export const ANNOTATIONS: Record<string, Annotation[]> = {
     a([120, 112], "Simultaneidad", "El movimiento descompuesto en fases."),
     a([220, 60], "Velocidad", "Diagonales que empujan hacia adelante."),
   ],
-  vorticismo: [a("v", "Vórtice", "Energía mecánica que converge en un punto.")],
+  vorticismo: [a([196, 76], "Vórtice", "Energía mecánica que converge en un punto.")],
   abstraccion: [
-    a("c0", "Forma pura", "No representa nada del mundo visible."),
-    a("c1", "Color autónomo", "El color vale por sí mismo, como la música."),
+    a([84, 74], "Forma pura", "No representa nada del mundo visible."),
+    a([214, 128], "Color autónomo", "El color vale por sí mismo, como la música."),
   ],
   suprematismo: [
     a([150, 80], "Cuadrado negro", "El grado cero de la pintura."),
@@ -231,15 +230,15 @@ export const ANNOTATIONS: Record<string, Annotation[]> = {
   constructivismo: [
     a([190, 70], "Círculo rojo", "Geometría con mensaje político."),
     a([150, 127], "Diagonal", "Dinamismo revolucionario."),
-    a([80, 172], "Tipografía", "Arte útil: carteles y propaganda."),
+    a([80, 177], "Tipografía", "Arte útil: carteles y propaganda."),
   ],
-  de_stijl: [a("g", "Retícula ortogonal", "Solo horizontales, verticales y colores primarios.")],
+  de_stijl: [a([232, 112], "Retícula ortogonal", "Solo horizontales, verticales y colores primarios.")],
   bauhaus: [
     a([75, 75], "Cuadrado azul", "Formas básicas, colores básicos."),
     a([190, 76], "Círculo rojo", "La forma sigue a la función."),
     a([210, 160], "Triángulo amarillo", "Una gramática para el diseño."),
   ],
-  op_art: [a("c", "Ilusión óptica", "Líneas estáticas que el ojo percibe en movimiento.")],
+  op_art: [a([150, 100], "Ilusión óptica", "Líneas estáticas que el ojo percibe en movimiento.")],
   dadaismo: [
     a([150, 100], "Azar", "Palabras y recortes sin lógica."),
     a([60, 40], "Antiarte", "Burla de las reglas del arte."),
@@ -275,21 +274,21 @@ export const ANNOTATIONS: Record<string, Annotation[]> = {
   ],
   minimalismo: [
     a([150, 100], "Repetición", "Unidades idénticas en serie."),
-    a([150, 168], "Espacio", "El vacío también forma parte de la obra."),
+    a([150, 172], "Espacio", "El vacío también forma parte de la obra."),
   ],
   land_art: [a([150, 100], "Espiral", "La obra se construye en el paisaje.")],
   conceptual: [
-    a([80, 80], "Definición", "La idea es la obra."),
-    a([242, 78], "Objeto", "La representación frente a la cosa."),
+    a([68, 82], "Definición", "La idea es la obra."),
+    a([164, 92], "Objeto", "La representación frente a la cosa."),
   ],
-  fluxus: [a([45, 38], "Partitura de evento", "Instrucciones para una acción cotidiana.")],
+  fluxus: [a([52, 43], "Partitura de evento", "Instrucciones para una acción cotidiana.")],
   performance: [
     a([150, 140], "Cuerpo", "El artista, en vivo ante el público."),
     a([150, 60], "Foco", "El tiempo real es el material."),
   ],
   arte_povera: [
     a([200, 150], "Trapos", "Materiales pobres contra el consumo."),
-    a([200, 30], "Neón", "Lo industrial junto a lo natural."),
+    a([192, 36], "Neón", "Lo industrial junto a lo natural."),
     a([70, 165], "Piedras", "La naturaleza en bruto."),
   ],
   contemporaneo: [

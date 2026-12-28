@@ -24,12 +24,12 @@ export const ANNOTATIONS: Record<string, Annotation[]> = {
     a([150, 182], "Ladrillo vidriado", "Azul lapislázuli con rosetas, como la Puerta de Ishtar."),
   ],
   egipcio: [
-    a([150, 110], "Pirámide", "Arquitectura funeraria pensada para la eternidad."),
+    a([232, 115], "Pirámide", "Arquitectura funeraria pensada para la eternidad."),
     a([38, 70], "Jeroglíficos", "Escritura en columnas y registros ordenados."),
-    a([210, 182], "Ojo de Horus", "Símbolo de protección y salud."),
+    a([210, 183], "Ojo de Horus", "Símbolo de protección y salud."),
   ],
   griego: [
-    a([150, 100], "Figuras negras", "Silueta negra sobre el naranja de la arcilla."),
+    a([122, 104], "Figuras negras", "Silueta negra sobre el naranja de la arcilla."),
     a([150, 13], "Greca", "El meandro, motivo geométrico griego por excelencia."),
   ],
   geometrico: [
@@ -37,16 +37,16 @@ export const ANNOTATIONS: Record<string, Annotation[]> = {
     a([150, 100], "Franjas", "La vasija se decora en bandas horizontales."),
   ],
   arcaico: [
-    a([150, 46], "Sonrisa arcaica", "Una sonrisa fija que da vida al rostro."),
+    a([150, 54], "Sonrisa arcaica", "Una sonrisa fija que da vida al rostro."),
     a([150, 100], "Frontalidad", "Simetría rígida heredada de Egipto."),
-    a([150, 160], "Pierna adelantada", "El primer paso hacia el movimiento."),
+    a([138, 160], "Pierna adelantada", "El primer paso hacia el movimiento."),
   ],
   clasico: [
     a([150, 110], "Relieve", "Jinetes en procesión, como en el friso del Partenón."),
     a([150, 10], "Policromía", "Los relieves griegos estaban pintados, no eran blancos."),
   ],
   helenistico: [
-    a([80, 55], "Alas desplegadas", "Movimiento y dramatismo frente a la calma clásica."),
+    a([84, 66], "Alas desplegadas", "Movimiento y dramatismo frente a la calma clásica."),
     a([150, 128], "Paños mojados", "La tela se pega al cuerpo y lo revela."),
     a([150, 180], "Proa", "Escenografía teatral, como la Victoria de Samotracia."),
   ],
@@ -56,7 +56,7 @@ export const ANNOTATIONS: Record<string, Annotation[]> = {
   ],
   bizantino: [
     a([40, 40], "Teselas doradas", "El oro crea un espacio sin tiempo ni lugar."),
-    a([150, 78], "Nimbo", "Figura frontal, plana y sagrada."),
+    a([111, 80], "Nimbo", "Figura frontal, plana y sagrada."),
   ],
   paleocristiano: [
     a([150, 88], "Crismón", "Monograma de Cristo formado por X y P."),
@@ -82,11 +82,11 @@ export const ANNOTATIONS: Record<string, Annotation[]> = {
   gotico_int: [
     a([150, 80], "Azul ultramar", "Pigmento de lapislázuli, más caro que el oro."),
     a([150, 12], "Orla", "Margen dorado con hojas y bayas."),
-    a([196, 100], "Castillo", "La vida cortesana, en detalle de miniatura."),
+    a([201, 90], "Castillo", "La vida cortesana, en detalle de miniatura."),
   ],
   precolombino: [
     a([150, 90], "Figura frontal", "Orfebrería en oro y tumbaga."),
-    a([45, 110], "Espiral", "Motivo cósmico recurrente."),
+    a([38, 112], "Espiral", "Motivo cósmico recurrente."),
   ],
   renacimiento: [
     a([150, 104], "Círculo y cuadrado", "El cuerpo humano como medida del mundo."),
@@ -107,7 +107,7 @@ export const ANNOTATIONS: Record<string, Annotation[]> = {
   ],
   manierismo: [
     a([150, 100], "Figura serpentinata", "Cuerpo alargado y retorcido."),
-    a([222, 150], "Color ácido", "Tonos irreales que inquietan."),
+    a([206, 130], "Color ácido", "Tonos irreales que inquietan."),
   ],
   barroco: [
     a([70, 150], "Diagonal", "La composición se mueve en diagonal."),
@@ -119,15 +119,15 @@ export const ANNOTATIONS: Record<string, Annotation[]> = {
   ],
   siglo_oro_nl: [
     a([50, 70], "Luz de ventana", "Luz natural lateral sobre la escena."),
-    a([150, 172], "Suelo ajedrezado", "Un interior burgués y cotidiano."),
+    a([80, 172], "Suelo ajedrezado", "Un interior burgués y cotidiano."),
   ],
   siglo_oro_es: [
     a([150, 50], "Fondo negro", "Objetos humildes en silencio."),
-    a([96, 74], "Membrillo colgado", "Geometría y devoción en lo cotidiano."),
+    a([85, 74], "Membrillo colgado", "Geometría y devoción en lo cotidiano."),
   ],
   rococo: [
-    a([164, 78], "Columpio", "Escena galante y despreocupada."),
-    a([60, 40], "Rocalla", "Curvas y conchas decorativas."),
+    a([161, 88], "Columpio", "Escena galante y despreocupada."),
+    a([20, 20], "Rocalla", "Curvas y conchas decorativas."),
   ],
   neoclasicismo: [
     a([150, 40], "Frontón", "Vuelta a la Antigüedad clásica."),
@@ -135,11 +135,11 @@ export const ANNOTATIONS: Record<string, Annotation[]> = {
   ],
   romanticismo: [
     a([100, 50], "Cielo tormentoso", "Lo sublime: la naturaleza sobrecoge."),
-    a([165, 122], "Barca", "El ser humano frente a la inmensidad."),
+    a([152, 112], "Caminante", "El ser humano frente a la inmensidad."),
   ],
   prerrafaelitas: [
     a([160, 146], "Figura en el agua", "Tema literario, pintado con detalle de joyero."),
-    a([150, 40], "Verde brillante", "Vegetación pintada del natural."),
+    a([150, 30], "Verde brillante", "Vegetación pintada del natural."),
   ],
   realismo: [
     a([140, 150], "Campesinos", "El trabajo, sin idealizar."),
@@ -151,7 +151,7 @@ export const ANNOTATIONS: Record<string, Annotation[]> = {
   ],
   muralismo: [
     a([150, 150], "Pueblo", "Figuras monumentales para todos."),
-    a([60, 60], "Arte público", "Muros de edificios públicos como soporte."),
+    a([50, 80], "Arte público", "Muros de edificios públicos como soporte."),
   ],
   impresionismo: [
     a([200, 92], "Sol", "Color puro, sin mezclar en la paleta."),
@@ -160,19 +160,19 @@ export const ANNOTATIONS: Record<string, Annotation[]> = {
   ],
   neoimpresionismo: [
     a([60, 40], "Puntos de color", "Los colores se mezclan en el ojo, no en la paleta."),
-    a([140, 140], "Silueta", "Formas sólidas y quietas."),
+    a([206, 150], "Silueta", "Formas sólidas y quietas."),
   ],
   postimpresionismo: [
-    a("s0", "Remolino", "Pincelada expresiva cargada de emoción."),
+    a([196, 58], "Remolino", "Pincelada expresiva cargada de emoción."),
     a([55, 120], "Ciprés", "Una forma que sube como una llama."),
   ],
   simbolismo: [
     a([150, 56], "Oro", "Atmósfera sagrada y misteriosa."),
-    a([150, 104], "Figura enigmática", "Sueño, mito y misterio."),
+    a([150, 84], "Figura enigmática", "Sueño, mito y misterio."),
   ],
   art_nouveau: [
     a([150, 172], "Línea en látigo", "Curvas inspiradas en tallos y raíces."),
-    a([150, 90], "Motivo vegetal", "La naturaleza como ornamento."),
+    a([53, 52], "Motivo vegetal", "La naturaleza como ornamento."),
   ],
   nabis: [
     a([60, 40], "Patrón decorativo", "Superficies tratadas como papel pintado."),
@@ -180,7 +180,7 @@ export const ANNOTATIONS: Record<string, Annotation[]> = {
   ],
   fauvismo: [
     a([60, 60], "Color arbitrario", "El color ya no imita la realidad."),
-    a([150, 96], "Forma simplificada", "Manchas planas y contundentes."),
+    a([108, 98], "Forma simplificada", "Manchas planas y contundentes."),
   ],
   expresionismo: [
     a([150, 80], "Rostro distorsionado", "La angustia deforma la figura."),
@@ -193,7 +193,7 @@ export const ANNOTATIONS: Record<string, Annotation[]> = {
   ],
   blaue_reiter: [
     a([150, 128], "Caballo azul", "El azul como color espiritual."),
-    a([60, 40], "Prismas", "Planos de color hacia la abstracción."),
+    a([50, 76], "Color plano", "Planos de color hacia la abstracción."),
   ],
   nueva_objetividad: [
     a([150, 86], "Retrato frío", "Contornos duros y mirada crítica."),
@@ -245,9 +245,9 @@ export const ANNOTATIONS: Record<string, Annotation[]> = {
     a([60, 40], "Antiarte", "Burla de las reglas del arte."),
   ],
   surrealismo: [
-    a([80, 120], "Sombra larga", "La luz irreal de un sueño."),
+    a([150, 188], "Sombra larga", "La luz irreal de un sueño."),
     a([210, 130], "Forma blanda", "Objetos imposibles."),
-    a([150, 130], "Horizonte infinito", "Un paisaje del inconsciente."),
+    a([128, 126], "Horizonte infinito", "Un paisaje del inconsciente."),
   ],
   exp_abstracto: [
     a([150, 100], "Gesto", "La pincelada como huella del cuerpo."),

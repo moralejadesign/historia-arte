@@ -260,7 +260,7 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
   function showAnim(card: HTMLElement) {
     if (reduced || card.querySelector(".anim")) return;
     const pic = card.querySelector(".pic");
-    if (!pic) return;
+    if (!pic || pic.hasAttribute("data-real")) return; // las obras reales no se animan
     const img = document.createElement("img");
     img.className = "anim";
     img.alt = "";

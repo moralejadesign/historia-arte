@@ -9,7 +9,7 @@ import { createEngine, type Engine } from "./engine";
 import { sfx } from "@/lib/sound";
 import { IndexPanel } from "./IndexPanel";
 import { go, pathFor } from "./nav";
-import { Works } from "./Works";
+import { Hero, Works } from "./Works";
 
 const { byId, principals, secondaries, links } = LAYOUT;
 // Orden cronológico para pasar de una corriente a la anterior o la siguiente
@@ -22,7 +22,7 @@ const idFromPath = (p: string) => {
 };
 
 // ───────── Lienzo estático (nunca se vuelve a renderizar; el motor lo mueve) ─────────
-const Canvas = memo(function Canvas({ home }: { home: boolean }) {
+const Canvas = memo(function Canvas({ home, extras }: { home: boolean; extras: Record<string, Extra> }) {
   // Cada página tiene un solo h1: el título del sitio en la portada, el de la corriente en su página
   const Title = home ? "h1" : "div";
   const ordered = [...principals, ...secondaries];
@@ -48,7 +48,9 @@ const Canvas = memo(function Canvas({ home }: { home: boolean }) {
         </div>
       </div>
 
-      {ordered.map((m, i) => (
+      {ordered.map((m, i) => {
+        const hero = extras[m.id].hero;
+        return (
         <a
           key={m.id}
           href={pathFor(m.id)}
@@ -65,7 +67,10 @@ const Canvas = memo(function Canvas({ home }: { home: boolean }) {
           }}
         >
           <span className="frame" data-frame={frameOf(m)}>
-            <span className="pic"><img src={artSrc(m.id)} alt="" width={300} height={200} decoding="async" draggable={false} /></span>
+            <span className="pic" data-real={hero ? "" : undefined}>
+              <img src={hero?.thumb ?? artSrc(m.id)} alt="" width={300} height={200} loading={hero ? "lazy" : undefined} decoding="async" draggable={false} />
+              {hero && <span className="pic-credit">{[hero.title, hero.artist].filter(Boolean).join(" · ")}</span>}
+            </span>
           </span>
           <span className="cap">
             <span className="cap-meta">
@@ -81,7 +86,8 @@ const Canvas = memo(function Canvas({ home }: { home: boolean }) {
             <span className="cap-name">{m.name}</span>
           </span>
         </a>
-      ))}
+        );
+      })}
     </>
   );
 });
@@ -229,6 +235,7 @@ function Panel({ id, asPage, onlyMain, extras, onGo, onClose, onResized }: { id:
   // El barrido de la imagen sigue el sentido del tiempo: hacia adelante entra desde la izquierda.
   const dir = m && prev ? (m.start >= byId[prev].start ? "fwd" : "rev") : "";
   const ex = m ? extras[m.id] : null;
+  const hero = ex?.hero;
   const order = onlyMain ? principals : CHRONO;
   const at = m ? order.indexOf(m) : -1;
   const Title = asPage ? "h1" : "h2";
@@ -273,6 +280,8 @@ function Panel({ id, asPage, onlyMain, extras, onGo, onClose, onResized }: { id:
             </header>
             <div className="p-cols">
             <div className="p-visual">
+            {hero && ex && <Hero key={`obra-${m.id}`} hero={hero} works={ex.works} frame={frameOf(m)} />}
+            {hero && <h3 className="p-label">Dibujo de la corriente</h3>}
             <div className="p-art frame" data-frame={frameOf(m)}>
               <div className="pic p-pic">
                 {prev && prev !== m.id && (
@@ -327,7 +336,8 @@ function Panel({ id, asPage, onlyMain, extras, onGo, onClose, onResized }: { id:
                 <div className="chips">{m.children.map((c) => <Chip key={c.id} m={c} onGo={onGo} />)}</div>
               </div>
             )}
-            <Works works={ex?.works ?? []} empty={ex?.noWorks} />
+            {!hero ? <Works works={ex?.works ?? []} empty={ex?.noWorks} />
+              : ex && ex.works.length > 1 && <Works title="Más obras en museos" works={ex.works.slice(1)} />}
             <List title="Rasgos" items={m.traits} />
             <List title="Artistas" items={m.artists} />
             <List title="Obras clave" items={m.works} />
@@ -398,7 +408,7 @@ function SoundToggle() {
         if (next) setTimeout(() => sfx().play("tickMajor", { minGap: 0 }), 30);
       }}
     >
-      <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+      <svg viewBox="0 0 16 16" width="17" height="17" aria-hidden="true">
         <path d="M2 6h3l4-3v10L5 10H2z" fill="currentColor" />
         {on ? (
           <path d="M11 5.5a3.5 3.5 0 0 1 0 5M12.8 3.6a6 6 0 0 1 0 8.8" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" />
@@ -499,7 +509,7 @@ export default function Timeline({ initialId = null, extras }: { initialId?: str
     <div className={"app" + (hideSec ? " hide-sec" : "")}>
       <header className="topbar">
         <a className="brand" href="/" aria-label="Volver al inicio" onClick={(e) => { e.preventDefault(); close(); engine.current?.goHome(); }}>
-          <span className="brand-mark" aria-hidden="true" />
+          <img className="brand-mark" src="/icon.svg" alt="" width={26} height={26} />
           <span className="brand-name">{SITE_TITLE}</span>
         </a>
         <nav className="eras" ref={eraNav} aria-label="Épocas">
@@ -508,11 +518,12 @@ export default function Timeline({ initialId = null, extras }: { initialId?: str
           ))}
         </nav>
         <div className="actions">
-          <button className="btn-ghost" aria-pressed={hideSec} onClick={() => setHideSec((v) => !v)}>
-            Solo principales
+          <button className="switch" role="switch" aria-checked={hideSec} title="Oculta las corrientes derivadas" onClick={() => setHideSec((v) => !v)}>
+            <i aria-hidden="true" /><span>Solo principales</span>
           </button>
-          <button className="btn-primary" ref={indexBtn} title="Buscar ( / )" onClick={() => setIndexOpen(true)}>
-            <span className="btn-long">Buscar en el </span>índice <span aria-hidden="true">›</span>
+          <button className="btn-search" ref={indexBtn} aria-label="Buscar corriente, artista u obra" onClick={() => setIndexOpen(true)}>
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M7 2.5a4.5 4.5 0 1 1 0 9a4.5 4.5 0 0 1 0-9M10.4 10.4L14 14" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" /></svg>
+            <span>Buscar</span><kbd>/</kbd>
           </button>
         </div>
       </header>
@@ -520,7 +531,7 @@ export default function Timeline({ initialId = null, extras }: { initialId?: str
       <div className="era-layer" ref={eraLayer} aria-hidden="true"><EraMarks /></div>
 
       <main className="stage" ref={stage} tabIndex={0} aria-label="Línea de tiempo. Arrastra o usa la rueda para moverte.">
-        <div className="world" ref={world}><Canvas home={!initialId} /></div>
+        <div className="world" ref={world}><Canvas home={!initialId} extras={extras} /></div>
       </main>
 
       <div className="ruler" aria-hidden="true">
@@ -535,10 +546,12 @@ export default function Timeline({ initialId = null, extras }: { initialId?: str
         <span className="hud-year" ref={hudYear}>—</span>
       </div>
 
-      <div className="zoom" aria-label="Zoom">
-        <button onClick={() => engine.current?.zoomBy(0.8)} aria-label="Alejar">−</button>
-        <span ref={zoomVal}>100%</span>
-        <button onClick={() => engine.current?.zoomBy(1.25)} aria-label="Acercar">+</button>
+      <div className="zoom" role="group" aria-label="Zoom y sonido">
+        <button onClick={() => engine.current?.zoomBy(0.8)} aria-label="Alejar" title="Alejar">−</button>
+        <button className="zoom-reset" title="Volver al 100 %" onClick={() => engine.current?.zoomBy(100 / (parseInt(zoomVal.current!.textContent!) || 100))}>
+          <span ref={zoomVal}>100%</span>
+        </button>
+        <button onClick={() => engine.current?.zoomBy(1.25)} aria-label="Acercar" title="Acercar">+</button>
         <SoundToggle />
       </div>
 

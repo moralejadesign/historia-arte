@@ -2,18 +2,52 @@
 
 import { getImageProps } from "next/image";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import type { Work } from "@/lib/extras";
+import type { Extra, Work } from "@/lib/extras";
 
 const credit = (w: Work) => [w.artist, w.date].filter(Boolean).join(" · ");
+const onCommons = (w: Work) => w.url.includes("wikimedia.org");
+
+/** Crédito de la foto, cuando su licencia obliga a citarla. */
+function PhotoCredit({ work }: { work: Work }) {
+  if (!work.photo) return null;
+  return work.license
+    ? <a className="photo-credit" href={work.license} target="_blank" rel="noopener noreferrer">{work.photo}</a>
+    : <span className="photo-credit">{work.photo}</span>;
+}
+
+// ───────── Obra que representa a la corriente, entera y enmarcada ─────────
+export function Hero({ hero, works, frame }: { hero: NonNullable<Extra["hero"]>; works: Work[]; frame: string }) {
+  const [open, setOpen] = useState<number | null>(null);
+  return (
+    <figure className="hero">
+      <button
+        className="p-art frame hero-frame"
+        data-frame={frame}
+        style={{ "--ar": hero.w / hero.h } as React.CSSProperties}
+        onClick={() => setOpen(0)}
+        aria-label={`Ampliar ${hero.title}`}
+      >
+        <span className="pic"><img src={hero.image} alt="" width={hero.w} height={hero.h} decoding="async" /></span>
+      </button>
+      <figcaption>
+        <strong>{hero.title}</strong>
+        {credit(hero) && <span>{credit(hero)}</span>}
+        <span>{hero.museum}</span>
+        <PhotoCredit work={hero} />
+      </figcaption>
+      {open !== null && <Lightbox works={works} index={open} onIndex={setOpen} onClose={() => setOpen(null)} />}
+    </figure>
+  );
+}
 
 // ───────── Obras reales de dominio público ─────────
-export function Works({ works, empty }: { works: Work[]; empty?: string }) {
+export function Works({ works, empty, title = "Obras en museos" }: { works: Work[]; empty?: string; title?: string }) {
   const [open, setOpen] = useState<number | null>(null);
   useEffect(() => setOpen(null), [works]);
 
   return (
     <div className="p-sec">
-      <h3>Obras en museos</h3>
+      <h3>{title}</h3>
       {works.length === 0 ? (
         <p className="works-empty">{empty}</p>
       ) : (
@@ -27,7 +61,7 @@ export function Works({ works, empty }: { works: Work[]; empty?: string }) {
               </button>
             ))}
           </div>
-          <p className="works-credit">Imágenes de dominio público (CC0) de The Met y el Cleveland Museum of Art.</p>
+          <p className="works-credit">Imágenes de dominio público o con licencia abierta: The Met, Cleveland Museum of Art y Wikimedia Commons.</p>
         </>
       )}
       {open !== null && works[open] && <Lightbox works={works} index={open} onIndex={setOpen} onClose={() => setOpen(null)} />}
@@ -69,9 +103,10 @@ function Lightbox({ works, index, onIndex, onClose }: { works: Work[]; index: nu
         <figcaption>
           <div>
             <strong>{w.title}</strong>
-            <span>{credit(w)}</span>
+            <span>{[credit(w), onCommons(w) && w.museum].filter(Boolean).join(" · ")}</span>
+            <PhotoCredit work={w} />
           </div>
-          <a href={w.url} target="_blank" rel="noopener noreferrer">{w.museum} ↗</a>
+          <a href={w.url} target="_blank" rel="noopener noreferrer">{onCommons(w) ? "Wikimedia Commons" : w.museum} ↗</a>
         </figcaption>
       </figure>
       {works.length > 1 && (
@@ -88,6 +123,10 @@ function Lightbox({ works, index, onIndex, onClose }: { works: Work[]; index: nu
 
 // Los originales de los museos pesan varios MB: se pide una versión optimizada y el original queda como respaldo.
 function WorkImage({ work }: { work: Work }) {
+  // Las obras representativas ya están optimizadas en el propio sitio
+  return work.image.startsWith("/") ? <img src={work.image} alt={work.title} /> : <RemoteImage work={work} />;
+}
+function RemoteImage({ work }: { work: Work }) {
   const [state, setState] = useState<"loading" | "ready" | "original">("loading");
   const { props } = getImageProps({
     src: work.image, alt: work.title, width: 1200, height: 1200, sizes: "(max-width: 900px) 100vw, 900px", loading: "eager",

@@ -48,7 +48,7 @@ export function IndexPanel({ open, extras, onGo, onClose }: { open: boolean; ext
         ) : (
           hits.map(({ m, why }) => (
             <a key={m.id} className="ix-hit" href={pathFor(m.id)} onClick={(e) => go(e, m.id, onGo)}>
-              <img src={`/art/${m.id}.svg`} alt="" width={60} height={40} decoding="async" />
+              <img src={extras[m.id].hero?.thumb ?? `/art/${m.id}.svg`} alt="" width={60} height={40} decoding="async" />
               <span className="ix-hit-name">{m.name}{why && <small>{why}</small>}</span>
               <span className="ix-hit-year">{fmtYear(m.start)}</span>
             </a>

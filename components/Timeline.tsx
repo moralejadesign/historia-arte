@@ -1,24 +1,30 @@
 "use client";
 
-import { memo, useCallback, useEffect, useRef, useState, type MouseEvent } from "react";
+import { memo, useCallback, useEffect, useRef, useState } from "react";
 import {
   ERAS, LAYOUT, MAJOR_TICKS, TICKS, TOTAL_X, eraFor, fmtRange, fmtYear, frameOf, yearToX, type Node,
 } from "@/lib/timeline";
-import type { Extra, Work } from "@/lib/extras";
+import type { Extra } from "@/lib/extras";
 import { createEngine, type Engine } from "./engine";
 import { sfx } from "@/lib/sound";
+import { IndexPanel } from "./IndexPanel";
+import { go, pathFor } from "./nav";
+import { Works } from "./Works";
 
 const { byId, principals, secondaries, links } = LAYOUT;
+// Orden cronológico para pasar de una corriente a la anterior o la siguiente
+const CHRONO = [...principals, ...secondaries].sort((a, b) => a.start - b.start);
 const SITE_TITLE = "Historia del Arte";
 const artSrc = (id: string, animated = false) => `/art/${id}${animated ? ".anim" : ""}.svg`;
-const pathFor = (id: string | null) => (id ? `/corriente/${id}` : "/");
 const idFromPath = (p: string) => {
   const m = p.match(/^\/corriente\/([^/]+)/);
   return m && byId[m[1]] ? m[1] : null;
 };
 
 // ───────── Lienzo estático (nunca se vuelve a renderizar; el motor lo mueve) ─────────
-const Canvas = memo(function Canvas() {
+const Canvas = memo(function Canvas({ home }: { home: boolean }) {
+  // Cada página tiene un solo h1: el título del sitio en la portada, el de la corriente en su página
+  const Title = home ? "h1" : "div";
   const ordered = [...principals, ...secondaries];
   return (
     <>
@@ -30,7 +36,7 @@ const Canvas = memo(function Canvas() {
         <span className="mono">
           40.000 años · {principals.length} corrientes principales · {secondaries.length} derivadas
         </span>
-        <h1>Historia<br />del arte</h1>
+        <Title className="intro-title">Historia<br />del arte</Title>
         <p>
           De las paredes de una cueva a los modelos generativos. Las tarjetas grandes son corrientes principales;
           las pequeñas nacieron de ellas y se conectan con una línea. Cada marco cambia con la época.
@@ -108,6 +114,25 @@ const EraMarks = memo(function EraMarks() {
 });
 
 // ───────── Panel de detalle ─────────
+/** Composición animada, o fija si se prefiere menos movimiento (algunas se animan dentro del propio SVG). */
+function Art({ id, ...img }: { id: string } & React.ComponentProps<"img">) {
+  return (
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcSet={artSrc(id)} />
+      <img {...img} src={artSrc(id, true)} width={300} height={200} />
+    </picture>
+  );
+}
+function Step({ m, dir, onGo }: { m?: Node; dir: "prev" | "next"; onGo: (id: string) => void }) {
+  if (!m) return <span />;
+  const label = dir === "prev" ? "Anterior" : "Siguiente";
+  return (
+    <a className={`p-step ${dir}`} href={pathFor(m.id)} aria-label={`${label}: ${m.name}`} onClick={(e) => go(e, m.id, onGo)}>
+      <small>{dir === "prev" ? `← ${label}` : `${label} →`}</small>
+      <span>{m.name}</span>
+    </a>
+  );
+}
 function Chip({ m, onGo }: { m: Node; onGo: (id: string) => void }) {
   return (
     <a className="chip" href={pathFor(m.id)} onClick={(e) => go(e, m.id, onGo)}>
@@ -116,12 +141,6 @@ function Chip({ m, onGo }: { m: Node; onGo: (id: string) => void }) {
     </a>
   );
 }
-function go(e: MouseEvent, id: string, onGo: (id: string) => void) {
-  if (e.metaKey || e.ctrlKey) return;
-  e.preventDefault();
-  onGo(id);
-}
-
 // ───────── Ancho del panel: riel arrastrable medido en caracteres ─────────
 const PANEL_DEFAULT = 460, PANEL_MIN = 380, PANEL_PAD = 56; // PANEL_PAD = relleno horizontal del cuerpo
 const WIDTH_KEY = "historia-arte:panel-width";
@@ -194,7 +213,7 @@ function usePanelWidth(onResized: () => void) {
   return { width, ch: toCh(width), dragging, onPointerDown, onKeyDown, reset, maxCh: () => toCh(maxW()) };
 }
 
-function Panel({ id, extras, onGo, onClose, onResized }: { id: string | null; extras: Record<string, Extra>; onGo: (id: string) => void; onClose: () => void; onResized: () => void }) {
+function Panel({ id, asPage, onlyMain, extras, onGo, onClose, onResized }: { id: string | null; asPage: boolean; onlyMain: boolean; extras: Record<string, Extra>; onGo: (id: string) => void; onClose: () => void; onResized: () => void }) {
   const bodyRef = useRef<HTMLDivElement>(null);
   const size = usePanelWidth(onResized);
   const [spot, setSpot] = useState<number | null>(null);
@@ -210,6 +229,9 @@ function Panel({ id, extras, onGo, onClose, onResized }: { id: string | null; ex
   // El barrido de la imagen sigue el sentido del tiempo: hacia adelante entra desde la izquierda.
   const dir = m && prev ? (m.start >= byId[prev].start ? "fwd" : "rev") : "";
   const ex = m ? extras[m.id] : null;
+  const order = onlyMain ? principals : CHRONO;
+  const at = m ? order.indexOf(m) : -1;
+  const Title = asPage ? "h1" : "h2";
   const s0 = m ? yearToX(m.start) / TOTAL_X : 0, s1 = m ? yearToX(m.end) / TOTAL_X : 0;
 
   return (
@@ -242,7 +264,7 @@ function Panel({ id, extras, onGo, onClose, onResized }: { id: string | null; ex
               <span className="tag">{m.parent ? "Derivada" : `Principal ${m.n}`}</span>
               <span>{eraFor(m).name}</span>
             </div>
-            <h2 className="p-title" id="pTitle">{m.name}</h2>
+            <Title className="p-title" id="pTitle">{m.name}</Title>
             <div className="p-dates">{fmtRange(m)}</div>
             <div className="p-place">{m.place}</div>
             <div className="p-bar" title="Posición en la línea de tiempo">
@@ -254,9 +276,9 @@ function Panel({ id, extras, onGo, onClose, onResized }: { id: string | null; ex
             <div className="p-art frame" data-frame={frameOf(m)}>
               <div className="pic p-pic">
                 {prev && prev !== m.id && (
-                  <img key={`out-${prev}`} className="out" src={artSrc(prev, true)} alt="" width={300} height={200} onAnimationEnd={() => setPrev(null)} />
+                  <Art key={`out-${prev}`} id={prev} className="out" alt="" onAnimationEnd={() => setPrev(null)} />
                 )}
-                <img key={m.id} className={dir ? `in ${dir}` : ""} src={artSrc(m.id, true)} alt={`Composición que evoca ${m.name}`} width={300} height={200} />
+                <Art key={m.id} id={m.id} className={dir ? `in ${dir}` : ""} alt={`Composición que evoca ${m.name}`} />
               </div>
               <div className="hotspots" key={`hs-${m.id}`}>
                 {ex?.ann.map((a, i) => (
@@ -314,6 +336,12 @@ function Panel({ id, extras, onGo, onClose, onResized }: { id: string | null; ex
           </>
         )}
       </div>
+      {at >= 0 && (
+        <nav className="p-steps" aria-label="Recorrer en orden cronológico">
+          <Step m={order[at - 1]} dir="prev" onGo={onGo} />
+          <Step m={order[at + 1]} dir="next" onGo={onGo} />
+        </nav>
+      )}
     </aside>
   );
 }
@@ -344,70 +372,6 @@ function Palette({ colors }: { colors: Extra["palette"] }) {
   );
 }
 
-// ───────── Obras reales de dominio público ─────────
-function Works({ works, empty }: { works: Work[]; empty?: string }) {
-  const [open, setOpen] = useState<number | null>(null);
-  useEffect(() => setOpen(null), [works]);
-  useEffect(() => {
-    if (open === null) return;
-    // Captura: Esc y flechas se resuelven aquí antes que el lienzo y el panel
-    const onKey = (e: KeyboardEvent) => {
-      if (!["Escape", "ArrowLeft", "ArrowRight"].includes(e.key)) return;
-      e.stopImmediatePropagation();
-      e.preventDefault();
-      if (e.key === "Escape") setOpen(null);
-      else setOpen((i) => (i === null ? i : (i + (e.key === "ArrowRight" ? 1 : -1) + works.length) % works.length));
-    };
-    addEventListener("keydown", onKey, true);
-    return () => removeEventListener("keydown", onKey, true);
-  }, [open, works.length]);
-  const w = open !== null ? works[open] : null;
-
-  return (
-    <div className="p-sec">
-      <h3>Obras en museos</h3>
-      {works.length === 0 ? (
-        <p className="works-empty">{empty}</p>
-      ) : (
-        <>
-          <div className="works">
-            {works.map((wk, i) => (
-              <button key={wk.url} className="work" onClick={() => setOpen(i)} aria-label={`Ver ${wk.title}`}>
-                <span className="work-img"><img src={wk.thumb} alt="" loading="lazy" decoding="async" /></span>
-                <span className="work-title">{wk.title}</span>
-                <span className="work-meta">{[wk.artist, wk.date].filter(Boolean).join(" · ")}</span>
-              </button>
-            ))}
-          </div>
-          <p className="works-credit">Imágenes de dominio público (CC0) de The Met y el Cleveland Museum of Art.</p>
-        </>
-      )}
-      {w && (
-        <div className="lightbox" role="dialog" aria-modal="true" aria-label={w.title} onClick={() => setOpen(null)}>
-          <figure onClick={(e) => e.stopPropagation()}>
-            <img key={w.image} src={w.image} alt={w.title} />
-            <figcaption>
-              <div>
-                <strong>{w.title}</strong>
-                <span>{[w.artist, w.date].filter(Boolean).join(" · ")}</span>
-              </div>
-              <a href={w.url} target="_blank" rel="noopener noreferrer">{w.museum} ↗</a>
-            </figcaption>
-          </figure>
-          {works.length > 1 && (
-            <>
-              <button className="lb-nav prev" aria-label="Anterior" onClick={(e) => { e.stopPropagation(); setOpen((open! - 1 + works.length) % works.length); }}>‹</button>
-              <button className="lb-nav next" aria-label="Siguiente" onClick={(e) => { e.stopPropagation(); setOpen((open! + 1) % works.length); }}>›</button>
-            </>
-          )}
-          <button className="panel-close lb-close" aria-label="Cerrar" onClick={() => setOpen(null)}>×</button>
-          <span className="lb-count mono">{open! + 1} / {works.length}</span>
-        </div>
-      )}
-    </div>
-  );
-}
-
 function List({ title, items }: { title: string; items: string[] }) {
   return (
     <div className="p-sec">
@@ -416,35 +380,6 @@ function List({ title, items }: { title: string; items: string[] }) {
     </div>
   );
 }
-
-// ───────── Índice ─────────
-const IndexList = memo(function IndexList({ onGo }: { onGo: (id: string) => void }) {
-  return (
-    <>
-      {ERAS.map((era, i) => {
-        const ps = principals.filter((p) => eraFor(p).id === era.id);
-        if (!ps.length) return null;
-        return (
-          <div className="ix-era" key={era.id}>
-            <span className="mono">{String(i + 1).padStart(2, "0")} / {era.name}</span>
-            {ps.map((p) => (
-              <div key={p.id}>
-                <a className="ix-row" href={pathFor(p.id)} onClick={(e) => go(e, p.id, onGo)}>
-                  <span>{p.name}</span><span>{fmtYear(p.start)}</span>
-                </a>
-                {p.children.map((c) => (
-                  <a key={c.id} className="ix-row sec" href={pathFor(c.id)} onClick={(e) => go(e, c.id, onGo)}>
-                    <span>{c.name}</span><span>{fmtYear(c.start)}</span>
-                  </a>
-                ))}
-              </div>
-            ))}
-          </div>
-        );
-      })}
-    </>
-  );
-});
 
 // ───────── Sonido ─────────
 function SoundToggle() {
@@ -505,6 +440,11 @@ export default function Timeline({ initialId = null, extras }: { initialId?: str
     document.title = id ? `${byId[id].name} · ${SITE_TITLE}` : SITE_TITLE;
   }, []);
   const close = useCallback(() => open(null), [open]);
+  const indexBtn = useRef<HTMLButtonElement>(null);
+  const closeIndex = useCallback(() => {
+    setIndexOpen(false);
+    indexBtn.current?.focus();
+  }, []);
 
   // Motor
   useEffect(() => {
@@ -515,7 +455,7 @@ export default function Timeline({ initialId = null, extras }: { initialId?: str
       },
       {
         onOpen: (id) => open(id),
-        onEscape: () => (state.current.indexOpen ? setIndexOpen(false) : open(null)),
+        onEscape: () => (state.current.indexOpen ? closeIndex() : open(null)),
         isBlocked: () => state.current.indexOpen,
         panelWidth: () => panelRef.current?.querySelector<HTMLElement>(".panel")?.offsetWidth ?? 460,
       },
@@ -527,10 +467,18 @@ export default function Timeline({ initialId = null, extras }: { initialId?: str
     const onPop = () => open(idFromPath(location.pathname), false);
     addEventListener("timeline:open", onKeyOpen);
     addEventListener("popstate", onPop);
+    // "/" abre el buscador desde cualquier parte
+    const onSlash = (ev: KeyboardEvent) => {
+      if (ev.key !== "/" || ev.metaKey || ev.ctrlKey || state.current.indexOpen || document.querySelector("dialog[open]")) return;
+      ev.preventDefault();
+      setIndexOpen(true);
+    };
+    addEventListener("keydown", onSlash);
     return () => {
       e.destroy();
       removeEventListener("timeline:open", onKeyOpen);
       removeEventListener("popstate", onPop);
+      removeEventListener("keydown", onSlash);
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
@@ -563,8 +511,8 @@ export default function Timeline({ initialId = null, extras }: { initialId?: str
           <button className="btn-ghost" aria-pressed={hideSec} onClick={() => setHideSec((v) => !v)}>
             Solo principales
           </button>
-          <button className="btn-primary" onClick={() => setIndexOpen(true)}>
-            Índice <span aria-hidden="true">›</span>
+          <button className="btn-primary" ref={indexBtn} title="Buscar ( / )" onClick={() => setIndexOpen(true)}>
+            <span className="btn-long">Buscar en el </span>índice <span aria-hidden="true">›</span>
           </button>
         </div>
       </header>
@@ -572,7 +520,7 @@ export default function Timeline({ initialId = null, extras }: { initialId?: str
       <div className="era-layer" ref={eraLayer} aria-hidden="true"><EraMarks /></div>
 
       <main className="stage" ref={stage} tabIndex={0} aria-label="Línea de tiempo. Arrastra o usa la rueda para moverte.">
-        <div className="world" ref={world}><Canvas /></div>
+        <div className="world" ref={world}><Canvas home={!initialId} /></div>
       </main>
 
       <div className="ruler" aria-hidden="true">
@@ -595,16 +543,10 @@ export default function Timeline({ initialId = null, extras }: { initialId?: str
       </div>
 
       <div ref={panelRef}>
-        <Panel id={activeId} extras={extras} onGo={open} onClose={close} onResized={() => engine.current?.refocus()} />
+        <Panel id={activeId} asPage={!!initialId} onlyMain={hideSec} extras={extras} onGo={open} onClose={close} onResized={() => engine.current?.refocus()} />
       </div>
 
-      <div className={"index" + (indexOpen ? " open" : "")} aria-hidden={!indexOpen}>
-        <div className="index-head">
-          <span className="mono">Índice de corrientes</span>
-          <button className="panel-close" onClick={() => setIndexOpen(false)} aria-label="Cerrar índice">×</button>
-        </div>
-        <div className="index-body"><IndexList onGo={open} /></div>
-      </div>
+      <IndexPanel open={indexOpen} extras={extras} onGo={open} onClose={closeIndex} />
     </div>
   );
 }

@@ -46,6 +46,7 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
     tgt.x = clamp(tgt.x, introX - 100 + hw * 0.5, maxX - hw * 0.5);
     const yMin = minY + hh - 60, yMax = maxY - hh + 60;
     tgt.y = yMin > yMax ? 0 : clamp(tgt.y, yMin, yMax);
+    wake();
   }
   function flyTo(x: number, y: number, s?: number) {
     if (s) tgt.s = s;
@@ -130,7 +131,12 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
   }
 
   // ───────── Bucle ─────────
-  let lastEra = -2, lastYearTxt = "", lastZoom = "", vel = 0, raf = 0;
+  // Se detiene cuando la cámara llega a su destino; cualquier cambio de destino lo despierta.
+  let lastEra = -2, lastYearTxt = "", lastZoom = "", vel = 0, raf = 0, dead = false;
+  const ease = reduced ? { pos: 1, zoom: 1 } : { pos: 0.1, zoom: 0.12 };
+  function wake() {
+    if (!raf && !dead) raf = requestAnimationFrame(frame);
+  }
 
   // ───────── Sonido: un tic cada vez que la aguja cruza una marca de la regla ─────────
   const tickXs = TICKS.map((t) => ({ x: yearToX(t), major: MAJOR_TICKS.has(t) }));
@@ -146,12 +152,14 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
   }
   function frame() {
     const px = cam.x;
-    cam.x += (tgt.x - cam.x) * 0.1;
-    cam.y += (tgt.y - cam.y) * 0.1;
-    cam.s += (tgt.s - cam.s) * 0.12;
+    cam.x += (tgt.x - cam.x) * ease.pos;
+    cam.y += (tgt.y - cam.y) * ease.pos;
+    cam.s += (tgt.s - cam.s) * ease.zoom;
     vel = vel * 0.8 + (cam.x - px) * 0.2;
+    const still = Math.abs(tgt.x - cam.x) < 0.05 && Math.abs(tgt.y - cam.y) < 0.05 && Math.abs(tgt.s - cam.s) < 0.0002 && Math.abs(vel) < 0.05;
+    if (still) { Object.assign(cam, tgt); vel = 0; }
 
-    const k = 1 - Math.min(Math.abs(vel) * 0.0025, 0.06);
+    const k = reduced ? 1 : 1 - Math.min(Math.abs(vel) * 0.0025, 0.06);
     world.style.transform = `translate3d(${innerWidth / 2 - cam.x * cam.s}px, ${innerHeight / 2 + 8 - cam.y * cam.s}px, 0) scale(${cam.s})`;
     world.style.setProperty("--k", k.toFixed(4));
     if (Math.abs(cam.s - laidScale) > 0.0008) layoutScaled(cam.s);
@@ -177,7 +185,7 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
     } else soundCrossings(px, cam.x);
     const z = `${Math.round(cam.s * 100)}%`;
     if (z !== lastZoom) { zoomVal.textContent = z; lastZoom = z; }
-    raf = requestAnimationFrame(frame);
+    raf = still ? 0 : requestAnimationFrame(frame);
   }
 
   // ───────── Entrada ─────────
@@ -345,7 +353,6 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
 
   clampTarget();
   Object.assign(cam, tgt);
-  raf = requestAnimationFrame(frame);
 
   return {
     setActive,
@@ -355,6 +362,7 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
     /** Vuelve a centrar la tarjeta activa en el espacio libre (p. ej. tras cambiar el ancho del panel). */
     refocus: () => { if (activeId) { const id = activeId; setActive(null); setActive(id); } },
     destroy() {
+      dead = true;
       cancelAnimationFrame(raf);
       stage.removeEventListener("pointerdown", onDown);
       stage.removeEventListener("pointermove", onMove);

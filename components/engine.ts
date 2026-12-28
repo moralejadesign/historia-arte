@@ -96,10 +96,14 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
     setFocus(id);
     if (!id) return;
     cards.get(id)?.classList.add("active");
-    const m = LAYOUT.byId[id];
-    const pw = innerWidth > 700 ? cb.panelWidth() : 0;
-    flyTo(m.x + m.w / 2 + pw / 2 / tgt.s, m.y + m.h / 2 - 20);
+    centerOn(id);
     if (instant) Object.assign(cam, tgt);
+  }
+  /** Centra una tarjeta en el espacio que deja libre el panel, si está abierto. */
+  function centerOn(id: string) {
+    const m = LAYOUT.byId[id];
+    const pw = activeId && innerWidth > 700 ? cb.panelWidth() : 0;
+    flyTo(m.x + m.w / 2 + pw / 2 / tgt.s, m.y + m.h / 2 - 20);
   }
 
   // ───────── Regla y épocas escaladas ─────────
@@ -177,6 +181,8 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
   const onDown = (e: PointerEvent) => {
     unlockAudio();
     if (e.button !== 0 && e.pointerType === "mouse") return;
+    // ⌘/Ctrl+clic es del navegador (abrir en otra pestaña): capturar el puntero le quitaría el clic al enlace
+    if (e.pointerType === "mouse" && (e.metaKey || e.ctrlKey)) return;
     pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
     if (pointers.size === 2) {
       const [a, b] = [...pointers.values()];
@@ -288,10 +294,17 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
     const c = (e.target as HTMLElement).closest<HTMLElement>(".card");
     if (c) tilt(c, e);
   };
+  // Al recorrer las tarjetas con el teclado, la cámara sigue al foco
+  const onFocusIn = (e: FocusEvent) => {
+    const c = (e.target as HTMLElement).closest<HTMLElement>(".card");
+    if (c && !drag && c.matches(":focus-visible")) centerOn(c.dataset.id!);
+  };
   const onKey = (e: KeyboardEvent) => {
     unlockAudio();
     if (e.key === "Escape") return cb.onEscape();
     if (cb.isBlocked()) return;
+    if (e.metaKey || e.ctrlKey || e.altKey) return; // atajos del navegador (zoom, atrás…)
+    if (e.target instanceof Element && e.target.closest(".panel")) return; // leyendo el panel: las flechas lo desplazan a él
     const step = 420 / tgt.s;
     if (e.key === "ArrowRight") { tgt.x += step; clampTarget(); }
     if (e.key === "ArrowLeft") { tgt.x -= step; clampTarget(); }
@@ -309,6 +322,7 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
   world.addEventListener("pointerover", onOver);
   world.addEventListener("pointerout", onOut);
   world.addEventListener("pointermove", onHoverMove);
+  world.addEventListener("focusin", onFocusIn);
   addEventListener("keydown", onKey);
   addEventListener("resize", clampTarget);
   // Cualquier clic en la página (panel, menú) habilita el audio; la rueda lo intenta, aunque no siempre cuenta como gesto
@@ -336,6 +350,7 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
       world.removeEventListener("pointerover", onOver);
       world.removeEventListener("pointerout", onOut);
       world.removeEventListener("pointermove", onHoverMove);
+      world.removeEventListener("focusin", onFocusIn);
       removeEventListener("keydown", onKey);
       document.removeEventListener("pointerdown", unlockAudio, { capture: true });
       stage.removeEventListener("wheel", unlockAudio);

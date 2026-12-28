@@ -216,7 +216,7 @@ function Panel({ id, extras, onGo, onClose, onResized }: { id: string | null; ex
     <aside
       className={"panel" + (id ? " open" : "") + (size.dragging ? " resizing" : "")}
       style={{ "--pw": `${size.width}px` } as React.CSSProperties}
-      aria-hidden={!id}
+      inert={!id}
       aria-labelledby="pTitle"
     >
       <div className="p-rail" onPointerDown={size.onPointerDown} onDoubleClick={size.reset}>
@@ -234,7 +234,7 @@ function Panel({ id, extras, onGo, onClose, onResized }: { id: string | null; ex
         <span className="p-readout">{size.ch}ch</span>
       </div>
       <button className="panel-close" onClick={onClose} aria-label="Cerrar">×</button>
-      <div className="panel-body" ref={bodyRef}>
+      <div className="panel-body" ref={bodyRef} tabIndex={-1}>
         {m && (
           <>
             <header className="p-head">
@@ -490,11 +490,15 @@ export default function Timeline({ initialId = null, extras }: { initialId?: str
   const zoomVal = useRef<HTMLSpanElement>(null);
   const eraNav = useRef<HTMLElement>(null);
   const panelRef = useRef<HTMLDivElement>(null);
-  const state = useRef({ indexOpen, hideSec });
-  state.current = { indexOpen, hideSec };
+  const state = useRef({ activeId, indexOpen, hideSec });
+  state.current = { activeId, indexOpen, hideSec };
 
   const open = useCallback((id: string | null, push = true) => {
     if (id && state.current.hideSec && byId[id].parent) setHideSec(false);
+    // Al cerrar, el panel queda inerte: si tenía el foco, vuelve a la tarjeta
+    if (!id && state.current.activeId && document.activeElement?.closest(".panel")) {
+      world.current?.querySelector<HTMLElement>(`.card[data-id="${state.current.activeId}"]`)?.focus({ preventScroll: true });
+    }
     setIndexOpen(false);
     setActiveId(id);
     if (push && location.pathname !== pathFor(id)) history.pushState(null, "", pathFor(id));

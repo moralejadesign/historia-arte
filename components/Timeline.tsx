@@ -10,6 +10,7 @@ import { sfx } from "@/lib/sound";
 import { IndexPanel } from "./IndexPanel";
 import { artistPath, go, pathFor } from "./nav";
 import { artistBySlug, artistOf, mainMovement, movementsOf } from "@/lib/artists";
+import { BrandName, Headline } from "./Headline";
 import { ArtistNav, Prose } from "./ArtistLink";
 import { ArtistList, ArtistSheet } from "./ArtistSheet";
 import { Hero, Works } from "./Works";
@@ -45,10 +46,10 @@ const Canvas = memo(function Canvas({ home, extras }: { home: boolean; extras: R
         <span className="mono">
           40.000 años · {principals.length} corrientes principales · {secondaries.length} derivadas
         </span>
-        <Title className="intro-title">Historia<br />del arte</Title>
+        <Headline as={Title} />
         <p>
-          De las paredes de una cueva a los modelos generativos. Las tarjetas grandes son corrientes principales;
-          las pequeñas nacieron de ellas y se conectan con una línea. Cada marco cambia con la época.
+          Todo empezó con una mano en la pared de una cueva. Desde entonces, cada generación ha roto las reglas de la anterior.
+          Esta es la historia de esa rebeldía, de Altamira a la inteligencia artificial.
         </p>
         <div className="legend">
           <span><i className="lp" />Principal</span>
@@ -564,8 +565,8 @@ export default function Timeline({ initialId: initialMovement = null, initialArt
     <div className={"app" + (hideSec ? " hide-sec" : "")}>
       <header className="topbar">
         <a className="brand" href="/" aria-label="Volver al inicio" onClick={(e) => { e.preventDefault(); close(); engine.current?.goHome(); }}>
-          <img className="brand-mark" src="/icon.svg" alt="" width={26} height={26} />
-          <span className="brand-name">{SITE_TITLE}</span>
+          <img className="brand-mark" src="/icon.svg" alt="" width={16} height={16} />
+          <BrandName />
         </a>
         <nav className="eras" ref={eraNav} aria-label="Épocas">
           {ERAS.map((e, i) => (

@@ -621,6 +621,7 @@ a.photo-credit:hover { color: var(--fg); text-decoration: underline; }
 .a-back { display: inline-block; margin-right: 44px; padding: 4px 0; color: #6b8cff; }
 .a-back:hover { color: var(--fg); }
 .a-top { margin-top: 22px; }
+.initials { flex-shrink: 0; display: block; border-radius: 3px; background: #151515; color: var(--fg); }
 .a-top .p-desc { margin-top: 0; }
 .a-portrait { margin: 0 0 20px; width: 180px; }
 .a-portrait img { display: block; width: 180px; height: 180px; border-radius: 3px; }

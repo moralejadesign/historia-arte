@@ -4,7 +4,7 @@ import { memo, useEffect, useMemo, useRef, useState } from "react";
 import type { Extra } from "@/lib/extras";
 import { search, searchArtists, type Hit } from "@/lib/search";
 import { ERAS, LAYOUT, eraFor, fmtYear } from "@/lib/timeline";
-import { artistThumb } from "./ArtistSheet";
+import { ArtistThumb } from "./ArtistThumb";
 import { artistPath, go, pathFor } from "./nav";
 
 export function IndexPanel({ open, extras, onGo, onArtist, onClose }: { open: boolean; onArtist: (slug: string) => void; extras: Record<string, Extra>; onGo: (id: string) => void; onClose: () => void }) {
@@ -67,7 +67,7 @@ export function IndexPanel({ open, extras, onGo, onArtist, onClose }: { open: bo
             {named.map(row)}
             {people.map((a) => (
               <a key={a.slug} className="ix-hit" href={artistPath(a.slug)} onClick={(e) => go(e, a.slug, onArtist)}>
-                <img src={artistThumb(a, extras)} alt="" width={60} height={40} decoding="async" />
+                <ArtistThumb a={a} extras={extras} width={60} height={40} />
                 <span className="ix-hit-name">{a.name}<small>Artista</small></span>
                 <span className="ix-hit-year">{a.dates}</span>
               </a>

@@ -5,13 +5,14 @@ import { artistFor, movementsOf, portraits, worksOf, type Artist } from "@/lib/a
 import type { Extra } from "@/lib/extras";
 import type { Node } from "@/lib/timeline";
 import { Prose } from "./ArtistLink";
+import { ArtistThumb } from "./ArtistThumb";
 import { artistPath, go } from "./nav";
 import { PhotoCredit, Works } from "./Works";
 
 type Extras = Record<string, Extra>;
 
-/** Imagen que identifica al artista: su retrato o, si no hay, una de sus obras. */
-export const artistThumb = (a: Artist, extras: Extras) => portraits[a.slug]?.src ?? worksOf(a, extras)[0]?.thumb;
+/** Obra aún protegida: artistas que viven o que murieron hace menos de 80 años. */
+const inCopyright = (a: Artist) => /^(n\.|Activo desde)/.test(a.dates) || Number(a.dates.match(/\d{4}$/)?.[0]) >= new Date().getFullYear() - 80;
 
 /** Lista de artistas de una corriente: quienes tienen ficha llevan a ella. */
 export function ArtistList({ names, extras, onArtist }: { names: string[]; extras: Extras; onArtist: (slug: string) => void }) {
@@ -25,7 +26,7 @@ export function ArtistList({ names, extras, onArtist }: { names: string[]; extra
           return (
             <li key={n} className="has-sheet">
               <a href={artistPath(a.slug)} onClick={(e) => go(e, a.slug, onArtist)}>
-                <img src={artistThumb(a, extras)} alt="" width={60} height={60} loading="lazy" decoding="async" />
+                <ArtistThumb a={a} extras={extras} width={60} height={60} />
                 <span>{a.name}<small>{a.dates}</small></span>
                 <i aria-hidden="true">→</i>
               </a>
@@ -67,9 +68,11 @@ export function ArtistSheet({ a, from, extras, Title, chip, onBack }: {
           </div>
         </div>
       </div>
-      <Works title="Obras principales" works={works} />
+      {(works.length > 0 || inCopyright(a)) && (
+        <Works title="Obras principales" works={works} empty="Sus obras tienen derechos de autor, por eso aquí no mostramos imágenes. Estas son algunas de las más importantes." />
+      )}
       <div className="p-sec">
-        <h3>Otras obras clave</h3>
+        <h3>{works.length > 0 ? "Otras obras clave" : "Obras clave"}</h3>
         <ul>{a.key.map((k) => <li key={k}>{k}</li>)}</ul>
       </div>
     </>

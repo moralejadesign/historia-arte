@@ -1,0 +1,3137 @@
+{
+  "prehistorico": [
+    {
+      "title": "Pinturas de Lascaux",
+      "artist": "",
+      "date": "h. 17000 a. C.",
+      "museum": "Montignac, Francia",
+      "url": "https://commons.wikimedia.org/wiki/File:Lascaux_painting.jpg",
+      "thumb": "/obras/mas/Q172125.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Lascaux_painting.jpg"
+    },
+    {
+      "title": "Rinoceronte de la cueva de Chauvet",
+      "artist": "",
+      "date": "h. 30000 a. C.",
+      "museum": "Vallon-Pont-d'Arc, Francia",
+      "url": "https://commons.wikimedia.org/wiki/File:Rhinoc%C3%A9ros_grotte_Chauvet.jpg",
+      "thumb": "/obras/mas/Q374096.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Rhinoc%C3%A9ros_grotte_Chauvet.jpg/1920px-Rhinoc%C3%A9ros_grotte_Chauvet.jpg"
+    },
+    {
+      "title": "Venus de Willendorf",
+      "artist": "",
+      "date": "h. 28000 a. C.",
+      "museum": "Museo de Historia Natural, Viena",
+      "url": "https://commons.wikimedia.org/wiki/File:Venus_von_Willendorf_01.jpg",
+      "thumb": "/obras/mas/Q131397.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Venus_von_Willendorf_01.jpg",
+      "photo": "Foto: User:MatthiasKabel, CC BY 2.5",
+      "license": "https://creativecommons.org/licenses/by/2.5"
+    },
+    {
+      "title": "Dama de Brassempouy",
+      "artist": "",
+      "date": "h. 23000 a. C.",
+      "museum": "Museo de Arqueología Nacional, Saint-Germain-en-Laye",
+      "url": "https://commons.wikimedia.org/wiki/File:Venus_de_Brassempouy.jpg",
+      "thumb": "/obras/mas/Q849063.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/26/Venus_de_Brassempouy.jpg"
+    }
+  ],
+  "rupestre": [
+    {
+      "title": "Antílope durmiente (grabado)",
+      "artist": "",
+      "date": "",
+      "museum": "Tin Taghirt, Tassili n'Ajjer, Argelia",
+      "url": "https://commons.wikimedia.org/wiki/File:Sleeping_Antelope_Tin_Taghirt.jpg",
+      "thumb": "/obras/mas/Q190048.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Sleeping_Antelope_Tin_Taghirt.jpg/1920px-Sleeping_Antelope_Tin_Taghirt.jpg",
+      "photo": "Foto: Linus Wolf, CC BY-SA 3.0",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "title": "Abrigos de Bhimbetka",
+      "artist": "",
+      "date": "",
+      "museum": "Madhya Pradesh, India",
+      "url": "https://commons.wikimedia.org/wiki/File:Bhimbetka_Cave_Paintings.jpg",
+      "thumb": "/obras/mas/Q331603.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Bhimbetka_Cave_Paintings.jpg",
+      "photo": "Foto: Raveesh Vyas, CC BY-SA 2.0",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "title": "Pinturas de la Serra da Capivara",
+      "artist": "",
+      "date": "",
+      "museum": "Piauí, Brasil",
+      "url": "https://commons.wikimedia.org/wiki/File:Pintura_rupestre_no_Parque_Nacional_Serra_da_Capivara_(0356).jpg",
+      "thumb": "/obras/mas/Q267394.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Pintura_rupestre_no_Parque_Nacional_Serra_da_Capivara_%280356%29.jpg/1920px-Pintura_rupestre_no_Parque_Nacional_Serra_da_Capivara_%280356%29.jpg",
+      "photo": "Foto: Mateus S. Figueiredo, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "Pinturas de Nourlangie",
+      "artist": "",
+      "date": "",
+      "museum": "Kakadu, Australia",
+      "url": "https://commons.wikimedia.org/wiki/File:Nourlangie_Rock_Art_1.jpg",
+      "thumb": "/obras/mas/Q189657.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Nourlangie_Rock_Art_1.jpg"
+    }
+  ],
+  "megalitico": [
+    {
+      "title": "Alineamientos de Carnac",
+      "artist": "",
+      "date": "h. 4500–3300 a. C.",
+      "museum": "Bretaña, Francia",
+      "url": "https://commons.wikimedia.org/wiki/File:France-Carnac-Alignement_de_Kermario.jpg",
+      "thumb": "/obras/mas/Q833850.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/France-Carnac-Alignement_de_Kermario.jpg/1920px-France-Carnac-Alignement_de_Kermario.jpg",
+      "photo": "Foto: --Pinpin 17:43, 1 August 2006 (UTC), CC BY-SA 3.0",
+      "license": "http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "title": "Dolmen de Menga",
+      "artist": "",
+      "date": "h. 3700 a. C.",
+      "museum": "Antequera, Málaga",
+      "url": "https://commons.wikimedia.org/wiki/File:Dolmen_de_Menga,_vista_exterior.jpg",
+      "thumb": "/obras/mas/Q1143218.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Dolmen_de_Menga%2C_vista_exterior.jpg/1920px-Dolmen_de_Menga%2C_vista_exterior.jpg",
+      "photo": "Foto: Malopez 21, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "Avebury",
+      "artist": "",
+      "date": "h. 2850–2200 a. C.",
+      "museum": "Wiltshire, Inglaterra",
+      "url": "https://commons.wikimedia.org/wiki/File:Wiltshire-Avebury.jpg",
+      "thumb": "/obras/mas/Q661855.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Wiltshire-Avebury.jpg/1920px-Wiltshire-Avebury.jpg",
+      "photo": "Foto: MikPeach, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "Ħaġar Qim",
+      "artist": "",
+      "date": "h. 3600–3200 a. C.",
+      "museum": "Malta",
+      "url": "https://commons.wikimedia.org/wiki/File:Facade_Hagar_Qim.jpg",
+      "thumb": "/obras/mas/Q343053.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Facade_Hagar_Qim.jpg",
+      "photo": "Foto: Hamelin de Guettelet, CC BY-SA 3.0",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  ],
+  "mesopotamico": [
+    {
+      "title": "Estandarte de Ur",
+      "artist": "",
+      "date": "h. 2500 a. C.",
+      "museum": "Museo Británico, Londres",
+      "url": "https://commons.wikimedia.org/wiki/File:Denis_Bourez_-_British_Museum,_London_(8747049029)_(2).jpg",
+      "thumb": "/obras/mas/Q524447.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Denis_Bourez_-_British_Museum%2C_London_%288747049029%29_%282%29.jpg/1920px-Denis_Bourez_-_British_Museum%2C_London_%288747049029%29_%282%29.jpg",
+      "photo": "Foto: Denis Bourez from France, CC BY 2.0",
+      "license": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "title": "Código de Hammurabi",
+      "artist": "",
+      "date": "h. 1750 a. C.",
+      "museum": "Museo del Louvre, París",
+      "url": "https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk-gradient.jpg",
+      "thumb": "/obras/mas/Q93304.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/P1050763_Louvre_code_Hammurabi_face_rwk-gradient.jpg/1920px-P1050763_Louvre_code_Hammurabi_face_rwk-gradient.jpg",
+      "photo": "Foto: Mbzt, CC BY 3.0",
+      "license": "https://creativecommons.org/licenses/by/3.0"
+    },
+    {
+      "title": "Vaso de Warka",
+      "artist": "",
+      "date": "h. 3100 a. C.",
+      "museum": "Museo Nacional de Irak, Bagdad",
+      "url": "https://commons.wikimedia.org/wiki/File:Warka_vase_(background_retouched).jpg",
+      "thumb": "/obras/mas/Q656070.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Warka_vase_%28background_retouched%29.jpg/1920px-Warka_vase_%28background_retouched%29.jpg",
+      "photo": "Foto: Osama Shukir Muhammed Amin FRCP(Glasg), CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "Zigurat de Ur",
+      "artist": "",
+      "date": "h. 2100 a. C.",
+      "museum": "Nasiriya, Irak",
+      "url": "https://commons.wikimedia.org/wiki/File:Ancient_ziggurat_at_Ali_Air_Base_Iraq_2005.jpg",
+      "thumb": "/obras/mas/Q202927.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Ancient_ziggurat_at_Ali_Air_Base_Iraq_2005.jpg/1920px-Ancient_ziggurat_at_Ali_Air_Base_Iraq_2005.jpg",
+      "photo": "Foto: en:User:Hardnfast, CC BY 3.0",
+      "license": "https://creativecommons.org/licenses/by/3.0"
+    }
+  ],
+  "egipcio": [
+    {
+      "title": "Busto de Nefertiti",
+      "artist": "Tutmose",
+      "date": "h. 1345 a. C.",
+      "museum": "Neues Museum, Berlín",
+      "url": "https://commons.wikimedia.org/wiki/File:Nofretete_Neues_Museum.jpg",
+      "thumb": "/obras/mas/Q582172.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Nofretete_Neues_Museum.jpg",
+      "photo": "Foto: Philip Pikart, CC BY-SA 3.0",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "title": "Pirámides de Guiza",
+      "artist": "",
+      "date": "h. 2600–2500 a. C.",
+      "museum": "Guiza",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramids_of_the_Giza_Necropolis.jpg",
+      "thumb": "/obras/mas/Q12508.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Pyramids_of_the_Giza_Necropolis.jpg/1920px-Pyramids_of_the_Giza_Necropolis.jpg",
+      "photo": "Foto: KennyOMG, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "El jardín de Nebamun",
+      "artist": "",
+      "date": "h. 1350 a. C.",
+      "museum": "Museo Británico, Londres",
+      "url": "https://commons.wikimedia.org/wiki/File:Le_Jardin_de_N%C3%A9bamoun.jpg",
+      "thumb": "/obras/mas/Q1540871.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Le_Jardin_de_N%C3%A9bamoun.jpg/1920px-Le_Jardin_de_N%C3%A9bamoun.jpg"
+    },
+    {
+      "title": "El escriba sentado",
+      "artist": "",
+      "date": "h. 2600–2350 a. C.",
+      "museum": "Museo del Louvre, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Le_Scribe_accroupi_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_E_3023.jpg",
+      "thumb": "/obras/mas/Q378034.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Le_Scribe_accroupi_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_E_3023.jpg/1920px-Le_Scribe_accroupi_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_E_3023.jpg"
+    },
+    {
+      "title": "Paleta de Narmer",
+      "artist": "",
+      "date": "h. 3100 a. C.",
+      "museum": "Museo Egipcio, El Cairo",
+      "url": "https://commons.wikimedia.org/wiki/File:NarmerPalette_ROM.jpg",
+      "thumb": "/obras/mas/Q368138.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/NarmerPalette_ROM.jpg"
+    }
+  ],
+  "griego": [
+    {
+      "title": "Partenón",
+      "artist": "Ictino y Calícrates",
+      "date": "447–432 a. C.",
+      "museum": "Acrópolis, Atenas",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg",
+      "thumb": "/obras/mas/Q10288.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/The_Parthenon_in_Athens.jpg",
+      "photo": "Foto: Steve Swayne, CC BY 2.0",
+      "license": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "title": "Discóbolo",
+      "artist": "Copia romana de Mirón",
+      "date": "Original h. 450 a. C.",
+      "museum": "Palazzo Massimo, Roma",
+      "url": "https://commons.wikimedia.org/wiki/File:Discobolus_in_National_Roman_Museum_Palazzo_Massimo_alle_Terme.JPG",
+      "thumb": "/obras/mas/Q133732.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Discobolus_in_National_Roman_Museum_Palazzo_Massimo_alle_Terme.JPG/1920px-Discobolus_in_National_Roman_Museum_Palazzo_Massimo_alle_Terme.JPG",
+      "photo": "Foto: Livioandronico2013, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "Auriga de Delfos",
+      "artist": "",
+      "date": "h. 478–474 a. C.",
+      "museum": "Museo Arqueológico, Delfos",
+      "url": "https://commons.wikimedia.org/wiki/File:Auriga_de_Delfos_(474_a.C.),_Museo_Arqueol%C3%B2gic_de_Delfos_(Gr%C3%A8cia).jpg",
+      "thumb": "/obras/mas/Q1230882.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Auriga_de_Delfos_%28474_a.C.%29%2C_Museo_Arqueol%C3%B2gic_de_Delfos_%28Gr%C3%A8cia%29.jpg/1920px-Auriga_de_Delfos_%28474_a.C.%29%2C_Museo_Arqueol%C3%B2gic_de_Delfos_%28Gr%C3%A8cia%29.jpg",
+      "photo": "Foto: Vicenç Valcárcel Pérez, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "Vaso François",
+      "artist": "Clitias y Ergótimo",
+      "date": "h. 570 a. C.",
+      "museum": "Museo Arqueológico Nacional, Florencia",
+      "url": "https://commons.wikimedia.org/wiki/File:Kleitias_-_ABV_77_1_-_compendium_of_Greek_mythology_-_Firenze_MAN_4209_-_01.jpg",
+      "thumb": "/obras/mas/Q252376.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Kleitias_-_ABV_77_1_-_compendium_of_Greek_mythology_-_Firenze_MAN_4209_-_01.jpg/1920px-Kleitias_-_ABV_77_1_-_compendium_of_Greek_mythology_-_Firenze_MAN_4209_-_01.jpg",
+      "photo": "Foto: ArchaiOptix, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "geometrico": [
+    {
+      "title": "Ánfora del Dípylon",
+      "artist": "Maestro del Dípylon",
+      "date": "h. 760–750 a. C.",
+      "museum": "Museo Arqueológico Nacional, Atenas",
+      "url": "https://commons.wikimedia.org/wiki/File:Attica,_anfora_funeraria_monumentale_detta_vaso_del_dipylon,_attr._a_un_omonimo_pittore,_tardo_periodo_geometrico,_760-750_ac_ca.,_dal_kerameikos,_01,_n._804.jpg",
+      "thumb": "/obras/mas/Q331805.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Attica%2C_anfora_funeraria_monumentale_detta_vaso_del_dipylon%2C_attr._a_un_omonimo_pittore%2C_tardo_periodo_geometrico%2C_760-750_ac_ca.%2C_dal_kerameikos%2C_01%2C_n._804.jpg/1920px-thumbnail.jpg",
+      "photo": "Foto: Francesco Bini, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "arcaico": [
+    {
+      "title": "Moscóforo",
+      "artist": "",
+      "date": "h. 570–560 a. C.",
+      "museum": "Museo de la Acrópolis, Atenas",
+      "url": "https://commons.wikimedia.org/wiki/File:ACMA_Moschophoros.jpg",
+      "thumb": "/obras/mas/Q1722117.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/ACMA_Moschophoros.jpg",
+      "photo": "Foto: Marsyas, CC BY-SA 2.5",
+      "license": "https://creativecommons.org/licenses/by-sa/2.5"
+    },
+    {
+      "title": "Kouros de Anavyssos",
+      "artist": "",
+      "date": "h. 530 a. C.",
+      "museum": "Museo Arqueológico Nacional, Atenas",
+      "url": "https://commons.wikimedia.org/wiki/File:Kouros_dalla_tomba_di_kroisos,_da_anavyssos_in_attica,_530_ac_ca._01,_n._3851.jpg",
+      "thumb": "/obras/mas/Q775405.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Kouros_dalla_tomba_di_kroisos%2C_da_anavyssos_in_attica%2C_530_ac_ca._01%2C_n._3851.jpg/1920px-Kouros_dalla_tomba_di_kroisos%2C_da_anavyssos_in_attica%2C_530_ac_ca._01%2C_n._3851.jpg",
+      "photo": "Foto: Francesco Bini, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "Koré del peplo",
+      "artist": "",
+      "date": "h. 530 a. C.",
+      "museum": "Museo de la Acrópolis, Atenas",
+      "url": "https://commons.wikimedia.org/wiki/File:ACMA_679_Kore_1.JPG",
+      "thumb": "/obras/mas/Q492894.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/ACMA_679_Kore_1.JPG",
+      "photo": "Foto: Unknown artistUnknown artist, CC BY-SA 2.5",
+      "license": "https://creativecommons.org/licenses/by-sa/2.5"
+    },
+    {
+      "title": "Dama de Auxerre",
+      "artist": "",
+      "date": "h. 640–630 a. C.",
+      "museum": "Museo del Louvre, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Dame_d%27Auxerre_-_Mus%C3%A9e_du_Louvre_AGER_MND_847_;_Ma_3098.jpg",
+      "thumb": "/obras/mas/Q2020438.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Dame_d%27Auxerre_-_Mus%C3%A9e_du_Louvre_AGER_MND_847_%3B_Ma_3098.jpg"
+    }
+  ],
+  "clasico": [
+    {
+      "title": "Doríforo",
+      "artist": "Copia romana de Policleto",
+      "date": "Original h. 440 a. C.",
+      "museum": "Museo Arqueológico Nacional, Nápoles",
+      "url": "https://commons.wikimedia.org/wiki/File:02_10_2024_Photo_Paolo_Villa-Napoli-mann-Museo_Archeologico-FO232526tris-Arte_Greca_copia_romana-Policleto_Doriforo_Polykleitos_Doryphoros_from_Pompeii-marmo_marble_carrara.jpg",
+      "thumb": "/obras/mas/Q1136305.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/02_10_2024_Photo_Paolo_Villa-Napoli-mann-Museo_Archeologico-FO232526tris-Arte_Greca_copia_romana-Policleto_Doriforo_Polykleitos_Doryphoros_from_Pompeii-marmo_marble_carrara.jpg/1920px-thumbnail.jpg",
+      "photo": "Foto: Paolo Villa, CC BY 4.0",
+      "license": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "title": "Bronces de Riace",
+      "artist": "",
+      "date": "h. 460–430 a. C.",
+      "museum": "Museo Nacional, Reggio Calabria",
+      "url": "https://commons.wikimedia.org/wiki/File:Reggio_Calabria_-_Museo_archeologico_nazionale_-_Bronzi_di_Riace_-_11.jpg",
+      "thumb": "/obras/mas/Q205259.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Reggio_Calabria_-_Museo_archeologico_nazionale_-_Bronzi_di_Riace_-_11.jpg/1920px-Reggio_Calabria_-_Museo_archeologico_nazionale_-_Bronzi_di_Riace_-_11.jpg",
+      "photo": "Foto: Benjamin Smith, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "Dios del cabo Artemisio",
+      "artist": "",
+      "date": "h. 460 a. C.",
+      "museum": "Museo Arqueológico Nacional, Atenas",
+      "url": "https://commons.wikimedia.org/wiki/File:God_of_Cape_Artemision_01.JPG",
+      "thumb": "/obras/mas/Q1573003.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/God_of_Cape_Artemision_01.JPG/1920px-God_of_Cape_Artemision_01.JPG",
+      "photo": "Foto: sailko, CC BY 2.5",
+      "license": "https://creativecommons.org/licenses/by/2.5"
+    },
+    {
+      "title": "Erecteion",
+      "artist": "",
+      "date": "421–406 a. C.",
+      "museum": "Acrópolis, Atenas",
+      "url": "https://commons.wikimedia.org/wiki/File:Erechtheion_Acropolis_Athens.jpg",
+      "thumb": "/obras/mas/Q242741.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Erechtheion_Acropolis_Athens.jpg/1920px-Erechtheion_Acropolis_Athens.jpg",
+      "photo": "Foto: Chepry 💬 (Andrzej Barabasz) 📷 🇵🇱, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "Hermes con el niño Dioniso",
+      "artist": "Atribuido a Praxíteles",
+      "date": "h. 340 a. C.",
+      "museum": "Museo Arqueológico, Olimpia",
+      "url": "https://commons.wikimedia.org/wiki/File:02_2020_Grecia_photo_Paolo_Villa_FO190024_(Museo_archeologico_di_Olimpia_-_Statua_Ermes_con_Dioniso_Bambino_scolpita_da_Prassitele,_Arte_pre_Ellenistica,_senza_gimp)-edit.jpg",
+      "thumb": "/obras/mas/Q1518432.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/02_2020_Grecia_photo_Paolo_Villa_FO190024_%28Museo_archeologico_di_Olimpia_-_Statua_Ermes_con_Dioniso_Bambino_scolpita_da_Prassitele%2C_Arte_pre_Ellenistica%2C_senza_gimp%29-edit.jpg/1920px-thumbnail.jpg",
+      "photo": "Foto: Paolo Villa, edited by MenkinAlRire, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "helenistico": [
+    {
+      "title": "Victoria de Samotracia",
+      "artist": "",
+      "date": "h. 190 a. C.",
+      "museum": "Museo del Louvre, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Victoire_de_Samothrace_-_Musee_du_Louvre_-_20190812.jpg",
+      "thumb": "/obras/mas/Q216402.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Victoire_de_Samothrace_-_Musee_du_Louvre_-_20190812.jpg/1920px-Victoire_de_Samothrace_-_Musee_du_Louvre_-_20190812.jpg"
+    },
+    {
+      "title": "Venus de Milo",
+      "artist": "",
+      "date": "h. 150–125 a. C.",
+      "museum": "Museo del Louvre, París",
+      "url": "https://commons.wikimedia.org/wiki/File:V%C3%A9nus_de_Milo_-_Mus%C3%A9e_du_Louvre_AGER_LL_299_;_N_527_;_Ma_399.jpg",
+      "thumb": "/obras/mas/Q151952.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/V%C3%A9nus_de_Milo_-_Mus%C3%A9e_du_Louvre_AGER_LL_299_%3B_N_527_%3B_Ma_399.jpg/1920px-V%C3%A9nus_de_Milo_-_Mus%C3%A9e_du_Louvre_AGER_LL_299_%3B_N_527_%3B_Ma_399.jpg"
+    },
+    {
+      "title": "Gálata moribundo",
+      "artist": "Copia romana",
+      "date": "Original h. 230–220 a. C.",
+      "museum": "Museos Capitolinos, Roma",
+      "url": "https://commons.wikimedia.org/wiki/File:0_Galata_Morente_-_Musei_Capitolini_(1).jpg",
+      "thumb": "/obras/mas/Q848790.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/0_Galata_Morente_-_Musei_Capitolini_%281%29.jpg/1920px-0_Galata_Morente_-_Musei_Capitolini_%281%29.jpg",
+      "photo": "Foto: User:Jean-Pol GRANDMONT, CC BY-SA 3.0",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "title": "Altar de Pérgamo",
+      "artist": "",
+      "date": "h. 170 a. C.",
+      "museum": "Museo de Pérgamo, Berlín",
+      "url": "https://commons.wikimedia.org/wiki/File:Berlin_-_Pergamonmuseum_-_Altar_02.jpg",
+      "thumb": "/obras/mas/Q158058.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Berlin_-_Pergamonmuseum_-_Altar_02.jpg/1920px-Berlin_-_Pergamonmuseum_-_Altar_02.jpg",
+      "photo": "Foto: Lestat (Jan Mehlich), CC BY-SA 3.0",
+      "license": "http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "title": "Gálata Ludovisi",
+      "artist": "Copia romana",
+      "date": "Original h. 230–220 a. C.",
+      "museum": "Palazzo Altemps, Roma",
+      "url": "https://commons.wikimedia.org/wiki/File:10_2023_-_Palazzo_Altemps,_Roma,_Lazio,_00186,_Italia_-_Galata_suicida_(Ludovisi_Gaul)_-_Arte_Ellenistica_Greca_-_Copia_Romana_-_Photo_Paolo_Villa_FO232046_ombre_gimp_bis.jpg",
+      "thumb": "/obras/mas/Q2294491.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/10_2023_-_Palazzo_Altemps%2C_Roma%2C_Lazio%2C_00186%2C_Italia_-_Galata_suicida_%28Ludovisi_Gaul%29_-_Arte_Ellenistica_Greca_-_Copia_Romana_-_Photo_Paolo_Villa_FO232046_ombre_gimp_bis.jpg/1920px-thumbnail.jpg",
+      "photo": "Foto: Epigono di Pergamo, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "romano": [
+    {
+      "title": "Coliseo",
+      "artist": "",
+      "date": "70–80",
+      "museum": "Roma",
+      "url": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+      "thumb": "/obras/mas/Q10285.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/1920px-Colosseo_2020.jpg",
+      "photo": "Foto: FeaturedPics, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "Panteón",
+      "artist": "",
+      "date": "h. 118–128",
+      "museum": "Roma",
+      "url": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome)_-_Right_side_and_front.jpg",
+      "thumb": "/obras/mas/Q99309.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Pantheon_%28Rome%29_-_Right_side_and_front.jpg/1920px-Pantheon_%28Rome%29_-_Right_side_and_front.jpg",
+      "photo": "Foto: NikonZ7II, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "Augusto de Prima Porta",
+      "artist": "",
+      "date": "s. I",
+      "museum": "Museos Vaticanos",
+      "url": "https://commons.wikimedia.org/wiki/File:Augustus_of_Prima_Porta_(inv._2290).jpg",
+      "thumb": "/obras/mas/Q667124.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Augustus_of_Prima_Porta_%28inv._2290%29.jpg/1920px-Augustus_of_Prima_Porta_%28inv._2290%29.jpg",
+      "photo": "Foto: Joel Bellviure, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "Frescos de la Villa de los Misterios",
+      "artist": "",
+      "date": "s. I a. C.",
+      "museum": "Pompeya",
+      "url": "https://commons.wikimedia.org/wiki/File:Fresque_des_myt%C3%A8res,_Pomp%C3%A9i.jpg",
+      "thumb": "/obras/mas/Q1241298.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Fresque_des_myt%C3%A8res%2C_Pomp%C3%A9i.jpg/1920px-Fresque_des_myt%C3%A8res%2C_Pomp%C3%A9i.jpg"
+    },
+    {
+      "title": "Columna de Trajano",
+      "artist": "",
+      "date": "113",
+      "museum": "Roma",
+      "url": "https://commons.wikimedia.org/wiki/File:Trajan_column_(Rome)_September_2015-2.jpg",
+      "thumb": "/obras/mas/Q192784.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Trajan_column_%28Rome%29_September_2015-2.jpg/1920px-Trajan_column_%28Rome%29_September_2015-2.jpg",
+      "photo": "Foto: Alvesgaspar, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "Pont du Gard",
+      "artist": "",
+      "date": "s. I",
+      "museum": "Vers-Pont-du-Gard, Francia",
+      "url": "https://commons.wikimedia.org/wiki/File:Pont_du_Gard_BLS.jpg",
+      "thumb": "/obras/mas/Q189764.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Pont_du_Gard_BLS.jpg/1920px-Pont_du_Gard_BLS.jpg",
+      "photo": "Foto: Benh LIEU SONG (Flickr), CC BY-SA 3.0",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  ],
+  "paleocristiano": [
+    {
+      "title": "Mausoleo de Gala Placidia",
+      "artist": "",
+      "date": "h. 425–450",
+      "museum": "Rávena",
+      "url": "https://commons.wikimedia.org/wiki/File:Mausoleum_of_Galla_Placidia_ceiling_mosaics.jpg",
+      "thumb": "/obras/mas/Q644288.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Mausoleum_of_Galla_Placidia_ceiling_mosaics.jpg/1920px-Mausoleum_of_Galla_Placidia_ceiling_mosaics.jpg",
+      "photo": "Foto: Petar Milošević, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "Sarcófago de Junio Baso",
+      "artist": "",
+      "date": "359",
+      "museum": "Museos Vaticanos",
+      "url": "https://commons.wikimedia.org/wiki/File:Tesoro_di_san_pietro,_sarcofago_di_giunio_basso.JPG",
+      "thumb": "/obras/mas/Q1291490.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Tesoro_di_san_pietro%2C_sarcofago_di_giunio_basso.JPG/1920px-Tesoro_di_san_pietro%2C_sarcofago_di_giunio_basso.JPG",
+      "photo": "Foto: sailko, CC BY-SA 3.0",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "title": "Santa María la Mayor",
+      "artist": "",
+      "date": "s. V",
+      "museum": "Roma",
+      "url": "https://commons.wikimedia.org/wiki/File:Basilica_di_Santa_Maria_Maggiore_-_Roma.jpg",
+      "thumb": "/obras/mas/Q186282.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Basilica_di_Santa_Maria_Maggiore_-_Roma.jpg/1920px-Basilica_di_Santa_Maria_Maggiore_-_Roma.jpg",
+      "photo": "Foto: NikonZ7II, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "bizantino": [
+    {
+      "title": "Trinidad",
+      "artist": "Andréi Rubliov",
+      "date": "h. 1411–1427",
+      "museum": "Laura de la Trinidad y San Sergio, Sérguiev Posad",
+      "url": "https://commons.wikimedia.org/wiki/File:Andrey_Rublev_-_%D0%A1%D0%B2._%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%B0_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q570188.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Andrey_Rublev_-_%D0%A1%D0%B2._%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%B0_-_Google_Art_Project.jpg/1920px-Andrey_Rublev_-_%D0%A1%D0%B2._%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%B0_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "Santa Sofía",
+      "artist": "Antemio de Tralles e Isidoro de Mileto",
+      "date": "532–537",
+      "museum": "Estambul",
+      "url": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg",
+      "thumb": "/obras/mas/Q12506.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Hagia_Sophia_Mars_2013.jpg/1920px-Hagia_Sophia_Mars_2013.jpg",
+      "photo": "Foto: Arild Vågen, CC BY-SA 3.0",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "title": "Cristo Pantocrátor del Sinaí",
+      "artist": "",
+      "date": "s. VI",
+      "museum": "Monasterio de Santa Catalina, Sinaí",
+      "url": "https://commons.wikimedia.org/wiki/File:Christ_Icon_Sinai_6th_century.jpg",
+      "thumb": "/obras/mas/Q4501499.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Christ_Icon_Sinai_6th_century.jpg"
+    },
+    {
+      "title": "Marfil Barberini",
+      "artist": "",
+      "date": "s. VI",
+      "museum": "Museo del Louvre, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Ivoire_Barberini_-_Mus%C3%A9e_du_Louvre_Objets_d%27art_OA_9063_;_MND_211.jpg",
+      "thumb": "/obras/mas/Q807809.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Ivoire_Barberini_-_Mus%C3%A9e_du_Louvre_Objets_d%27art_OA_9063_%3B_MND_211.jpg/1920px-Ivoire_Barberini_-_Mus%C3%A9e_du_Louvre_Objets_d%27art_OA_9063_%3B_MND_211.jpg"
+    }
+  ],
+  "islamico": [
+    {
+      "title": "Mezquita de Córdoba",
+      "artist": "",
+      "date": "Desde 786",
+      "museum": "Córdoba",
+      "url": "https://commons.wikimedia.org/wiki/File:Mezquita_de_C%C3%B3rdoba_desde_el_aire_(C%C3%B3rdoba,_Espa%C3%B1a).jpg",
+      "thumb": "/obras/mas/Q33200.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg/1920px-Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg",
+      "photo": "Foto: Toni Castillo Quero, CC BY-SA 2.0",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "title": "Taj Mahal",
+      "artist": "Ustad Ahmad Lahauri",
+      "date": "1632–1653",
+      "museum": "Agra, India",
+      "url": "https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India_edit3.jpg",
+      "thumb": "/obras/mas/Q9141.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Taj_Mahal%2C_Agra%2C_India_edit3.jpg/1920px-Taj_Mahal%2C_Agra%2C_India_edit3.jpg",
+      "photo": "Foto: Taj_Mahal,_Agra,_India_edit2.jpg: Yann; edited by King of Hearts derivative work: Jbarta (talk), CC BY-SA 3.0",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "title": "Cúpula de la Roca",
+      "artist": "",
+      "date": "691–692",
+      "museum": "Jerusalén",
+      "url": "https://commons.wikimedia.org/wiki/File:Dome_of_Rock_(Jerusalem_2018)_02.jpg",
+      "thumb": "/obras/mas/Q172077.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Dome_of_Rock_%28Jerusalem_2018%29_02.jpg/1920px-Dome_of_Rock_%28Jerusalem_2018%29_02.jpg",
+      "photo": "Foto: Virtutepetens, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "Mezquita del Sah",
+      "artist": "",
+      "date": "1611–1629",
+      "museum": "Isfahán, Irán",
+      "url": "https://commons.wikimedia.org/wiki/File:Naghsh-e-jahan_masjed-e-shah_esfahan.jpg",
+      "thumb": "/obras/mas/Q643098.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Naghsh-e-jahan_masjed-e-shah_esfahan.jpg/1920px-Naghsh-e-jahan_masjed-e-shah_esfahan.jpg",
+      "photo": "Foto: Wikimedia Commons, CC BY-SA 2.5",
+      "license": "https://creativecommons.org/licenses/by-sa/2.5"
+    },
+    {
+      "title": "Gran Mezquita de Kairuán",
+      "artist": "",
+      "date": "670; rehecha en el s. IX",
+      "museum": "Kairuán, Túnez",
+      "url": "https://commons.wikimedia.org/wiki/File:Grande_Mosqu%C3%A9e_de_Kairouan,_vue_d%27ensemble.jpg",
+      "thumb": "/obras/mas/Q1255269.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Grande_Mosqu%C3%A9e_de_Kairouan%2C_vue_d%27ensemble.jpg/1920px-Grande_Mosqu%C3%A9e_de_Kairouan%2C_vue_d%27ensemble.jpg",
+      "photo": "Foto: weetoon66, CC BY-SA 2.0",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+  ],
+  "mudejar": [
+    {
+      "title": "Real Alcázar",
+      "artist": "",
+      "date": "Palacio mudéjar: 1364–1366",
+      "museum": "Sevilla",
+      "url": "https://commons.wikimedia.org/wiki/File:Patio_de_las_doncellas.jpg",
+      "thumb": "/obras/mas/Q498261.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Patio_de_las_doncellas.jpg/1920px-Patio_de_las_doncellas.jpg",
+      "photo": "Foto: Cat from Sevilla, Spain, CC BY 2.0",
+      "license": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "title": "Santa María la Blanca",
+      "artist": "",
+      "date": "h. 1180",
+      "museum": "Toledo",
+      "url": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_la_Blanca_-_Arcos.jpg",
+      "thumb": "/obras/mas/Q1568115.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Santa_Mar%C3%ADa_la_Blanca_-_Arcos.jpg/1920px-Santa_Mar%C3%ADa_la_Blanca_-_Arcos.jpg",
+      "photo": "Foto: Fernando, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "Catedral de Teruel",
+      "artist": "",
+      "date": "Desde 1171",
+      "museum": "Teruel",
+      "url": "https://commons.wikimedia.org/wiki/File:Teruel_Cathedral_2024_-_South_fa%C3%A7ade.jpg",
+      "thumb": "/obras/mas/Q513893.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Teruel_Cathedral_2024_-_South_fa%C3%A7ade.jpg/1920px-Teruel_Cathedral_2024_-_South_fa%C3%A7ade.jpg",
+      "photo": "Foto: Fernando, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "Puerta del Sol",
+      "artist": "",
+      "date": "s. XIV",
+      "museum": "Toledo",
+      "url": "https://commons.wikimedia.org/wiki/File:Toledo_-_Puerta_del_Sol_1.jpg",
+      "thumb": "/obras/mas/Q1112601.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Toledo_-_Puerta_del_Sol_1.jpg/1920px-Toledo_-_Puerta_del_Sol_1.jpg",
+      "photo": "Foto: Selbymay, CC BY-SA 3.0",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "title": "San Román",
+      "artist": "",
+      "date": "s. XIII",
+      "museum": "Toledo",
+      "url": "https://commons.wikimedia.org/wiki/File:Toledo_-_San_Roman_-_Museo_de_los_Concilios_y_de_la_Cultura_Visigoda_2.jpg",
+      "thumb": "/obras/mas/Q1107398.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Toledo_-_San_Roman_-_Museo_de_los_Concilios_y_de_la_Cultura_Visigoda_2.jpg"
+    }
+  ],
+  "romanico": [
+    {
+      "title": "Tapiz de Bayeux",
+      "artist": "",
+      "date": "h. 1070–1080",
+      "museum": "Museo del Tapiz, Bayeux",
+      "url": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_scene1_EDWARD_REX.jpg",
+      "thumb": "/obras/mas/Q187483.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Bayeux_Tapestry_scene1_EDWARD_REX.jpg/1920px-Bayeux_Tapestry_scene1_EDWARD_REX.jpg"
+    },
+    {
+      "title": "Pórtico de la Gloria",
+      "artist": "Maestro Mateo",
+      "date": "1168–1188",
+      "museum": "Catedral de Santiago de Compostela",
+      "url": "https://commons.wikimedia.org/wiki/File:Pantocrator_del_p%C3%B3rtico_de_la_Gloria_en_Santiago_de_Compostela.jpg",
+      "thumb": "/obras/mas/Q3397898.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Pantocrator_del_p%C3%B3rtico_de_la_Gloria_en_Santiago_de_Compostela.jpg",
+      "photo": "Foto: pedronchi, CC BY 2.0",
+      "license": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "title": "Tapiz de la Creación",
+      "artist": "",
+      "date": "h. 1100",
+      "museum": "Catedral de Girona",
+      "url": "https://commons.wikimedia.org/wiki/File:Tap%C3%ADs_de_la_Creaci%C3%B3-_Tap%C3%ADs_restaurat._Anvers.jpg",
+      "thumb": "/obras/mas/Q2336216.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Tap%C3%ADs_de_la_Creaci%C3%B3-_Tap%C3%ADs_restaurat._Anvers.jpg/1920px-Tap%C3%ADs_de_la_Creaci%C3%B3-_Tap%C3%ADs_restaurat._Anvers.jpg",
+      "photo": "Foto: Kippelboy, CC BY-SA 3.0",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "title": "San Sernín",
+      "artist": "",
+      "date": "h. 1080–1120",
+      "museum": "Toulouse",
+      "url": "https://commons.wikimedia.org/wiki/File:Basilique_Saint-Sernin_de_Toulouse_-_exposition_ouest-1-.jpg",
+      "thumb": "/obras/mas/Q1010268.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Basilique_Saint-Sernin_de_Toulouse_-_exposition_ouest-1-.jpg/1920px-Basilique_Saint-Sernin_de_Toulouse_-_exposition_ouest-1-.jpg",
+      "photo": "Foto: Didier Descouens, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "Catedral de Espira",
+      "artist": "",
+      "date": "Desde 1030",
+      "museum": "Espira, Alemania",
+      "url": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Speyer_Cathedral_(view_from_the_southwest)_(cropped).jpg",
+      "thumb": "/obras/mas/Q22720.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Aerial_image_of_the_Speyer_Cathedral_%28view_from_the_southwest%29_%28cropped%29.jpg/1920px-Aerial_image_of_the_Speyer_Cathedral_%28view_from_the_southwest%29_%28cropped%29.jpg",
+      "photo": "Foto: Carsten Steger, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "gotico": [
+    {
+      "title": "Madonna de Ognissanti",
+      "artist": "Giotto",
+      "date": "h. 1310",
+      "museum": "Galería Uffizi, Florencia",
+      "url": "https://commons.wikimedia.org/wiki/File:Madonna_di_Ognissanti_by_Giotto.jpg",
+      "thumb": "/obras/mas/Q2016193.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Madonna_di_Ognissanti_by_Giotto.jpg/1920px-Madonna_di_Ognissanti_by_Giotto.jpg"
+    },
+    {
+      "title": "Maestà",
+      "artist": "Duccio",
+      "date": "1308–1311",
+      "museum": "Museo dell'Opera del Duomo, Siena",
+      "url": "https://commons.wikimedia.org/wiki/File:Maest_0_duccio_1308-11_siena_duomo.jpg",
+      "thumb": "/obras/mas/Q667202.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Maest_0_duccio_1308-11_siena_duomo.jpg"
+    },
+    {
+      "title": "Maestà de Santa Trinita",
+      "artist": "Cimabue",
+      "date": "h. 1280–1290",
+      "museum": "Galería Uffizi, Florencia",
+      "url": "https://commons.wikimedia.org/wiki/File:Cimabue_-_Maest%C3%A0_di_Santa_Trinita_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q1569622.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Cimabue_-_Maest%C3%A0_di_Santa_Trinita_-_Google_Art_Project.jpg/1920px-Cimabue_-_Maest%C3%A0_di_Santa_Trinita_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "El beso de Judas",
+      "artist": "Giotto",
+      "date": "h. 1305",
+      "museum": "Capilla Scrovegni, Padua",
+      "url": "https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_-_No._31_Scenes_from_the_Life_of_Christ_-_15._The_Arrest_of_Christ_(Kiss_of_Judas)_-_WGA09216.jpg",
+      "thumb": "/obras/mas/Q3504778.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Giotto_di_Bondone_-_No._31_Scenes_from_the_Life_of_Christ_-_15._The_Arrest_of_Christ_%28Kiss_of_Judas%29_-_WGA09216.jpg"
+    },
+    {
+      "title": "Sainte-Chapelle",
+      "artist": "",
+      "date": "1241–1248",
+      "museum": "París",
+      "url": "https://commons.wikimedia.org/wiki/File:PA00085991_-_Sainte_Chapelle_(vitraux_et_chandelier).jpg",
+      "thumb": "/obras/mas/Q193193.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/PA00085991_-_Sainte_Chapelle_%28vitraux_et_chandelier%29.jpg/1920px-PA00085991_-_Sainte_Chapelle_%28vitraux_et_chandelier%29.jpg",
+      "photo": "Foto: Luiza Fediuc, CC BY-SA 3.0",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "title": "Notre-Dame",
+      "artist": "",
+      "date": "Desde 1163",
+      "museum": "París",
+      "url": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris_2013-07-24.jpg",
+      "thumb": "/obras/mas/Q2981.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Notre-Dame_de_Paris_2013-07-24.jpg/1920px-Notre-Dame_de_Paris_2013-07-24.jpg",
+      "photo": "Foto: P e z i, CC BY-SA 3.0",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "title": "Catedral de Chartres",
+      "artist": "",
+      "date": "1194–1220",
+      "museum": "Chartres",
+      "url": "https://commons.wikimedia.org/wiki/File:Westfassade_Chartres.jpg",
+      "thumb": "/obras/mas/Q180274.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Westfassade_Chartres.jpg"
+    }
+  ],
+  "gotico_int": [
+    {
+      "title": "La adoración de los Magos",
+      "artist": "Gentile da Fabriano",
+      "date": "1423",
+      "museum": "Galería Uffizi, Florencia",
+      "url": "https://commons.wikimedia.org/wiki/File:Gentile_da_Fabriano_-_Adorazione_dei_Magi_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q1055117.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Gentile_da_Fabriano_-_Adorazione_dei_Magi_-_Google_Art_Project.jpg/1920px-Gentile_da_Fabriano_-_Adorazione_dei_Magi_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "La Anunciación",
+      "artist": "Simone Martini y Lippo Memmi",
+      "date": "1333",
+      "museum": "Galería Uffizi, Florencia",
+      "url": "https://commons.wikimedia.org/wiki/File:Simone_Martini_%E2%80%94_Annunciation_with_St._Margaret_and_St._Ansanus.jpg",
+      "thumb": "/obras/mas/Q979440.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Simone_Martini_%E2%80%94_Annunciation_with_St._Margaret_and_St._Ansanus.jpg/1920px-Simone_Martini_%E2%80%94_Annunciation_with_St._Margaret_and_St._Ansanus.jpg"
+    },
+    {
+      "title": "Díptico de Wilton",
+      "artist": "",
+      "date": "h. 1395–1399",
+      "museum": "National Gallery, Londres",
+      "url": "https://commons.wikimedia.org/wiki/File:Wilton_Diptych.jpg",
+      "thumb": "/obras/mas/Q1813497.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Wilton_Diptych.jpg/1920px-Wilton_Diptych.jpg"
+    },
+    {
+      "title": "La Virgen del rosal",
+      "artist": "Stefan Lochner",
+      "date": "h. 1440–1442",
+      "museum": "Museo Wallraf-Richartz, Colonia",
+      "url": "https://commons.wikimedia.org/wiki/File:Stefan_Lochner_Madonna_im_Rosenhag.jpg",
+      "thumb": "/obras/mas/Q320328.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Stefan_Lochner_Madonna_im_Rosenhag.jpg"
+    }
+  ],
+  "precolombino": [
+    {
+      "title": "Machu Picchu",
+      "artist": "",
+      "date": "h. 1450",
+      "museum": "Cuzco, Perú",
+      "url": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_2023_(012).jpg",
+      "thumb": "/obras/mas/Q676203.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Machu_Picchu%2C_2023_%28012%29.jpg/1920px-Machu_Picchu%2C_2023_%28012%29.jpg",
+      "photo": "Foto: Draceane, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "Teotihuacán",
+      "artist": "",
+      "date": "h. 100 a. C.–550",
+      "museum": "Estado de México",
+      "url": "https://commons.wikimedia.org/wiki/File:ZA77_Teotihuac%C3%A1n_edo_de_mex_Herberto_de_la_rosa.jpg",
+      "thumb": "/obras/mas/Q172613.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/ZA77_Teotihuac%C3%A1n_edo_de_mex_Herberto_de_la_rosa.jpg/1920px-ZA77_Teotihuac%C3%A1n_edo_de_mex_Herberto_de_la_rosa.jpg",
+      "photo": "Foto: Hdlrosa, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "Cabeza colosal olmeca",
+      "artist": "",
+      "date": "h. 1200–400 a. C.",
+      "museum": "Parque-Museo La Venta, Villahermosa",
+      "url": "https://commons.wikimedia.org/wiki/File:Olmeca_head_in_Villahermosa.jpg",
+      "thumb": "/obras/mas/Q3062269.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Olmeca_head_in_Villahermosa.jpg",
+      "photo": "Foto: Glysiak, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "Chichén Itzá",
+      "artist": "",
+      "date": "h. 600–1200",
+      "museum": "Yucatán, México",
+      "url": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg",
+      "thumb": "/obras/mas/Q5859.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chichen_Itza_3.jpg/1920px-Chichen_Itza_3.jpg",
+      "photo": "Foto: Daniel Schwen, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "Piedra de Coyolxauhqui",
+      "artist": "",
+      "date": "h. 1473",
+      "museum": "Museo del Templo Mayor, Ciudad de México",
+      "url": "https://commons.wikimedia.org/wiki/File:CoyolxauhquiDisk_cropped.JPG",
+      "thumb": "/obras/mas/Q3903548.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/CoyolxauhquiDisk_cropped.JPG"
+    }
+  ],
+  "renacimiento": [
+    {
+      "title": "La Gioconda",
+      "artist": "Leonardo da Vinci",
+      "date": "h. 1503–1519",
+      "museum": "Museo del Louvre, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg",
+      "thumb": "/obras/mas/Q12418.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/1920px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg"
+    },
+    {
+      "title": "La primavera",
+      "artist": "Sandro Botticelli",
+      "date": "h. 1480",
+      "museum": "Galería Uffizi, Florencia",
+      "url": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_Primavera_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q549847.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Sandro_Botticelli_-_La_Primavera_-_Google_Art_Project.jpg/1920px-Sandro_Botticelli_-_La_Primavera_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "La creación de Adán",
+      "artist": "Miguel Ángel",
+      "date": "h. 1511",
+      "museum": "Capilla Sixtina, Vaticano",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Creation_of_Adam_perspective_fix.jpg",
+      "thumb": "/obras/mas/Q500242.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/The_Creation_of_Adam_perspective_fix.jpg/1920px-The_Creation_of_Adam_perspective_fix.jpg"
+    },
+    {
+      "title": "La Venus de Urbino",
+      "artist": "Tiziano",
+      "date": "1538",
+      "museum": "Galería Uffizi, Florencia",
+      "url": "https://commons.wikimedia.org/wiki/File:Tiziano%27s_Venere_di_Urbino_(from_The_History_BLog).jpg",
+      "thumb": "/obras/mas/Q727875.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Tiziano%27s_Venere_di_Urbino_%28from_The_History_BLog%29.jpg/1920px-Tiziano%27s_Venere_di_Urbino_%28from_The_History_BLog%29.jpg"
+    },
+    {
+      "title": "El hombre de Vitruvio",
+      "artist": "Leonardo da Vinci",
+      "date": "h. 1490",
+      "museum": "Gallerie dell'Accademia, Venecia",
+      "url": "https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour.jpg",
+      "thumb": "/obras/mas/Q215486.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Da_Vinci_Vitruve_Luc_Viatour.jpg/1920px-Da_Vinci_Vitruve_Luc_Viatour.jpg"
+    },
+    {
+      "title": "Venus y Marte",
+      "artist": "Sandro Botticelli",
+      "date": "h. 1485",
+      "museum": "National Gallery, Londres",
+      "url": "https://commons.wikimedia.org/wiki/File:Botticelli_-_Venus_and_Mars2.jpeg",
+      "thumb": "/obras/mas/Q2293953.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Botticelli_-_Venus_and_Mars2.jpeg/1920px-Botticelli_-_Venus_and_Mars2.jpeg"
+    }
+  ],
+  "quattrocento": [
+    {
+      "title": "La Trinidad",
+      "artist": "Masaccio",
+      "date": "h. 1427",
+      "museum": "Santa Maria Novella, Florencia",
+      "url": "https://commons.wikimedia.org/wiki/File:Masaccio_-_Trinity_-_Santa_Maria_Novella.jpg",
+      "thumb": "/obras/mas/Q977200.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Masaccio_-_Trinity_-_Santa_Maria_Novella.jpg"
+    },
+    {
+      "title": "La Anunciación",
+      "artist": "Fra Angelico",
+      "date": "h. 1440–1445",
+      "museum": "Museo de San Marcos, Florencia",
+      "url": "https://commons.wikimedia.org/wiki/File:Angelico_-_Annunciation_-_San_Marco_north_corridor.jpg",
+      "thumb": "/obras/mas/Q2378534.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Angelico_-_Annunciation_-_San_Marco_north_corridor.jpg"
+    },
+    {
+      "title": "La flagelación de Cristo",
+      "artist": "Piero della Francesca",
+      "date": "h. 1460",
+      "museum": "Galería Nacional de las Marcas, Urbino",
+      "url": "https://commons.wikimedia.org/wiki/File:Piero_della_Francesca_Flagellazione-gndm-full.jpg",
+      "thumb": "/obras/mas/Q1212920.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Piero_della_Francesca_Flagellazione-gndm-full.jpg/1920px-Piero_della_Francesca_Flagellazione-gndm-full.jpg"
+    },
+    {
+      "title": "Lamentación sobre Cristo muerto",
+      "artist": "Andrea Mantegna",
+      "date": "h. 1480",
+      "museum": "Pinacoteca de Brera, Milán",
+      "url": "https://commons.wikimedia.org/wiki/File:Lamentaci%C3%B3n_sobre_Cristo_muerto,_por_Andrea_Mantegna.jpg",
+      "thumb": "/obras/mas/Q546297.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lamentaci%C3%B3n_sobre_Cristo_muerto%2C_por_Andrea_Mantegna.jpg/1920px-Lamentaci%C3%B3n_sobre_Cristo_muerto%2C_por_Andrea_Mantegna.jpg"
+    },
+    {
+      "title": "La batalla de San Romano",
+      "artist": "Paolo Uccello",
+      "date": "h. 1438–1440",
+      "museum": "National Gallery, Londres",
+      "url": "https://commons.wikimedia.org/wiki/File:Uccello_%E2%80%94_the_Battle_of_San_Romano.jpg",
+      "thumb": "/obras/mas/Q2265370.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Uccello_%E2%80%94_the_Battle_of_San_Romano.jpg/1920px-Uccello_%E2%80%94_the_Battle_of_San_Romano.jpg"
+    },
+    {
+      "title": "Los duques de Urbino",
+      "artist": "Piero della Francesca",
+      "date": "h. 1465–1472",
+      "museum": "Galería Uffizi, Florencia",
+      "url": "https://commons.wikimedia.org/wiki/File:Piero_della_Francesca_044.jpg",
+      "thumb": "/obras/mas/Q1227359.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/Piero_della_Francesca_044.jpg"
+    },
+    {
+      "title": "La expulsión del paraíso",
+      "artist": "Masaccio",
+      "date": "h. 1425",
+      "museum": "Capilla Brancacci, Florencia",
+      "url": "https://commons.wikimedia.org/wiki/File:03_2015_Basilica_di_Santa_Maria_del_Carmine_(Firenze)-Cappella_Brancacci-Adamo_Eva_Cacciata_Paradiso_terrestre-Masaccio-_Photo_Paolo_Villa_FOTO9202bis.JPG",
+      "thumb": "/obras/mas/Q2736379.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/03_2015_Basilica_di_Santa_Maria_del_Carmine_%28Firenze%29-Cappella_Brancacci-Adamo_Eva_Cacciata_Paradiso_terrestre-Masaccio-_Photo_Paolo_Villa_FOTO9202bis.JPG/1920px-03_2015_Basilica_di_Santa_Maria_del_Carmine_%28Firenze%29-Cappella_Brancacci-Adamo_Eva_Cacciata_Paradiso_terrestre-Masaccio-_Photo_Paolo_Villa_FOTO9202bis.JPG",
+      "photo": "Foto: Paolo Villa (photo and corrections), CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "alto_renacimiento": [
+    {
+      "title": "La última cena",
+      "artist": "Leonardo da Vinci",
+      "date": "h. 1495–1498",
+      "museum": "Santa Maria delle Grazie, Milán",
+      "url": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_(1452-1519)_-_The_Last_Supper_(1495-1498).jpg",
+      "thumb": "/obras/mas/Q128910.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Leonardo_da_Vinci_%281452-1519%29_-_The_Last_Supper_%281495-1498%29.jpg/1920px-Leonardo_da_Vinci_%281452-1519%29_-_The_Last_Supper_%281495-1498%29.jpg"
+    },
+    {
+      "title": "David",
+      "artist": "Miguel Ángel",
+      "date": "1501–1504",
+      "museum": "Galería de la Academia, Florencia",
+      "url": "https://commons.wikimedia.org/wiki/File:Michelangelo%27s_David_-_right_view_2.jpg",
+      "thumb": "/obras/mas/Q179900.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Michelangelo%27s_David_-_right_view_2.jpg/1920px-Michelangelo%27s_David_-_right_view_2.jpg",
+      "photo": "Foto: Commonists, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "La Madonna Sixtina",
+      "artist": "Rafael",
+      "date": "1512–1513",
+      "museum": "Gemäldegalerie, Dresde",
+      "url": "https://commons.wikimedia.org/wiki/File:Raphael_-_The_Sistine_Madonna_-_Google_Arts_%26_Culture.jpg",
+      "thumb": "/obras/mas/Q328079.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Raphael_-_The_Sistine_Madonna_-_Google_Arts_%26_Culture.jpg/1920px-Raphael_-_The_Sistine_Madonna_-_Google_Arts_%26_Culture.jpg"
+    },
+    {
+      "title": "La dama del armiño",
+      "artist": "Leonardo da Vinci",
+      "date": "h. 1489–1491",
+      "museum": "Museo Czartoryski, Cracovia",
+      "url": "https://commons.wikimedia.org/wiki/File:Lady_with_an_Ermine_-_Leonardo_da_Vinci_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q474338.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Lady_with_an_Ermine_-_Leonardo_da_Vinci_-_Google_Art_Project.jpg/1920px-Lady_with_an_Ermine_-_Leonardo_da_Vinci_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "La tempestad",
+      "artist": "Giorgione",
+      "date": "h. 1508",
+      "museum": "Gallerie dell'Accademia, Venecia",
+      "url": "https://commons.wikimedia.org/wiki/File:Giorgione_-_Das_Gewitter.jpg",
+      "thumb": "/obras/mas/Q930137.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Giorgione_-_Das_Gewitter.jpg/1920px-Giorgione_-_Das_Gewitter.jpg"
+    },
+    {
+      "title": "La Virgen de las rocas",
+      "artist": "Leonardo da Vinci",
+      "date": "h. 1483–1486",
+      "museum": "Museo del Louvre, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Leonardo_Da_Vinci_-_Vergine_delle_Rocce_(Louvre).jpg",
+      "thumb": "/obras/mas/Q269342.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Leonardo_Da_Vinci_-_Vergine_delle_Rocce_%28Louvre%29.jpg/1920px-Leonardo_Da_Vinci_-_Vergine_delle_Rocce_%28Louvre%29.jpg"
+    },
+    {
+      "title": "Piedad del Vaticano",
+      "artist": "Miguel Ángel",
+      "date": "1498–1499",
+      "museum": "Basílica de San Pedro, Vaticano",
+      "url": "https://commons.wikimedia.org/wiki/File:Michelangelo%27s_Pieta_5450_cropncleaned_edit.jpg",
+      "thumb": "/obras/mas/Q235242.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Michelangelo%27s_Pieta_5450_cropncleaned_edit.jpg",
+      "photo": "Foto: Stanislav Traykov, CC BY 2.5",
+      "license": "https://creativecommons.org/licenses/by/2.5"
+    }
+  ],
+  "ren_nordico": [
+    {
+      "title": "El jardín de las delicias",
+      "artist": "El Bosco",
+      "date": "h. 1490–1500",
+      "museum": "Museo del Prado, Madrid",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution_2.jpg",
+      "thumb": "/obras/mas/Q321303.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution_2.jpg/1920px-The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution_2.jpg"
+    },
+    {
+      "title": "Cazadores en la nieve",
+      "artist": "Pieter Bruegel el Viejo",
+      "date": "1565",
+      "museum": "Kunsthistorisches Museum, Viena",
+      "url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q500985.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg/1920px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "El descendimiento de la cruz",
+      "artist": "Rogier van der Weyden",
+      "date": "h. 1435",
+      "museum": "Museo del Prado, Madrid",
+      "url": "https://commons.wikimedia.org/wiki/File:El_Descendimiento,_by_Rogier_van_der_Weyden,_from_Prado_in_Google_Earth.jpg",
+      "thumb": "/obras/mas/Q568847.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/El_Descendimiento%2C_by_Rogier_van_der_Weyden%2C_from_Prado_in_Google_Earth.jpg/1920px-El_Descendimiento%2C_by_Rogier_van_der_Weyden%2C_from_Prado_in_Google_Earth.jpg"
+    },
+    {
+      "title": "Autorretrato",
+      "artist": "Alberto Durero",
+      "date": "1500",
+      "museum": "Alte Pinakothek, Múnich",
+      "url": "https://commons.wikimedia.org/wiki/File:D%C3%BCrer_Alte_Pinakothek.jpg",
+      "thumb": "/obras/mas/Q2546309.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/D%C3%BCrer_Alte_Pinakothek.jpg/1920px-D%C3%BCrer_Alte_Pinakothek.jpg"
+    },
+    {
+      "title": "Los embajadores",
+      "artist": "Hans Holbein el Joven",
+      "date": "1533",
+      "museum": "National Gallery, Londres",
+      "url": "https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q1212937.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg/1920px-Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "La torre de Babel",
+      "artist": "Pieter Bruegel el Viejo",
+      "date": "1563",
+      "museum": "Kunsthistorisches Museum, Viena",
+      "url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Vienna)_-_Google_Art_Project_-_edited.jpg",
+      "thumb": "/obras/mas/Q699091.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Vienna%29_-_Google_Art_Project_-_edited.jpg/1920px-Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Vienna%29_-_Google_Art_Project_-_edited.jpg"
+    },
+    {
+      "title": "Políptico de Gante",
+      "artist": "Hubert y Jan van Eyck",
+      "date": "1432",
+      "museum": "Catedral de San Bavón, Gante",
+      "url": "https://commons.wikimedia.org/wiki/File:Ghent_Altarpiece_by_Jan_van_Eyck_ALL.jpg",
+      "thumb": "/obras/mas/Q734834.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Ghent_Altarpiece_by_Jan_van_Eyck_ALL.jpg"
+    },
+    {
+      "title": "Liebre joven",
+      "artist": "Alberto Durero",
+      "date": "1502",
+      "museum": "Albertina, Viena",
+      "url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Hare,_1502_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q699388.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Albrecht_D%C3%BCrer_-_Hare%2C_1502_-_Google_Art_Project.jpg/1920px-Albrecht_D%C3%BCrer_-_Hare%2C_1502_-_Google_Art_Project.jpg"
+    }
+  ],
+  "manierismo": [
+    {
+      "title": "El entierro del conde de Orgaz",
+      "artist": "El Greco",
+      "date": "1586–1588",
+      "museum": "Santo Tomé, Toledo",
+      "url": "https://commons.wikimedia.org/wiki/File:El_Greco_-_The_Burial_of_the_Count_of_Orgaz.JPG",
+      "thumb": "/obras/mas/Q94802.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/El_Greco_-_The_Burial_of_the_Count_of_Orgaz.JPG"
+    },
+    {
+      "title": "El descendimiento",
+      "artist": "Pontormo",
+      "date": "1526–1528",
+      "museum": "Santa Felicita, Florencia",
+      "url": "https://commons.wikimedia.org/wiki/File:Jacopo_Pontormo_-_Kreuzabnahme_Christi.jpg",
+      "thumb": "/obras/mas/Q3705703.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Jacopo_Pontormo_-_Kreuzabnahme_Christi.jpg/1920px-Jacopo_Pontormo_-_Kreuzabnahme_Christi.jpg"
+    },
+    {
+      "title": "Alegoría con Venus y Cupido",
+      "artist": "Bronzino",
+      "date": "h. 1545",
+      "museum": "National Gallery, Londres",
+      "url": "https://commons.wikimedia.org/wiki/File:Angelo_Bronzino_-_Venus,_Cupid,_Folly_and_Time_-_National_Gallery,_London.jpg",
+      "thumb": "/obras/mas/Q1430990.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Angelo_Bronzino_-_Venus%2C_Cupid%2C_Folly_and_Time_-_National_Gallery%2C_London.jpg/1920px-Angelo_Bronzino_-_Venus%2C_Cupid%2C_Folly_and_Time_-_National_Gallery%2C_London.jpg"
+    },
+    {
+      "title": "Autorretrato en espejo convexo",
+      "artist": "Parmigianino",
+      "date": "h. 1524",
+      "museum": "Kunsthistorisches Museum, Viena",
+      "url": "https://commons.wikimedia.org/wiki/File:Parmigianino_Selfportrait.jpg",
+      "thumb": "/obras/mas/Q699319.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Parmigianino_Selfportrait.jpg/1920px-Parmigianino_Selfportrait.jpg"
+    },
+    {
+      "title": "Vertumno (Rodolfo II)",
+      "artist": "Giuseppe Arcimboldo",
+      "date": "h. 1590–1591",
+      "museum": "Castillo de Skokloster, Suecia",
+      "url": "https://commons.wikimedia.org/wiki/File:Vertumnus_%C3%A5rstidernas_gud_m%C3%A5lad_av_Giuseppe_Arcimboldo_1591_-_Skoklosters_slott_-_91503.jpg",
+      "thumb": "/obras/mas/Q16333797.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Vertumnus_%C3%A5rstidernas_gud_m%C3%A5lad_av_Giuseppe_Arcimboldo_1591_-_Skoklosters_slott_-_91503.jpg/1920px-Vertumnus_%C3%A5rstidernas_gud_m%C3%A5lad_av_Giuseppe_Arcimboldo_1591_-_Skoklosters_slott_-_91503.jpg"
+    },
+    {
+      "title": "El expolio",
+      "artist": "El Greco",
+      "date": "1577–1579",
+      "museum": "Catedral de Toledo",
+      "url": "https://commons.wikimedia.org/wiki/File:El_Expolio,_por_El_Greco.jpg",
+      "thumb": "/obras/mas/Q2714617.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/25/El_Expolio%2C_por_El_Greco.jpg"
+    }
+  ],
+  "barroco": [
+    {
+      "title": "Éxtasis de santa Teresa",
+      "artist": "Gian Lorenzo Bernini",
+      "date": "1647–1652",
+      "museum": "Santa Maria della Vittoria, Roma",
+      "url": "https://commons.wikimedia.org/wiki/File:Ecstasy_of_Saint_Teresa_September_2015-2a.jpg",
+      "thumb": "/obras/mas/Q1333433.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Ecstasy_of_Saint_Teresa_September_2015-2a.jpg/1920px-Ecstasy_of_Saint_Teresa_September_2015-2a.jpg",
+      "photo": "Foto: Gian Lorenzo Bernini, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "Lección de anatomía del doctor Tulp",
+      "artist": "Rembrandt",
+      "date": "1632",
+      "museum": "Mauritshuis, La Haya",
+      "url": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg",
+      "thumb": "/obras/mas/Q661378.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg/1920px-Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg"
+    },
+    {
+      "title": "Las tres Gracias",
+      "artist": "Peter Paul Rubens",
+      "date": "1630–1635",
+      "museum": "Museo del Prado, Madrid",
+      "url": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_De_drie_Grati%C3%ABn_(Prado,_Madrid).jpg",
+      "thumb": "/obras/mas/Q2268524.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Peter_Paul_Rubens_-_De_drie_Grati%C3%ABn_%28Prado%2C_Madrid%29.jpg/1920px-Peter_Paul_Rubens_-_De_drie_Grati%C3%ABn_%28Prado%2C_Madrid%29.jpg"
+    },
+    {
+      "title": "La erección de la cruz",
+      "artist": "Peter Paul Rubens",
+      "date": "1610–1611",
+      "museum": "Catedral de Amberes",
+      "url": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Raising_of_the_Cross_(Cathedral_of_Antwerp).jpg",
+      "thumb": "/obras/mas/Q2653851.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Peter_Paul_Rubens_-_Raising_of_the_Cross_%28Cathedral_of_Antwerp%29.jpg/1920px-Peter_Paul_Rubens_-_Raising_of_the_Cross_%28Cathedral_of_Antwerp%29.jpg"
+    },
+    {
+      "title": "Apolo y Dafne",
+      "artist": "Gian Lorenzo Bernini",
+      "date": "1622–1625",
+      "museum": "Galería Borghese, Roma",
+      "url": "https://commons.wikimedia.org/wiki/File:Apollo_and_Daphne_(Bernini)_(cropped).jpg",
+      "thumb": "/obras/mas/Q945850.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Apollo_and_Daphne_%28Bernini%29_%28cropped%29.jpg/1920px-Apollo_and_Daphne_%28Bernini%29_%28cropped%29.jpg",
+      "photo": "Foto: Architas, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "Venus del espejo",
+      "artist": "Diego Velázquez",
+      "date": "h. 1647–1651",
+      "museum": "National Gallery, Londres",
+      "url": "https://commons.wikimedia.org/wiki/File:Diego_Vel%C3%A1zquez_-_Rokeby_Venus.jpg",
+      "thumb": "/obras/mas/Q275349.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Diego_Vel%C3%A1zquez_-_Rokeby_Venus.jpg/1920px-Diego_Vel%C3%A1zquez_-_Rokeby_Venus.jpg"
+    },
+    {
+      "title": "El regreso del hijo pródigo",
+      "artist": "Rembrandt",
+      "date": "h. 1668",
+      "museum": "Museo del Hermitage, San Petersburgo",
+      "url": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q512755.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg/1920px-Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg"
+    }
+  ],
+  "caravaggismo": [
+    {
+      "title": "Judit y Holofernes",
+      "artist": "Caravaggio",
+      "date": "h. 1599",
+      "museum": "Palazzo Barberini, Roma",
+      "url": "https://commons.wikimedia.org/wiki/File:Judith_Beheading_Holofernes_-_Caravaggio.jpg",
+      "thumb": "/obras/mas/Q2470123.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Judith_Beheading_Holofernes_-_Caravaggio.jpg/1920px-Judith_Beheading_Holofernes_-_Caravaggio.jpg",
+      "photo": "Foto: Caravaggio, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "Judit decapitando a Holofernes",
+      "artist": "Artemisia Gentileschi",
+      "date": "h. 1612–1613",
+      "museum": "Museo de Capodimonte, Nápoles",
+      "url": "https://commons.wikimedia.org/wiki/File:Artemisia_Gentileschi_-_Judith_Beheading_Holofernes_-_WGA8563.jpg",
+      "thumb": "/obras/mas/Q2247406.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Artemisia_Gentileschi_-_Judith_Beheading_Holofernes_-_WGA8563.jpg"
+    },
+    {
+      "title": "La cena de Emaús",
+      "artist": "Caravaggio",
+      "date": "1601",
+      "museum": "National Gallery, Londres",
+      "url": "https://commons.wikimedia.org/wiki/File:Caravaggio_-_Supper_at_Emmaus_-_National_Gallery_London.jpeg",
+      "thumb": "/obras/mas/Q318947.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Caravaggio_-_Supper_at_Emmaus_-_National_Gallery_London.jpeg/1920px-Caravaggio_-_Supper_at_Emmaus_-_National_Gallery_London.jpeg"
+    },
+    {
+      "title": "La Magdalena de la lamparilla",
+      "artist": "Georges de La Tour",
+      "date": "h. 1640–1645",
+      "museum": "Museo del Louvre, París",
+      "url": "https://commons.wikimedia.org/wiki/File:La_Tour_-_La_Madeleine_%C3%A0_la_veilleuse_dite_La_Madeleine_Terff,_vers_1642_-_1644,_RF_1949_11.jpg",
+      "thumb": "/obras/mas/Q3210253.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/La_Tour_-_La_Madeleine_%C3%A0_la_veilleuse_dite_La_Madeleine_Terff%2C_vers_1642_-_1644%2C_RF_1949_11.jpg"
+    },
+    {
+      "title": "David con la cabeza de Goliat",
+      "artist": "Caravaggio",
+      "date": "h. 1610",
+      "museum": "Galería Borghese, Roma",
+      "url": "https://commons.wikimedia.org/wiki/File:David_with_the_Head_of_Goliath-Caravaggio_(1610).jpg",
+      "thumb": "/obras/mas/Q2627056.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_with_the_Head_of_Goliath-Caravaggio_%281610%29.jpg/1920px-David_with_the_Head_of_Goliath-Caravaggio_%281610%29.jpg"
+    },
+    {
+      "title": "Baco",
+      "artist": "Caravaggio",
+      "date": "h. 1596",
+      "museum": "Galería Uffizi, Florencia",
+      "url": "https://commons.wikimedia.org/wiki/File:Bacchus_by_Caravaggio_1.jpg",
+      "thumb": "/obras/mas/Q2011510.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Bacchus_by_Caravaggio_1.jpg/1920px-Bacchus_by_Caravaggio_1.jpg"
+    },
+    {
+      "title": "San José carpintero",
+      "artist": "Georges de La Tour",
+      "date": "h. 1642",
+      "museum": "Museo del Louvre, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Saint_Joseph_Charpentier.jpg",
+      "thumb": "/obras/mas/Q743643.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Saint_Joseph_Charpentier.jpg/1920px-Saint_Joseph_Charpentier.jpg",
+      "photo": "Foto: Georges de La Tour, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "siglo_oro_nl": [
+    {
+      "title": "La lechera",
+      "artist": "Johannes Vermeer",
+      "date": "h. 1657–1658",
+      "museum": "Rijksmuseum, Ámsterdam",
+      "url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q167605.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg/1920px-Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "Vista de Delft",
+      "artist": "Johannes Vermeer",
+      "date": "h. 1660–1661",
+      "museum": "Mauritshuis, La Haya",
+      "url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_View_of_Delft_-_92_-_Mauritshuis.jpg",
+      "thumb": "/obras/mas/Q523974.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Johannes_Vermeer_-_View_of_Delft_-_92_-_Mauritshuis.jpg/1920px-Johannes_Vermeer_-_View_of_Delft_-_92_-_Mauritshuis.jpg"
+    },
+    {
+      "title": "El arte de la pintura",
+      "artist": "Johannes Vermeer",
+      "date": "h. 1666–1668",
+      "museum": "Kunsthistorisches Museum, Viena",
+      "url": "https://commons.wikimedia.org/wiki/File:Jan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q588695.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Jan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg/1920px-Jan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "El jilguero",
+      "artist": "Carel Fabritius",
+      "date": "1654",
+      "museum": "Mauritshuis, La Haya",
+      "url": "https://commons.wikimedia.org/wiki/File:Carel_Fabritius_-_The_Goldfinch_-_605_-_Mauritshuis.jpg",
+      "thumb": "/obras/mas/Q13726073.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Carel_Fabritius_-_The_Goldfinch_-_605_-_Mauritshuis.jpg/1920px-Carel_Fabritius_-_The_Goldfinch_-_605_-_Mauritshuis.jpg"
+    },
+    {
+      "title": "El caballero sonriente",
+      "artist": "Frans Hals",
+      "date": "1624",
+      "museum": "Colección Wallace, Londres",
+      "url": "https://commons.wikimedia.org/wiki/File:Frans_Hals_%E2%80%93_The_Laughing_Cavalier.jpg",
+      "thumb": "/obras/mas/Q965124.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Frans_Hals_%E2%80%93_The_Laughing_Cavalier.jpg/1920px-Frans_Hals_%E2%80%93_The_Laughing_Cavalier.jpg"
+    },
+    {
+      "title": "El molino de Wijk bij Duurstede",
+      "artist": "Jacob van Ruisdael",
+      "date": "h. 1670",
+      "museum": "Rijksmuseum, Ámsterdam",
+      "url": "https://commons.wikimedia.org/wiki/File:De_molen_bij_Wijk_bij_Duurstede_Rijksmuseum_SK-C-211.jpeg",
+      "thumb": "/obras/mas/Q2881603.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/De_molen_bij_Wijk_bij_Duurstede_Rijksmuseum_SK-C-211.jpeg/1920px-De_molen_bij_Wijk_bij_Duurstede_Rijksmuseum_SK-C-211.jpeg"
+    },
+    {
+      "title": "El geógrafo",
+      "artist": "Johannes Vermeer",
+      "date": "1669",
+      "museum": "Museo Städel, Fráncfort",
+      "url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer,_Der_Geograf,_1669.png",
+      "thumb": "/obras/mas/Q45130.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Johannes_Vermeer%2C_Der_Geograf%2C_1669.png/1920px-Johannes_Vermeer%2C_Der_Geograf%2C_1669.png"
+    }
+  ],
+  "siglo_oro_es": [
+    {
+      "title": "La rendición de Breda",
+      "artist": "Diego Velázquez",
+      "date": "h. 1635",
+      "museum": "Museo del Prado, Madrid",
+      "url": "https://commons.wikimedia.org/wiki/File:Velazquez-The_Surrender_of_Breda.jpg",
+      "thumb": "/obras/mas/Q1133420.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Velazquez-The_Surrender_of_Breda.jpg/1920px-Velazquez-The_Surrender_of_Breda.jpg"
+    },
+    {
+      "title": "Bodegón con cacharros",
+      "artist": "Francisco de Zurbarán",
+      "date": "h. 1650",
+      "museum": "Museo del Prado, Madrid",
+      "url": "https://commons.wikimedia.org/wiki/File:Bodeg%C3%B3n_de_recipientes_(Zurbar%C3%A1n).jpg",
+      "thumb": "/obras/mas/Q6038780.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Bodeg%C3%B3n_de_recipientes_%28Zurbar%C3%A1n%29.jpg/1920px-Bodeg%C3%B3n_de_recipientes_%28Zurbar%C3%A1n%29.jpg"
+    },
+    {
+      "title": "Vieja friendo huevos",
+      "artist": "Diego Velázquez",
+      "date": "1618",
+      "museum": "Galería Nacional de Escocia, Edimburgo",
+      "url": "https://commons.wikimedia.org/wiki/File:Diego_Velazquez_-_An_Old_Woman_Cooking_Eggs_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q2471800.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Diego_Velazquez_-_An_Old_Woman_Cooking_Eggs_-_Google_Art_Project.jpg/1920px-Diego_Velazquez_-_An_Old_Woman_Cooking_Eggs_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "Bodegón con membrillo, repollo, melón y pepino",
+      "artist": "Juan Sánchez Cotán",
+      "date": "h. 1602",
+      "museum": "Museo de Arte de San Diego",
+      "url": "https://commons.wikimedia.org/wiki/File:S%C3%A1nchez_Cot%C3%A1n_(Bodeg%C3%B3n_con_membrillo,_repollo,_mel%C3%B3n_y_pepino).jpg",
+      "thumb": "/obras/mas/Q90563978.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/S%C3%A1nchez_Cot%C3%A1n_%28Bodeg%C3%B3n_con_membrillo%2C_repollo%2C_mel%C3%B3n_y_pepino%29.jpg/1920px-S%C3%A1nchez_Cot%C3%A1n_%28Bodeg%C3%B3n_con_membrillo%2C_repollo%2C_mel%C3%B3n_y_pepino%29.jpg"
+    },
+    {
+      "title": "Agnus Dei",
+      "artist": "Francisco de Zurbarán",
+      "date": "1635–1640",
+      "museum": "Museo del Prado, Madrid",
+      "url": "https://commons.wikimedia.org/wiki/File:Francisco_de_Zurbar%C3%A1n_006.jpg",
+      "thumb": "/obras/mas/Q4693305.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Francisco_de_Zurbar%C3%A1n_006.jpg/1920px-Francisco_de_Zurbar%C3%A1n_006.jpg"
+    },
+    {
+      "title": "Niños comiendo uvas y melón",
+      "artist": "Bartolomé Esteban Murillo",
+      "date": "h. 1645–1650",
+      "museum": "Alte Pinakothek, Múnich",
+      "url": "https://commons.wikimedia.org/wiki/File:Bartolom%C3%A9_Esteban_Perez_Murillo_-_Grape_and_Melon_Eaters.jpg",
+      "thumb": "/obras/mas/Q2450139.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Bartolom%C3%A9_Esteban_Perez_Murillo_-_Grape_and_Melon_Eaters.jpg/1920px-Bartolom%C3%A9_Esteban_Perez_Murillo_-_Grape_and_Melon_Eaters.jpg"
+    },
+    {
+      "title": "Las hilanderas",
+      "artist": "Diego Velázquez",
+      "date": "h. 1655–1660",
+      "museum": "Museo del Prado, Madrid",
+      "url": "https://commons.wikimedia.org/wiki/File:Velazquez-las_hilanderas.jpg",
+      "thumb": "/obras/mas/Q984058.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Velazquez-las_hilanderas.jpg/1920px-Velazquez-las_hilanderas.jpg"
+    }
+  ],
+  "rococo": [
+    {
+      "title": "Peregrinación a la isla de Citera",
+      "artist": "Antoine Watteau",
+      "date": "1717",
+      "museum": "Museo del Louvre, París",
+      "url": "https://commons.wikimedia.org/wiki/File:L%27Embarquement_pour_Cyth%C3%A8re,_by_Antoine_Watteau,_from_C2RMF_retouched.jpg",
+      "thumb": "/obras/mas/Q531329.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/L%27Embarquement_pour_Cyth%C3%A8re%2C_by_Antoine_Watteau%2C_from_C2RMF_retouched.jpg/1920px-L%27Embarquement_pour_Cyth%C3%A8re%2C_by_Antoine_Watteau%2C_from_C2RMF_retouched.jpg"
+    },
+    {
+      "title": "Pierrot",
+      "artist": "Antoine Watteau",
+      "date": "h. 1718–1719",
+      "museum": "Museo del Louvre, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Pierrot_-_Antoine_Watteau_-_Mus%C3%A9e_du_Louvre_Peintures_MI_1121_-_apr%C3%A8s_restauration_2024.jpg",
+      "thumb": "/obras/mas/Q3387944.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Pierrot_-_Antoine_Watteau_-_Mus%C3%A9e_du_Louvre_Peintures_MI_1121_-_apr%C3%A8s_restauration_2024.jpg/1920px-Pierrot_-_Antoine_Watteau_-_Mus%C3%A9e_du_Louvre_Peintures_MI_1121_-_apr%C3%A8s_restauration_2024.jpg"
+    },
+    {
+      "title": "Diana saliendo del baño",
+      "artist": "François Boucher",
+      "date": "1742",
+      "museum": "Museo del Louvre, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Diane_sortant_du_bain_-_Fran%C3%A7ois_Boucher_-_Mus%C3%A9e_du_Louvre_Peintures_INV_2712.jpg",
+      "thumb": "/obras/mas/Q3556817.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Diane_sortant_du_bain_-_Fran%C3%A7ois_Boucher_-_Mus%C3%A9e_du_Louvre_Peintures_INV_2712.jpg/1920px-Diane_sortant_du_bain_-_Fran%C3%A7ois_Boucher_-_Mus%C3%A9e_du_Louvre_Peintures_INV_2712.jpg"
+    },
+    {
+      "title": "Joven leyendo",
+      "artist": "Jean-Honoré Fragonard",
+      "date": "h. 1769",
+      "museum": "National Gallery of Art, Washington",
+      "url": "https://commons.wikimedia.org/wiki/File:Fragonard,_The_Reader.jpg",
+      "thumb": "/obras/mas/Q2629423.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Fragonard%2C_The_Reader.jpg/1920px-Fragonard%2C_The_Reader.jpg"
+    },
+    {
+      "title": "El cerrojo",
+      "artist": "Jean-Honoré Fragonard",
+      "date": "h. 1777",
+      "museum": "Museo del Louvre, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Le_Verrou_-_Jean-Honor%C3%A9_Fragonard_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1974_2.jpg",
+      "thumb": "/obras/mas/Q3228069.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Le_Verrou_-_Jean-Honor%C3%A9_Fragonard_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1974_2.jpg/1920px-Le_Verrou_-_Jean-Honor%C3%A9_Fragonard_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1974_2.jpg"
+    },
+    {
+      "title": "La muestra de Gersaint",
+      "artist": "Antoine Watteau",
+      "date": "1720–1721",
+      "museum": "Palacio de Charlottenburg, Berlín",
+      "url": "https://commons.wikimedia.org/wiki/File:Gersaint.jpg",
+      "thumb": "/obras/mas/Q766011.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Gersaint.jpg"
+    }
+  ],
+  "neoclasicismo": [
+    {
+      "title": "La muerte de Marat",
+      "artist": "Jacques-Louis David",
+      "date": "1793",
+      "museum": "Museos Reales de Bellas Artes, Bruselas",
+      "url": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_Marat_assassinated_-_Google_Art_Project_2.jpg",
+      "thumb": "/obras/mas/Q636537.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Jacques-Louis_David_-_Marat_assassinated_-_Google_Art_Project_2.jpg/1920px-Jacques-Louis_David_-_Marat_assassinated_-_Google_Art_Project_2.jpg"
+    },
+    {
+      "title": "Psique reanimada por el beso del Amor",
+      "artist": "Antonio Canova",
+      "date": "1787–1793",
+      "museum": "Museo del Louvre, París",
+      "url": "https://commons.wikimedia.org/wiki/File:0_Psych%C3%A9_ranim%C3%A9e_par_le_baiser_de_l%27Amour_-_Canova_-_Louvre_1.JPG",
+      "thumb": "/obras/mas/Q517408.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/0_Psych%C3%A9_ranim%C3%A9e_par_le_baiser_de_l%27Amour_-_Canova_-_Louvre_1.JPG/1920px-0_Psych%C3%A9_ranim%C3%A9e_par_le_baiser_de_l%27Amour_-_Canova_-_Louvre_1.JPG",
+      "photo": "Foto: Jean-Pol GRANDMONT, CC BY 4.0",
+      "license": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "title": "La gran odalisca",
+      "artist": "Jean-Auguste-Dominique Ingres",
+      "date": "1814",
+      "museum": "Museo del Louvre, París",
+      "url": "https://commons.wikimedia.org/wiki/File:La_grande_odalisque_-_Jean-Auguste_Dominique_Ingres_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1158.jpg",
+      "thumb": "/obras/mas/Q1978815.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/La_grande_odalisque_-_Jean-Auguste_Dominique_Ingres_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1158.jpg/1920px-La_grande_odalisque_-_Jean-Auguste_Dominique_Ingres_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1158.jpg"
+    },
+    {
+      "title": "Napoleón cruzando los Alpes",
+      "artist": "Jacques-Louis David",
+      "date": "1801–1805",
+      "museum": "Castillo de Malmaison",
+      "url": "https://commons.wikimedia.org/wiki/File:David_-_Napoleon_crossing_the_Alps_-_Malmaison2.jpg",
+      "thumb": "/obras/mas/Q59201.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/David_-_Napoleon_crossing_the_Alps_-_Malmaison2.jpg/1920px-David_-_Napoleon_crossing_the_Alps_-_Malmaison2.jpg"
+    },
+    {
+      "title": "La coronación de Napoleón",
+      "artist": "Jacques-Louis David",
+      "date": "1805–1807",
+      "museum": "Museo del Louvre, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Le_Sacre_de_Napol%C3%A9on_-_Jacques-Louis_David_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3699_;_MR_1437.jpg",
+      "thumb": "/obras/mas/Q1231009.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Le_Sacre_de_Napol%C3%A9on_-_Jacques-Louis_David_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3699_%3B_MR_1437.jpg/1920px-Le_Sacre_de_Napol%C3%A9on_-_Jacques-Louis_David_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3699_%3B_MR_1437.jpg"
+    },
+    {
+      "title": "La bañista de Valpinçon",
+      "artist": "Jean-Auguste-Dominique Ingres",
+      "date": "1808",
+      "museum": "Museo del Louvre, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Jean-Auguste-Dominique_Ingres_-_La_Baigneuse_Valpin%C3%A7on.jpg",
+      "thumb": "/obras/mas/Q3080509.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Jean-Auguste-Dominique_Ingres_-_La_Baigneuse_Valpin%C3%A7on.jpg/1920px-Jean-Auguste-Dominique_Ingres_-_La_Baigneuse_Valpin%C3%A7on.jpg"
+    }
+  ],
+  "romanticismo": [
+    {
+      "title": "La libertad guiando al pueblo",
+      "artist": "Eugène Delacroix",
+      "date": "1830",
+      "museum": "Museo del Louvre, París",
+      "url": "https://commons.wikimedia.org/wiki/File:La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg",
+      "thumb": "/obras/mas/Q29530.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg/1920px-La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg"
+    },
+    {
+      "title": "La balsa de la Medusa",
+      "artist": "Théodore Géricault",
+      "date": "1818–1819",
+      "museum": "Museo del Louvre, París",
+      "url": "https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg",
+      "thumb": "/obras/mas/Q212616.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg/1920px-JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg"
+    },
+    {
+      "title": "El 3 de mayo en Madrid",
+      "artist": "Francisco de Goya",
+      "date": "1814",
+      "museum": "Museo del Prado, Madrid",
+      "url": "https://commons.wikimedia.org/wiki/File:Francisco_de_Goya_y_Lucientes_-_Los_fusilamientos_del_tres_de_mayo_-_1814.jpg",
+      "thumb": "/obras/mas/Q1091086.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Francisco_de_Goya_y_Lucientes_-_Los_fusilamientos_del_tres_de_mayo_-_1814.jpg/1920px-Francisco_de_Goya_y_Lucientes_-_Los_fusilamientos_del_tres_de_mayo_-_1814.jpg"
+    },
+    {
+      "title": "El Temerario remolcado a dique seco",
+      "artist": "J. M. W. Turner",
+      "date": "1839",
+      "museum": "National Gallery, Londres",
+      "url": "https://commons.wikimedia.org/wiki/File:Turner,_J._M._W._-_The_Fighting_T%C3%A9m%C3%A9raire_tugged_to_her_last_Berth_to_be_broken.jpg",
+      "thumb": "/obras/mas/Q257580.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Turner%2C_J._M._W._-_The_Fighting_T%C3%A9m%C3%A9raire_tugged_to_her_last_Berth_to_be_broken.jpg/1920px-Turner%2C_J._M._W._-_The_Fighting_T%C3%A9m%C3%A9raire_tugged_to_her_last_Berth_to_be_broken.jpg"
+    },
+    {
+      "title": "Saturno devorando a su hijo",
+      "artist": "Francisco de Goya",
+      "date": "1820–1823",
+      "museum": "Museo del Prado, Madrid",
+      "url": "https://commons.wikimedia.org/wiki/File:Francisco_de_Goya,_Saturno_devorando_a_su_hijo_(1819-1823).jpg",
+      "thumb": "/obras/mas/Q1150997.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/Francisco_de_Goya%2C_Saturno_devorando_a_su_hijo_%281819-1823%29.jpg"
+    },
+    {
+      "title": "El mar de hielo",
+      "artist": "Caspar David Friedrich",
+      "date": "1823–1824",
+      "museum": "Hamburger Kunsthalle, Hamburgo",
+      "url": "https://commons.wikimedia.org/wiki/File:1823_Friedrich_Das_Eismeer_anagoria.JPG",
+      "thumb": "/obras/mas/Q194137.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/1823_Friedrich_Das_Eismeer_anagoria.JPG/1920px-1823_Friedrich_Das_Eismeer_anagoria.JPG"
+    },
+    {
+      "title": "Lluvia, vapor y velocidad",
+      "artist": "J. M. W. Turner",
+      "date": "1844",
+      "museum": "National Gallery, Londres",
+      "url": "https://commons.wikimedia.org/wiki/File:J._M._W._Turner_-_Rain,_Steam_and_Speed_%E2%80%93_The_Great_Western_Railway.jpg",
+      "thumb": "/obras/mas/Q2339059.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/J._M._W._Turner_-_Rain%2C_Steam_and_Speed_%E2%80%93_The_Great_Western_Railway.jpg/1920px-J._M._W._Turner_-_Rain%2C_Steam_and_Speed_%E2%80%93_The_Great_Western_Railway.jpg"
+    },
+    {
+      "title": "El monje junto al mar",
+      "artist": "Caspar David Friedrich",
+      "date": "1808–1810",
+      "museum": "Alte Nationalgalerie, Berlín",
+      "url": "https://commons.wikimedia.org/wiki/File:Friedrich,_Caspar_David_-_M%C3%B6nch_am_Meer_-_Alte_Nationalgalerie_in_Berlin.jpg",
+      "thumb": "/obras/mas/Q693746.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Friedrich%2C_Caspar_David_-_M%C3%B6nch_am_Meer_-_Alte_Nationalgalerie_in_Berlin.jpg/1920px-Friedrich%2C_Caspar_David_-_M%C3%B6nch_am_Meer_-_Alte_Nationalgalerie_in_Berlin.jpg"
+    }
+  ],
+  "prerrafaelitas": [
+    {
+      "title": "La dama de Shalott",
+      "artist": "John William Waterhouse",
+      "date": "1888",
+      "museum": "Tate Britain, Londres",
+      "url": "https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_The_Lady_of_Shalott_-_Google_Art_Project_(derivative_work_-_AutoContrast_edit_in_LCH_space).jpg",
+      "thumb": "/obras/mas/Q2445726.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/John_William_Waterhouse_-_The_Lady_of_Shalott_-_Google_Art_Project_%28derivative_work_-_AutoContrast_edit_in_LCH_space%29.jpg"
+    },
+    {
+      "title": "Proserpina",
+      "artist": "Dante Gabriel Rossetti",
+      "date": "1874",
+      "museum": "Tate Britain, Londres",
+      "url": "https://commons.wikimedia.org/wiki/File:Dante_Gabriel_Rossetti_-_Proserpine_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q977777.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Dante_Gabriel_Rossetti_-_Proserpine_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "Beata Beatrix",
+      "artist": "Dante Gabriel Rossetti",
+      "date": "h. 1864–1870",
+      "museum": "Tate Britain, Londres",
+      "url": "https://commons.wikimedia.org/wiki/File:Dante_Gabriel_Rossetti_-_Beata_Beatrix_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q2712679.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Dante_Gabriel_Rossetti_-_Beata_Beatrix_-_Google_Art_Project.jpg/1920px-Dante_Gabriel_Rossetti_-_Beata_Beatrix_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "El despertar de la conciencia",
+      "artist": "William Holman Hunt",
+      "date": "1853",
+      "museum": "Tate Britain, Londres",
+      "url": "https://commons.wikimedia.org/wiki/File:William_Holman_Hunt_-_The_Awakening_Conscience_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q7715071.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/William_Holman_Hunt_-_The_Awakening_Conscience_-_Google_Art_Project.jpg/1920px-William_Holman_Hunt_-_The_Awakening_Conscience_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "Hilas y las ninfas",
+      "artist": "John William Waterhouse",
+      "date": "1896",
+      "museum": "Manchester Art Gallery",
+      "url": "https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_Hylas_and_the_Nymphs_(1896,_Manchester_Art_Gallery).jpg",
+      "thumb": "/obras/mas/Q9295442.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/John_William_Waterhouse_-_Hylas_and_the_Nymphs_%281896%2C_Manchester_Art_Gallery%29.jpg/1920px-John_William_Waterhouse_-_Hylas_and_the_Nymphs_%281896%2C_Manchester_Art_Gallery%29.jpg"
+    },
+    {
+      "title": "Mariana",
+      "artist": "John Everett Millais",
+      "date": "1851",
+      "museum": "Tate Britain, Londres",
+      "url": "https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Mariana_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q4281369.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/John_Everett_Millais_-_Mariana_-_Google_Art_Project.jpg/1920px-John_Everett_Millais_-_Mariana_-_Google_Art_Project.jpg"
+    }
+  ],
+  "realismo": [
+    {
+      "title": "Un entierro en Ornans",
+      "artist": "Gustave Courbet",
+      "date": "1849–1850",
+      "museum": "Museo de Orsay, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q540488.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project.jpg/1920px-Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "El ángelus",
+      "artist": "Jean-François Millet",
+      "date": "1857–1859",
+      "museum": "Museo de Orsay, París",
+      "url": "https://commons.wikimedia.org/wiki/File:JEAN-FRAN%C3%87OIS_MILLET_-_El_%C3%81ngelus_(Museo_de_Orsay,_1857-1859._%C3%93leo_sobre_lienzo,_55.5_x_66_cm).jpg",
+      "thumb": "/obras/mas/Q2571560.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/JEAN-FRAN%C3%87OIS_MILLET_-_El_%C3%81ngelus_%28Museo_de_Orsay%2C_1857-1859._%C3%93leo_sobre_lienzo%2C_55.5_x_66_cm%29.jpg/1920px-JEAN-FRAN%C3%87OIS_MILLET_-_El_%C3%81ngelus_%28Museo_de_Orsay%2C_1857-1859._%C3%93leo_sobre_lienzo%2C_55.5_x_66_cm%29.jpg"
+    },
+    {
+      "title": "El taller del pintor",
+      "artist": "Gustave Courbet",
+      "date": "1854–1855",
+      "museum": "Museo de Orsay, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Courbet_LAtelier_du_peintre.jpg",
+      "thumb": "/obras/mas/Q1167178.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Courbet_LAtelier_du_peintre.jpg/1920px-Courbet_LAtelier_du_peintre.jpg"
+    },
+    {
+      "title": "Los sirgadores del Volga",
+      "artist": "Iliá Repin",
+      "date": "1870–1873",
+      "museum": "Museo Ruso, San Petersburgo",
+      "url": "https://commons.wikimedia.org/wiki/File:Ilya_Repin_-_Barge_Haulers_on_the_Volga_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q175628.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Ilya_Repin_-_Barge_Haulers_on_the_Volga_-_Google_Art_Project.jpg/1920px-Ilya_Repin_-_Barge_Haulers_on_the_Volga_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "Los acuchilladores de parqué",
+      "artist": "Gustave Caillebotte",
+      "date": "1875",
+      "museum": "Museo de Orsay, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Gustave_Caillebotte_-_The_Floor_Planers_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q1766454.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Gustave_Caillebotte_-_The_Floor_Planers_-_Google_Art_Project.jpg/1920px-Gustave_Caillebotte_-_The_Floor_Planers_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "El encuentro (Buenos días, señor Courbet)",
+      "artist": "Gustave Courbet",
+      "date": "1854",
+      "museum": "Museo Fabre, Montpellier",
+      "url": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_Bonjour_Monsieur_Courbet_-_Mus%C3%A9e_Fabre.jpg",
+      "thumb": "/obras/mas/Q3642171.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Gustave_Courbet_-_Bonjour_Monsieur_Courbet_-_Mus%C3%A9e_Fabre.jpg/1920px-Gustave_Courbet_-_Bonjour_Monsieur_Courbet_-_Mus%C3%A9e_Fabre.jpg"
+    }
+  ],
+  "barbizon": [
+    {
+      "title": "Recuerdo de Mortefontaine",
+      "artist": "Camille Corot",
+      "date": "1864",
+      "museum": "Museo del Louvre, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Souvenir_de_Mortefontaine_-_Jean-Baptiste_Camille_Corot_-_Mus%C3%A9e_du_Louvre_Peintures_MI_692_bis_-_photo_2.jpg",
+      "thumb": "/obras/mas/Q7571529.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Souvenir_de_Mortefontaine_-_Jean-Baptiste_Camille_Corot_-_Mus%C3%A9e_du_Louvre_Peintures_MI_692_bis_-_photo_2.jpg/1920px-Souvenir_de_Mortefontaine_-_Jean-Baptiste_Camille_Corot_-_Mus%C3%A9e_du_Louvre_Peintures_MI_692_bis_-_photo_2.jpg"
+    },
+    {
+      "title": "El sembrador",
+      "artist": "Jean-François Millet",
+      "date": "1850",
+      "museum": "Museo de Bellas Artes, Boston",
+      "url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_The_Sower_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q20540661.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Jean-Fran%C3%A7ois_Millet_-_The_Sower_-_Google_Art_Project.jpg/1920px-Jean-Fran%C3%A7ois_Millet_-_The_Sower_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "La primavera",
+      "artist": "Jean-François Millet",
+      "date": "1868–1873",
+      "museum": "Museo de Orsay, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_(II)_-_Spring_-_WGA15693.jpg",
+      "thumb": "/obras/mas/Q3921662.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Jean-Fran%C3%A7ois_Millet_%28II%29_-_Spring_-_WGA15693.jpg"
+    },
+    {
+      "title": "La cosecha",
+      "artist": "Charles-François Daubigny",
+      "date": "1851",
+      "museum": "Museo de Orsay, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Charles-Fran%C3%A7ois_Daubigny_-_Harvest_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q13107489.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Charles-Fran%C3%A7ois_Daubigny_-_Harvest_-_Google_Art_Project.jpg/1920px-Charles-Fran%C3%A7ois_Daubigny_-_Harvest_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "El bosque en invierno al atardecer",
+      "artist": "Théodore Rousseau",
+      "date": "h. 1846–1867",
+      "museum": "The Met, Nueva York",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Forest_in_Winter_at_Sunset_MET_DP247630.jpg",
+      "thumb": "/obras/mas/Q19912312.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/The_Forest_in_Winter_at_Sunset_MET_DP247630.jpg/1920px-The_Forest_in_Winter_at_Sunset_MET_DP247630.jpg"
+    }
+  ],
+  "impresionismo": [
+    {
+      "title": "Baile en el Moulin de la Galette",
+      "artist": "Pierre-Auguste Renoir",
+      "date": "1876",
+      "museum": "Museo de Orsay, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Renoir,_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette,_1876.jpg",
+      "thumb": "/obras/mas/Q683274.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Renoir%2C_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette%2C_1876.jpg/1920px-Renoir%2C_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette%2C_1876.jpg"
+    },
+    {
+      "title": "Mujer con sombrilla",
+      "artist": "Claude Monet",
+      "date": "1875",
+      "museum": "National Gallery of Art, Washington",
+      "url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q2395218.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg/1920px-Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "El almuerzo de los remeros",
+      "artist": "Pierre-Auguste Renoir",
+      "date": "1880–1881",
+      "museum": "Colección Phillips, Washington",
+      "url": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q1167907.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg/1920px-Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "La cuna",
+      "artist": "Berthe Morisot",
+      "date": "1872",
+      "museum": "Museo de Orsay, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Berthe_Morisot_-_Le_berceau.jpg",
+      "thumb": "/obras/mas/Q5966403.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Berthe_Morisot_-_Le_berceau.jpg/1920px-Berthe_Morisot_-_Le_berceau.jpg"
+    },
+    {
+      "title": "La absenta",
+      "artist": "Edgar Degas",
+      "date": "1875–1876",
+      "museum": "Museo de Orsay, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_In_a_Caf%C3%A9_-_Google_Art_Project_2.jpg",
+      "thumb": "/obras/mas/Q1239950.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Edgar_Degas_-_In_a_Caf%C3%A9_-_Google_Art_Project_2.jpg/1920px-Edgar_Degas_-_In_a_Caf%C3%A9_-_Google_Art_Project_2.jpg"
+    },
+    {
+      "title": "Un bar del Folies-Bergère",
+      "artist": "Édouard Manet",
+      "date": "1882",
+      "museum": "Courtauld Gallery, Londres",
+      "url": "https://commons.wikimedia.org/wiki/File:Un_bar_aux_Folies-Berg%C3%A8re_d%27E._Manet_(Fondation_Vuitton,_Paris)_(33539037428).jpg",
+      "thumb": "/obras/mas/Q1245354.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Un_bar_aux_Folies-Berg%C3%A8re_d%27E._Manet_%28Fondation_Vuitton%2C_Paris%29_%2833539037428%29.jpg/1920px-Un_bar_aux_Folies-Berg%C3%A8re_d%27E._Manet_%28Fondation_Vuitton%2C_Paris%29_%2833539037428%29.jpg",
+      "photo": "Foto: Édouard Manet, CC BY 2.0",
+      "license": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "title": "Calle de París, día lluvioso",
+      "artist": "Gustave Caillebotte",
+      "date": "1877",
+      "museum": "Art Institute of Chicago",
+      "url": "https://commons.wikimedia.org/wiki/File:Gustave_Caillebotte_-_Paris_Street,_Rainy_Day_-_1964.336_-_Art_Institute_of_Chicago.jpg",
+      "thumb": "/obras/mas/Q1452762.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Gustave_Caillebotte_-_Paris_Street%2C_Rainy_Day_-_1964.336_-_Art_Institute_of_Chicago.jpg/1920px-Gustave_Caillebotte_-_Paris_Street%2C_Rainy_Day_-_1964.336_-_Art_Institute_of_Chicago.jpg"
+    },
+    {
+      "title": "El baño del niño",
+      "artist": "Mary Cassatt",
+      "date": "1893",
+      "museum": "Art Institute of Chicago",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Child%27s_Bath_by_Mary_Cassatt_1893.jpg",
+      "thumb": "/obras/mas/Q3172226.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/The_Child%27s_Bath_by_Mary_Cassatt_1893.jpg"
+    },
+    {
+      "title": "Bulevar Montmartre de noche",
+      "artist": "Camille Pissarro",
+      "date": "1897",
+      "museum": "National Gallery, Londres",
+      "url": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_Boulevard_Montmartre_at_Night_-_c_1897_-_National_Gallery_UK.jpg",
+      "thumb": "/obras/mas/Q3643151.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Camille_Pissarro_-_Boulevard_Montmartre_at_Night_-_c_1897_-_National_Gallery_UK.jpg/1920px-Camille_Pissarro_-_Boulevard_Montmartre_at_Night_-_c_1897_-_National_Gallery_UK.jpg"
+    }
+  ],
+  "neoimpresionismo": [
+    {
+      "title": "Bañistas en Asnières",
+      "artist": "Georges Seurat",
+      "date": "1884",
+      "museum": "National Gallery, Londres",
+      "url": "https://commons.wikimedia.org/wiki/File:Baigneurs_a_Asnieres.jpg",
+      "thumb": "/obras/mas/Q1090837.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Baigneurs_a_Asnieres.jpg/1920px-Baigneurs_a_Asnieres.jpg"
+    },
+    {
+      "title": "El circo",
+      "artist": "Georges Seurat",
+      "date": "1890–1891",
+      "museum": "Museo de Orsay, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Georges_Seurat_-_The_Circus_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q2275610.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Georges_Seurat_-_The_Circus_-_Google_Art_Project.jpg/1920px-Georges_Seurat_-_The_Circus_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "Retrato de Félix Fénéon",
+      "artist": "Paul Signac",
+      "date": "1890",
+      "museum": "MoMA, Nueva York",
+      "url": "https://commons.wikimedia.org/wiki/File:Signac_-_Portrait_de_F%C3%A9lix_F%C3%A9n%C3%A9on.jpg",
+      "thumb": "/obras/mas/Q19883434.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Signac_-_Portrait_de_F%C3%A9lix_F%C3%A9n%C3%A9on.jpg/1920px-Signac_-_Portrait_de_F%C3%A9lix_F%C3%A9n%C3%A9on.jpg"
+    },
+    {
+      "title": "El desayuno",
+      "artist": "Paul Signac",
+      "date": "1886–1887",
+      "museum": "Museo Kröller-Müller, Otterlo",
+      "url": "https://commons.wikimedia.org/wiki/File:Paul_Signac_-_Breakfast_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q24018830.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Paul_Signac_-_Breakfast_-_Google_Art_Project.jpg/1920px-Paul_Signac_-_Breakfast_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "El aire de la tarde",
+      "artist": "Henri-Edmond Cross",
+      "date": "h. 1893",
+      "museum": "Museo de Orsay, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Henri-Edmond_Cross_-_The_Evening_Air_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q17492552.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Henri-Edmond_Cross_-_The_Evening_Air_-_Google_Art_Project.jpg/1920px-Henri-Edmond_Cross_-_The_Evening_Air_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "El hombre al timón",
+      "artist": "Théo van Rysselberghe",
+      "date": "1892",
+      "museum": "Museo de Orsay, París",
+      "url": "https://commons.wikimedia.org/wiki/File:L%27homme_a_la_barre.JPG",
+      "thumb": "/obras/mas/Q17493856.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/L%27homme_a_la_barre.JPG/1920px-L%27homme_a_la_barre.JPG"
+    }
+  ],
+  "postimpresionismo": [
+    {
+      "title": "El dormitorio en Arlés",
+      "artist": "Vincent van Gogh",
+      "date": "1888",
+      "museum": "Museo Van Gogh, Ámsterdam",
+      "url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q724377.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg/1920px-Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "¿De dónde venimos? ¿Quiénes somos? ¿Adónde vamos?",
+      "artist": "Paul Gauguin",
+      "date": "1897–1898",
+      "museum": "Museo de Bellas Artes, Boston",
+      "url": "https://commons.wikimedia.org/wiki/File:Gauguin_-_Where_Do_We_Come_From%3F_What_Are_We%3F_Where_Are_We_Going%3F_(1897-98).jpg",
+      "thumb": "/obras/mas/Q890678.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Gauguin_-_Where_Do_We_Come_From%3F_What_Are_We%3F_Where_Are_We_Going%3F_%281897-98%29.jpg/1920px-Gauguin_-_Where_Do_We_Come_From%3F_What_Are_We%3F_Where_Are_We_Going%3F_%281897-98%29.jpg"
+    },
+    {
+      "title": "La montaña Sainte-Victoire con gran pino",
+      "artist": "Paul Cézanne",
+      "date": "h. 1887",
+      "museum": "Courtauld Gallery, Londres",
+      "url": "https://commons.wikimedia.org/wiki/File:Mont_Sainte-Victoire_with_Large_Pine,_by_Paul_C%C3%A9zanne.jpg",
+      "thumb": "/obras/mas/Q6903108.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Mont_Sainte-Victoire_with_Large_Pine%2C_by_Paul_C%C3%A9zanne.jpg/1920px-Mont_Sainte-Victoire_with_Large_Pine%2C_by_Paul_C%C3%A9zanne.jpg"
+    },
+    {
+      "title": "La visión tras el sermón",
+      "artist": "Paul Gauguin",
+      "date": "1888",
+      "museum": "Galería Nacional de Escocia, Edimburgo",
+      "url": "https://commons.wikimedia.org/wiki/File:La_vision_apr%C3%A8s_le_sermon_(Paul_Gauguin).jpg",
+      "thumb": "/obras/mas/Q1764395.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/La_vision_apr%C3%A8s_le_sermon_%28Paul_Gauguin%29.jpg/1920px-La_vision_apr%C3%A8s_le_sermon_%28Paul_Gauguin%29.jpg"
+    },
+    {
+      "title": "En el Moulin Rouge",
+      "artist": "Henri de Toulouse-Lautrec",
+      "date": "1892–1895",
+      "museum": "Art Institute of Chicago",
+      "url": "https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec_-_At_the_Moulin_Rouge_-_1928.610_-_Art_Institute_of_Chicago.jpg",
+      "thumb": "/obras/mas/Q3607521.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Henri_de_Toulouse-Lautrec_-_At_the_Moulin_Rouge_-_1928.610_-_Art_Institute_of_Chicago.jpg/1920px-Henri_de_Toulouse-Lautrec_-_At_the_Moulin_Rouge_-_1928.610_-_Art_Institute_of_Chicago.jpg"
+    },
+    {
+      "title": "Terraza de café por la noche",
+      "artist": "Vincent van Gogh",
+      "date": "1888",
+      "museum": "Museo Kröller-Müller, Otterlo",
+      "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_(Place_du_Forum)_1888.jpg",
+      "thumb": "/obras/mas/Q1025704.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_%28Place_du_Forum%29_1888.jpg/1920px-Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_%28Place_du_Forum%29_1888.jpg"
+    },
+    {
+      "title": "Trigal con cuervos",
+      "artist": "Vincent van Gogh",
+      "date": "1890",
+      "museum": "Museo Van Gogh, Ámsterdam",
+      "url": "https://commons.wikimedia.org/wiki/File:Korenveld_met_kraaien_-_s0149V1962_-_Van_Gogh_Museum.jpg",
+      "thumb": "/obras/mas/Q634122.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Korenveld_met_kraaien_-_s0149V1962_-_Van_Gogh_Museum.jpg/1920px-Korenveld_met_kraaien_-_s0149V1962_-_Van_Gogh_Museum.jpg"
+    },
+    {
+      "title": "El cesto de manzanas",
+      "artist": "Paul Cézanne",
+      "date": "h. 1893",
+      "museum": "Art Institute of Chicago",
+      "url": "https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_The_Basket_of_Apples_-_1926.252_-_Art_Institute_of_Chicago.jpg",
+      "thumb": "/obras/mas/Q3956440.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Paul_C%C3%A9zanne_-_The_Basket_of_Apples_-_1926.252_-_Art_Institute_of_Chicago.jpg/1920px-Paul_C%C3%A9zanne_-_The_Basket_of_Apples_-_1926.252_-_Art_Institute_of_Chicago.jpg"
+    }
+  ],
+  "simbolismo": [
+    {
+      "title": "Retrato de Adele Bloch-Bauer I",
+      "artist": "Gustav Klimt",
+      "date": "1907",
+      "museum": "Neue Galerie, Nueva York",
+      "url": "https://commons.wikimedia.org/wiki/File:Gustav_Klimt,_1907,_Adele_Bloch-Bauer_I,_Neue_Galerie_New_York.jpg",
+      "thumb": "/obras/mas/Q354396.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Gustav_Klimt%2C_1907%2C_Adele_Bloch-Bauer_I%2C_Neue_Galerie_New_York.jpg/1920px-Gustav_Klimt%2C_1907%2C_Adele_Bloch-Bauer_I%2C_Neue_Galerie_New_York.jpg"
+    },
+    {
+      "title": "La aparición",
+      "artist": "Gustave Moreau",
+      "date": "h. 1876",
+      "museum": "Museo de Orsay, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Gustave_Moreau_-_The_Apparition_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q3818663.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Gustave_Moreau_-_The_Apparition_-_Google_Art_Project.jpg/1920px-Gustave_Moreau_-_The_Apparition_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "El cíclope",
+      "artist": "Odilon Redon",
+      "date": "h. 1914",
+      "museum": "Museo Kröller-Müller, Otterlo",
+      "url": "https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_The_Cyclops,_c._1914.jpg",
+      "thumb": "/obras/mas/Q3793426.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Odilon_Redon_-_The_Cyclops%2C_c._1914.jpg/1920px-Odilon_Redon_-_The_Cyclops%2C_c._1914.jpg"
+    },
+    {
+      "title": "Las caricias",
+      "artist": "Fernand Khnopff",
+      "date": "1896",
+      "museum": "Museos Reales de Bellas Artes, Bruselas",
+      "url": "https://commons.wikimedia.org/wiki/File:Fernand_Khnopff_-_Caresses_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q30880783.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Fernand_Khnopff_-_Caresses_-_Google_Art_Project.jpg/1920px-Fernand_Khnopff_-_Caresses_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "El pecado",
+      "artist": "Franz von Stuck",
+      "date": "1893",
+      "museum": "Neue Pinakothek, Múnich",
+      "url": "https://commons.wikimedia.org/wiki/File:Franz_von_Stuck_004.jpg",
+      "thumb": "/obras/mas/Q15874516.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/17/Franz_von_Stuck_004.jpg"
+    },
+    {
+      "title": "Judit I",
+      "artist": "Gustav Klimt",
+      "date": "1901",
+      "museum": "Belvedere, Viena",
+      "url": "https://commons.wikimedia.org/wiki/File:Judith_klimt_ostrava.jpg",
+      "thumb": "/obras/mas/Q2324643.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Judith_klimt_ostrava.jpg"
+    }
+  ],
+  "art_nouveau": [
+    {
+      "title": "Gismonda",
+      "artist": "Alphonse Mucha",
+      "date": "1894",
+      "museum": "Litografía, varias colecciones",
+      "url": "https://commons.wikimedia.org/wiki/File:Alfons_Mucha_-_1894_-_Gismonda.jpg",
+      "thumb": "/obras/mas/Q20067074.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Alfons_Mucha_-_1894_-_Gismonda.jpg"
+    },
+    {
+      "title": "Casa Batlló",
+      "artist": "Antoni Gaudí",
+      "date": "1904–1906",
+      "museum": "Barcelona",
+      "url": "https://commons.wikimedia.org/wiki/File:Casa_Batllo_Overview_Barcelona_Spain_cut.jpg",
+      "thumb": "/obras/mas/Q461371.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Casa_Batllo_Overview_Barcelona_Spain_cut.jpg/1920px-Casa_Batllo_Overview_Barcelona_Spain_cut.jpg",
+      "photo": "Foto: ChristianSchd, CC BY-SA 3.0",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "title": "Zodiaco",
+      "artist": "Alphonse Mucha",
+      "date": "1896",
+      "museum": "Litografía, varias colecciones",
+      "url": "https://commons.wikimedia.org/wiki/File:Alphonse_Mucha_-_Zodiac,_1869.jpg",
+      "thumb": "/obras/mas/Q4193020.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Alphonse_Mucha_-_Zodiac%2C_1869.jpg/1920px-Alphonse_Mucha_-_Zodiac%2C_1869.jpg"
+    },
+    {
+      "title": "El árbol de la vida",
+      "artist": "Gustav Klimt",
+      "date": "1910–1911",
+      "museum": "MAK, Viena",
+      "url": "https://commons.wikimedia.org/wiki/File:Klimt_-_Nine_Cartoons_for_the_Stoclet_Frieze-_Part_4,_Part_of_the_tree_of_life_(1910-11).jpg",
+      "thumb": "/obras/mas/Q17029800.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Klimt_-_Nine_Cartoons_for_the_Stoclet_Frieze-_Part_4%2C_Part_of_the_tree_of_life_%281910-11%29.jpg/1920px-Klimt_-_Nine_Cartoons_for_the_Stoclet_Frieze-_Part_4%2C_Part_of_the_tree_of_life_%281910-11%29.jpg"
+    },
+    {
+      "title": "El clímax",
+      "artist": "Aubrey Beardsley",
+      "date": "1893",
+      "museum": "Ilustración para Salomé, de Oscar Wilde",
+      "url": "https://commons.wikimedia.org/wiki/File:Aubrey_Beardsley_-_The_Climax.jpg",
+      "thumb": "/obras/mas/Q25215424.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Aubrey_Beardsley_-_The_Climax.jpg"
+    },
+    {
+      "title": "Park Güell",
+      "artist": "Antoni Gaudí",
+      "date": "1900–1914",
+      "museum": "Barcelona",
+      "url": "https://commons.wikimedia.org/wiki/File:Reptil_Parc_Guell_Barcelona.jpg",
+      "thumb": "/obras/mas/Q212867.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Reptil_Parc_Guell_Barcelona.jpg/1920px-Reptil_Parc_Guell_Barcelona.jpg",
+      "photo": "Foto: Baikonur, CC BY-SA 3.0",
+      "license": "http://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  ],
+  "nabis": [
+    {
+      "title": "Las musas",
+      "artist": "Maurice Denis",
+      "date": "1893",
+      "museum": "Museo de Orsay, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Les_Muses,_par_Maurice_Denis.jpg",
+      "thumb": "/obras/mas/Q17493749.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Les_Muses%2C_par_Maurice_Denis.jpg"
+    },
+    {
+      "title": "La pelota",
+      "artist": "Félix Vallotton",
+      "date": "1899",
+      "museum": "Museo de Orsay, París",
+      "url": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton_-_The_Ball_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q17492718.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/F%C3%A9lix_Vallotton_-_The_Ball_-_Google_Art_Project.jpg/1920px-F%C3%A9lix_Vallotton_-_The_Ball_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "Homenaje a Cézanne",
+      "artist": "Maurice Denis",
+      "date": "1900",
+      "museum": "Museo de Orsay, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Maurice_Denis_Homage_to_Cezanne_1900.jpg",
+      "thumb": "/obras/mas/Q3139726.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Maurice_Denis_Homage_to_Cezanne_1900.jpg/1920px-Maurice_Denis_Homage_to_Cezanne_1900.jpg"
+    },
+    {
+      "title": "Interior, madre y hermana del artista",
+      "artist": "Édouard Vuillard",
+      "date": "1893",
+      "museum": "MoMA, Nueva York",
+      "url": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur,_m%C3%A8re_et_s%C5%93ur_de_l%27artiste,_par_%C3%89douard_Vuillard.jpg",
+      "thumb": "/obras/mas/Q19883442.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Int%C3%A9rieur%2C_m%C3%A8re_et_s%C5%93ur_de_l%27artiste%2C_par_%C3%89douard_Vuillard.jpg/1920px-Int%C3%A9rieur%2C_m%C3%A8re_et_s%C5%93ur_de_l%27artiste%2C_par_%C3%89douard_Vuillard.jpg"
+    },
+    {
+      "title": "La habitación roja",
+      "artist": "Félix Vallotton",
+      "date": "1898",
+      "museum": "Museo Cantonal de Bellas Artes, Lausana",
+      "url": "https://commons.wikimedia.org/wiki/File:Vallotton_-_La_chambre_rouge,_1898,_Inv._1983-067.jpg",
+      "thumb": "/obras/mas/Q47517342.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Vallotton_-_La_chambre_rouge%2C_1898%2C_Inv._1983-067.jpg/1920px-Vallotton_-_La_chambre_rouge%2C_1898%2C_Inv._1983-067.jpg"
+    },
+    {
+      "title": "La bruja del gato negro",
+      "artist": "Paul Ranson",
+      "date": "1893",
+      "museum": "Museo de Orsay, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Ranson_-_La_Sorci%C3%A8re_au_chat_noir_01.jpg",
+      "thumb": "/obras/mas/Q17492345.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Ranson_-_La_Sorci%C3%A8re_au_chat_noir_01.jpg"
+    }
+  ],
+  "fauvismo": [
+    {
+      "title": "El jorobado",
+      "artist": "Alexéi von Jawlensky",
+      "date": "1906",
+      "museum": "Lenbachhaus, Múnich",
+      "url": "https://commons.wikimedia.org/wiki/File:Alexej_von_Jawlensky_-_Der_Gl%C3%B6ckner.jpg",
+      "thumb": "/obras/mas/Q56298854.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Alexej_von_Jawlensky_-_Der_Gl%C3%B6ckner.jpg/1920px-Alexej_von_Jawlensky_-_Der_Gl%C3%B6ckner.jpg"
+    },
+    {
+      "title": "Dama con abanico",
+      "artist": "Alexéi von Jawlensky",
+      "date": "1909",
+      "museum": "Museo de Wiesbaden",
+      "url": "https://commons.wikimedia.org/wiki/File:Alexej_von_Jawlensky_-_Dame_mit_F%C3%A4cher_(1909).jpg",
+      "thumb": "/obras/mas/Q56010830.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Alexej_von_Jawlensky_-_Dame_mit_F%C3%A4cher_%281909%29.jpg/1920px-Alexej_von_Jawlensky_-_Dame_mit_F%C3%A4cher_%281909%29.jpg"
+    },
+    {
+      "title": "La planchadora",
+      "artist": "Rik Wouters",
+      "date": "1912",
+      "museum": "Museo Real de Bellas Artes, Amberes",
+      "url": "https://commons.wikimedia.org/wiki/File:De_strijkster,_Rik_Wouters,_(1912),_Koninklijk_Museum_voor_Schone_Kunsten_Antwerpen,_1932.jpg",
+      "thumb": "/obras/mas/Q20992173.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/De_strijkster%2C_Rik_Wouters%2C_%281912%29%2C_Koninklijk_Museum_voor_Schone_Kunsten_Antwerpen%2C_1932.jpg/1920px-De_strijkster%2C_Rik_Wouters%2C_%281912%29%2C_Koninklijk_Museum_voor_Schone_Kunsten_Antwerpen%2C_1932.jpg"
+    },
+    {
+      "title": "Autorretrato con parche negro",
+      "artist": "Rik Wouters",
+      "date": "1915",
+      "museum": "Museo Real de Bellas Artes, Amberes",
+      "url": "https://commons.wikimedia.org/wiki/File:Zelfportret_met_de_zwarte_ooglap,_Rik_Wouters,_(1915),_Koninklijk_Museum_voor_Schone_Kunsten_Antwerpen,_3297.jpg",
+      "thumb": "/obras/mas/Q21622665.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Zelfportret_met_de_zwarte_ooglap%2C_Rik_Wouters%2C_%281915%29%2C_Koninklijk_Museum_voor_Schone_Kunsten_Antwerpen%2C_3297.jpg/1920px-Zelfportret_met_de_zwarte_ooglap%2C_Rik_Wouters%2C_%281915%29%2C_Koninklijk_Museum_voor_Schone_Kunsten_Antwerpen%2C_3297.jpg"
+    },
+    {
+      "title": "Mujer sentada junto a la ventana",
+      "artist": "Rik Wouters",
+      "date": "1915",
+      "museum": "Museo de Bellas Artes, Gante",
+      "url": "https://commons.wikimedia.org/wiki/File:Rik_Wouters_-_Seated_Woman_at_the_Window_or_Portrait_of_Nel_Deurinckx,_the_Artist%E2%80%99s_Wife_-_1934-U_-_Museum_of_Fine_Arts_Ghent_(MSK).jpg",
+      "thumb": "/obras/mas/Q15884224.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Rik_Wouters_-_Seated_Woman_at_the_Window_or_Portrait_of_Nel_Deurinckx%2C_the_Artist%E2%80%99s_Wife_-_1934-U_-_Museum_of_Fine_Arts_Ghent_%28MSK%29.jpg/1920px-Rik_Wouters_-_Seated_Woman_at_the_Window_or_Portrait_of_Nel_Deurinckx%2C_the_Artist%E2%80%99s_Wife_-_1934-U_-_Museum_of_Fine_Arts_Ghent_%28MSK%29.jpg"
+    },
+    {
+      "title": "Bailarina española",
+      "artist": "Alexéi von Jawlensky",
+      "date": "1909",
+      "museum": "Lenbachhaus, Múnich",
+      "url": "https://commons.wikimedia.org/wiki/File:Alexej_von_Jawlensky_Spanische_T%C3%A4nzerin_1909.jpg",
+      "thumb": "/obras/mas/Q142459173.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Alexej_von_Jawlensky_Spanische_T%C3%A4nzerin_1909.jpg/1920px-Alexej_von_Jawlensky_Spanische_T%C3%A4nzerin_1909.jpg"
+    }
+  ],
+  "expresionismo": [
+    {
+      "title": "Madonna",
+      "artist": "Edvard Munch",
+      "date": "1894",
+      "museum": "Museo Munch, Oslo",
+      "url": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_Madonna_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q1989780.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Edvard_Munch_-_Madonna_-_Google_Art_Project.jpg/1920px-Edvard_Munch_-_Madonna_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "La danza de la vida",
+      "artist": "Edvard Munch",
+      "date": "1899–1900",
+      "museum": "Museo Nacional, Oslo",
+      "url": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_The_Dance_of_Life_-_NG.M.00941_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+      "thumb": "/obras/mas/Q3208135.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Edvard_Munch_-_The_Dance_of_Life_-_NG.M.00941_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg/1920px-Edvard_Munch_-_The_Dance_of_Life_-_NG.M.00941_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg"
+    },
+    {
+      "title": "Ansiedad",
+      "artist": "Edvard Munch",
+      "date": "1894",
+      "museum": "Museo Munch, Oslo",
+      "url": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_Anxiety_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q18208623.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Edvard_Munch_-_Anxiety_-_Google_Art_Project.jpg/1920px-Edvard_Munch_-_Anxiety_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "La muerte y la doncella",
+      "artist": "Egon Schiele",
+      "date": "1915",
+      "museum": "Belvedere, Viena",
+      "url": "https://commons.wikimedia.org/wiki/File:Egon_Schiele_-_Tod_und_M%C3%A4dchen_-_3171_-_%C3%96sterreichische_Galerie_Belvedere.jpg",
+      "thumb": "/obras/mas/Q2438357.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Egon_Schiele_-_Tod_und_M%C3%A4dchen_-_3171_-_%C3%96sterreichische_Galerie_Belvedere.jpg/1920px-Egon_Schiele_-_Tod_und_M%C3%A4dchen_-_3171_-_%C3%96sterreichische_Galerie_Belvedere.jpg"
+    },
+    {
+      "title": "Autorretrato con alquequenje",
+      "artist": "Egon Schiele",
+      "date": "1912",
+      "museum": "Museo Leopold, Viena",
+      "url": "https://commons.wikimedia.org/wiki/File:Egon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q28797693.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Egon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg/1920px-Egon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "Retrato de Wally",
+      "artist": "Egon Schiele",
+      "date": "1912",
+      "museum": "Museo Leopold, Viena",
+      "url": "https://commons.wikimedia.org/wiki/File:Egon_Schiele_-_Portrait_of_Wally_Neuzil_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q1555137.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Egon_Schiele_-_Portrait_of_Wally_Neuzil_-_Google_Art_Project.jpg/1920px-Egon_Schiele_-_Portrait_of_Wally_Neuzil_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "Autorretrato en el sexto aniversario de boda",
+      "artist": "Paula Modersohn-Becker",
+      "date": "1906",
+      "museum": "Museo Paula Modersohn-Becker, Bremen",
+      "url": "https://commons.wikimedia.org/wiki/File:Paula_Moderson-Becker_-_Selbstbildnis_am_6_Hochzeitstag_(1906).jpg",
+      "thumb": "/obras/mas/Q22570122.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Paula_Moderson-Becker_-_Selbstbildnis_am_6_Hochzeitstag_%281906%29.jpg/1920px-Paula_Moderson-Becker_-_Selbstbildnis_am_6_Hochzeitstag_%281906%29.jpg"
+    }
+  ],
+  "die_brucke": [
+    {
+      "title": "Escena callejera en Berlín",
+      "artist": "Ernst Ludwig Kirchner",
+      "date": "1913",
+      "museum": "Neue Galerie, Nueva York",
+      "url": "https://commons.wikimedia.org/wiki/File:Kirchner_Berlin_Street_Scene_1913.jpg",
+      "thumb": "/obras/mas/Q3476580.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Kirchner_Berlin_Street_Scene_1913.jpg/1920px-Kirchner_Berlin_Street_Scene_1913.jpg"
+    },
+    {
+      "title": "Potsdamer Platz",
+      "artist": "Ernst Ludwig Kirchner",
+      "date": "1914",
+      "museum": "Neue Nationalgalerie, Berlín",
+      "url": "https://commons.wikimedia.org/wiki/File:Ernst_Ludwig_Kirchner_-_Potsdamer_Platz_(1914).jpg",
+      "thumb": "/obras/mas/Q18920504.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Ernst_Ludwig_Kirchner_-_Potsdamer_Platz_%281914%29.jpg/1920px-Ernst_Ludwig_Kirchner_-_Potsdamer_Platz_%281914%29.jpg"
+    },
+    {
+      "title": "Autorretrato como soldado",
+      "artist": "Ernst Ludwig Kirchner",
+      "date": "1915",
+      "museum": "Allen Memorial Art Museum, Oberlin",
+      "url": "https://commons.wikimedia.org/wiki/File:Kirchner_-_Self_Portrait_as_a_Soldier_(1915).jpg",
+      "thumb": "/obras/mas/Q24953623.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Kirchner_-_Self_Portrait_as_a_Soldier_%281915%29.jpg/1920px-Kirchner_-_Self_Portrait_as_a_Soldier_%281915%29.jpg"
+    },
+    {
+      "title": "Marzella",
+      "artist": "Ernst Ludwig Kirchner",
+      "date": "1909–1910",
+      "museum": "Moderna Museet, Estocolmo",
+      "url": "https://commons.wikimedia.org/wiki/File:Kirchner_1909_Marzella.jpg",
+      "thumb": "/obras/mas/Q3850538.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Kirchner_1909_Marzella.jpg"
+    },
+    {
+      "title": "Cinco mujeres en la calle",
+      "artist": "Ernst Ludwig Kirchner",
+      "date": "1913",
+      "museum": "Museo Ludwig, Colonia",
+      "url": "https://commons.wikimedia.org/wiki/File:Kirchner_-_Five_Women_on_the_Street_(F%C3%BCnf_Frauen_auf_der_Strasse)_1913.jpg",
+      "thumb": "/obras/mas/Q2972870.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Kirchner_-_Five_Women_on_the_Street_%28F%C3%BCnf_Frauen_auf_der_Strasse%29_1913.jpg"
+    },
+    {
+      "title": "Pareja de amantes",
+      "artist": "Otto Mueller",
+      "date": "1919",
+      "museum": "Museo de Bellas Artes, Leipzig",
+      "url": "https://commons.wikimedia.org/wiki/File:Otto_Mueller_-_Liebespaar_(1919).jpg",
+      "thumb": "/obras/mas/Q111799504.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Otto_Mueller_-_Liebespaar_%281919%29.jpg"
+    }
+  ],
+  "blaue_reiter": [
+    {
+      "title": "Los grandes caballos azules",
+      "artist": "Franz Marc",
+      "date": "1911",
+      "museum": "Walker Art Center, Mineápolis",
+      "url": "https://commons.wikimedia.org/wiki/File:Franz_Marc_005.jpg",
+      "thumb": "/obras/mas/Q15461864.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Franz_Marc_005.jpg/1920px-Franz_Marc_005.jpg"
+    },
+    {
+      "title": "La torre de los caballos azules",
+      "artist": "Franz Marc",
+      "date": "1913",
+      "museum": "En paradero desconocido desde 1945",
+      "url": "https://commons.wikimedia.org/wiki/File:Franz_Marc_029a.jpg",
+      "thumb": "/obras/mas/Q1197647.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Franz_Marc_029a.jpg"
+    },
+    {
+      "title": "El jinete azul",
+      "artist": "Vasili Kandinsky",
+      "date": "1903",
+      "museum": "Colección privada",
+      "url": "https://commons.wikimedia.org/wiki/File:Kandinsky-Blue_Rider.jpg",
+      "thumb": "/obras/mas/Q3793374.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Kandinsky-Blue_Rider.jpg"
+    },
+    {
+      "title": "La vaca amarilla",
+      "artist": "Franz Marc",
+      "date": "1911",
+      "museum": "Museo Guggenheim, Nueva York",
+      "url": "https://commons.wikimedia.org/wiki/File:Franz_Marc-The_Yellow_Cow-1911.jpg",
+      "thumb": "/obras/mas/Q1218349.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Franz_Marc-The_Yellow_Cow-1911.jpg"
+    },
+    {
+      "title": "Destinos animales",
+      "artist": "Franz Marc",
+      "date": "1913",
+      "museum": "Kunstmuseum, Basilea",
+      "url": "https://commons.wikimedia.org/wiki/File:Franz_Marc-The_fate_of_the_animals-1913.jpg",
+      "thumb": "/obras/mas/Q2432407.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Franz_Marc-The_fate_of_the_animals-1913.jpg"
+    },
+    {
+      "title": "Dama con chaqueta verde",
+      "artist": "August Macke",
+      "date": "1913",
+      "museum": "Museo Ludwig, Colonia",
+      "url": "https://commons.wikimedia.org/wiki/File:Dame_in_gr%C3%BCner_Jacke_-_August_Macke_-_Museum_Ludwig-7004_(cropped).jpg",
+      "thumb": "/obras/mas/Q54902221.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Dame_in_gr%C3%BCner_Jacke_-_August_Macke_-_Museum_Ludwig-7004_%28cropped%29.jpg/1920px-Dame_in_gr%C3%BCner_Jacke_-_August_Macke_-_Museum_Ludwig-7004_%28cropped%29.jpg"
+    },
+    {
+      "title": "Los zorros",
+      "artist": "Franz Marc",
+      "date": "1913",
+      "museum": "Kunstpalast, Düsseldorf",
+      "url": "https://commons.wikimedia.org/wiki/File:Franz_Marc_-_The_Foxes_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q28839414.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Franz_Marc_-_The_Foxes_-_Google_Art_Project.jpg/1920px-Franz_Marc_-_The_Foxes_-_Google_Art_Project.jpg"
+    }
+  ],
+  "nueva_objetividad": [
+    {
+      "title": "Desnudo femenino con cabeza de yeso",
+      "artist": "Georg Scholz",
+      "date": "1927",
+      "museum": "Staatliche Kunsthalle, Karlsruhe",
+      "url": "https://commons.wikimedia.org/wiki/File:Georg_Scholz_-_Weiblicher_Akt_mit_Gipskopf_-_2799_-_Staatliche_Kunsthalle_Karlsruhe.jpg",
+      "thumb": "/obras/mas/Q104529774.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Georg_Scholz_-_Weiblicher_Akt_mit_Gipskopf_-_2799_-_Staatliche_Kunsthalle_Karlsruhe.jpg/1920px-Georg_Scholz_-_Weiblicher_Akt_mit_Gipskopf_-_2799_-_Staatliche_Kunsthalle_Karlsruhe.jpg"
+    },
+    {
+      "title": "Monumento a las prótesis desconocidas",
+      "artist": "Heinrich Hoerle",
+      "date": "1930",
+      "museum": "Museo Von der Heydt, Wuppertal",
+      "url": "https://commons.wikimedia.org/wiki/File:Hoerle_Denkmal_der_unbekannten_Prothesen_1930.jpg",
+      "thumb": "/obras/mas/Q105642403.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Hoerle_Denkmal_der_unbekannten_Prothesen_1930.jpg"
+    },
+    {
+      "title": "Autorretrato",
+      "artist": "Anita Rée",
+      "date": "1930",
+      "museum": "Hamburger Kunsthalle, Hamburgo",
+      "url": "https://commons.wikimedia.org/wiki/File:1930_R%C3%A9e_Selbstbildnis_anagoria.JPG",
+      "thumb": "/obras/mas/Q110934782.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/1930_R%C3%A9e_Selbstbildnis_anagoria.JPG/1920px-1930_R%C3%A9e_Selbstbildnis_anagoria.JPG"
+    }
+  ],
+  "cubismo": [
+    {
+      "title": "Retrato de Josette Gris",
+      "artist": "Juan Gris",
+      "date": "1916",
+      "museum": "Museo Reina Sofía, Madrid",
+      "url": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Portrait_de_Madame_Josette_Gris_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q18687780.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Juan_Gris_-_Portrait_de_Madame_Josette_Gris_-_Google_Art_Project.jpg/1920px-Juan_Gris_-_Portrait_de_Madame_Josette_Gris_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "Violín y guitarra",
+      "artist": "Juan Gris",
+      "date": "1913",
+      "museum": "Museo Reina Sofía, Madrid",
+      "url": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Violon_et_guitare_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q18687778.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Juan_Gris_-_Violon_et_guitare_-_Google_Art_Project.jpg/1920px-Juan_Gris_-_Violon_et_guitare_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "El desayuno",
+      "artist": "Juan Gris",
+      "date": "1915",
+      "museum": "Centro Pompidou, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_The_Breakfast_(Le_Petit_D%C3%A9jeuner)_(1915).jpg",
+      "thumb": "/obras/mas/Q60329141.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Juan_Gris_-_The_Breakfast_%28Le_Petit_D%C3%A9jeuner%29_%281915%29.jpg/1920px-Juan_Gris_-_The_Breakfast_%28Le_Petit_D%C3%A9jeuner%29_%281915%29.jpg"
+    },
+    {
+      "title": "Campo de Marte: la torre roja",
+      "artist": "Robert Delaunay",
+      "date": "1911–1923",
+      "museum": "Art Institute of Chicago",
+      "url": "https://commons.wikimedia.org/wiki/File:Delaunay_ChampDeMars.jpg",
+      "thumb": "/obras/mas/Q19018655.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Delaunay_ChampDeMars.jpg"
+    },
+    {
+      "title": "El salto del conejo",
+      "artist": "Amadeo de Souza-Cardoso",
+      "date": "1911",
+      "museum": "Art Institute of Chicago",
+      "url": "https://commons.wikimedia.org/wiki/File:Amadeo_de_Souza_Cardoso_-_The_Leap_of_the_Rabbit_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q10368659.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Amadeo_de_Souza_Cardoso_-_The_Leap_of_the_Rabbit_-_Google_Art_Project.jpg/1920px-Amadeo_de_Souza_Cardoso_-_The_Leap_of_the_Rabbit_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "Hombre en un café",
+      "artist": "Juan Gris",
+      "date": "1912",
+      "museum": "Museo de Arte, Filadelfia",
+      "url": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Man_in_a_Caf%C3%A9.jpg",
+      "thumb": "/obras/mas/Q20816444.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Juan_Gris_-_Man_in_a_Caf%C3%A9.jpg/1920px-Juan_Gris_-_Man_in_a_Caf%C3%A9.jpg"
+    }
+  ],
+  "cubismo_analitico": [
+    {
+      "title": "Juan Legua",
+      "artist": "Juan Gris",
+      "date": "1911",
+      "museum": "The Met, Nueva York",
+      "url": "https://commons.wikimedia.org/wiki/File:Juan_Legua,_1911_-_Juan_Gris,_MET_DT4462.jpg",
+      "thumb": "/obras/mas/Q20190963.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Juan_Legua%2C_1911_-_Juan_Gris%2C_MET_DT4462.jpg/1920px-Juan_Legua%2C_1911_-_Juan_Gris%2C_MET_DT4462.jpg"
+    },
+    {
+      "title": "Casas en París",
+      "artist": "Juan Gris",
+      "date": "1911",
+      "museum": "Museo Guggenheim, Nueva York",
+      "url": "https://commons.wikimedia.org/wiki/File:Juan_Gris,_1911,_Maisons_%C3%A0_Paris_(Houses_in_Paris),_oil_on_canvas,_52.4_x_34.2_cm,_Guggenheim_Museum.jpg",
+      "thumb": "/obras/mas/Q19882588.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Juan_Gris%2C_1911%2C_Maisons_%C3%A0_Paris_%28Houses_in_Paris%29%2C_oil_on_canvas%2C_52.4_x_34.2_cm%2C_Guggenheim_Museum.jpg/1920px-Juan_Gris%2C_1911%2C_Maisons_%C3%A0_Paris_%28Houses_in_Paris%29%2C_oil_on_canvas%2C_52.4_x_34.2_cm%2C_Guggenheim_Museum.jpg"
+    },
+    {
+      "title": "El árbol gris",
+      "artist": "Piet Mondrian",
+      "date": "1911",
+      "museum": "Kunstmuseum, La Haya",
+      "url": "https://commons.wikimedia.org/wiki/File:Gray_Tree_1911.jpg",
+      "thumb": "/obras/mas/Q5598238.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Gray_Tree_1911.jpg/1920px-Gray_Tree_1911.jpg"
+    },
+    {
+      "title": "Naturaleza muerta con jarrón de jengibre 2",
+      "artist": "Piet Mondrian",
+      "date": "1912",
+      "museum": "Kunstmuseum, La Haya",
+      "url": "https://commons.wikimedia.org/wiki/File:Mondrian,_Still_Life_with_Gingerpot_II.jpg",
+      "thumb": "/obras/mas/Q18710646.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Mondrian%2C_Still_Life_with_Gingerpot_II.jpg"
+    },
+    {
+      "title": "Retrato de un filósofo",
+      "artist": "Liubov Popova",
+      "date": "1915",
+      "museum": "Museo Ruso, San Petersburgo",
+      "url": "https://commons.wikimedia.org/wiki/File:Popova_Philosopher.jpg",
+      "thumb": "/obras/mas/Q130544291.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Popova_Philosopher.jpg"
+    }
+  ],
+  "cubismo_sintetico": [
+    {
+      "title": "La botella de anís",
+      "artist": "Juan Gris",
+      "date": "1914",
+      "museum": "Museo Reina Sofía, Madrid",
+      "url": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_La_bouteille_d%27anis_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q6461080.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Juan_Gris_-_La_bouteille_d%27anis_-_Google_Art_Project.jpg/1920px-Juan_Gris_-_La_bouteille_d%27anis_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "Violín y naipes sobre una mesa",
+      "artist": "Juan Gris",
+      "date": "1913",
+      "museum": "The Met, Nueva York",
+      "url": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Violin_and_Playing_Cards_on_a_Table.jpg",
+      "thumb": "/obras/mas/Q19922091.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Juan_Gris_-_Violin_and_Playing_Cards_on_a_Table.jpg/1920px-Juan_Gris_-_Violin_and_Playing_Cards_on_a_Table.jpg"
+    },
+    {
+      "title": "Arlequín con guitarra",
+      "artist": "Juan Gris",
+      "date": "1917",
+      "museum": "The Met, Nueva York",
+      "url": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Harlequin_with_a_Guitar.jpg",
+      "thumb": "/obras/mas/Q20189543.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Juan_Gris_-_Harlequin_with_a_Guitar.jpg"
+    },
+    {
+      "title": "Naturaleza muerta con guitarra",
+      "artist": "Juan Gris",
+      "date": "1913",
+      "museum": "The Met, Nueva York",
+      "url": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Still_Life_with_a_Guitar.jpg",
+      "thumb": "/obras/mas/Q19922323.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Juan_Gris_-_Still_Life_with_a_Guitar.jpg/1920px-Juan_Gris_-_Still_Life_with_a_Guitar.jpg"
+    },
+    {
+      "title": "Jarra de vino y vaso",
+      "artist": "Juan Gris",
+      "date": "1916",
+      "museum": "Museo Reina Sofía, Madrid",
+      "url": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Broc_et_verre_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q18687779.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Juan_Gris_-_Broc_et_verre_-_Google_Art_Project.jpg/1920px-Juan_Gris_-_Broc_et_verre_-_Google_Art_Project.jpg"
+    }
+  ],
+  "orfismo": [
+    {
+      "title": "Homenaje a Blériot",
+      "artist": "Robert Delaunay",
+      "date": "1914",
+      "museum": "Kunstmuseum, Basilea",
+      "url": "https://commons.wikimedia.org/wiki/File:Robert_Delaunay,_Hommage_%C3%A0_Bl%C3%A9riot,_1914.jpg",
+      "thumb": "/obras/mas/Q19861802.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Robert_Delaunay%2C_Hommage_%C3%A0_Bl%C3%A9riot%2C_1914.jpg/1920px-Robert_Delaunay%2C_Hommage_%C3%A0_Bl%C3%A9riot%2C_1914.jpg"
+    },
+    {
+      "title": "Ventanas abiertas simultáneamente",
+      "artist": "Robert Delaunay",
+      "date": "1912",
+      "museum": "Hamburger Kunsthalle, Hamburgo",
+      "url": "https://commons.wikimedia.org/wiki/File:1912_Delaunay_Simultanfenster_auf_die_Stadt_anagoria.JPG",
+      "thumb": "/obras/mas/Q19861807.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/1912_Delaunay_Simultanfenster_auf_die_Stadt_anagoria.JPG/1920px-1912_Delaunay_Simultanfenster_auf_die_Stadt_anagoria.JPG"
+    },
+    {
+      "title": "El equipo de Cardiff",
+      "artist": "Robert Delaunay",
+      "date": "1912–1913",
+      "museum": "Van Abbemuseum, Eindhoven",
+      "url": "https://commons.wikimedia.org/wiki/File:Robert_Delaunay,_1913,_L%27%C3%89quipe_de_Cardiff,_oil_on_canvas,_326_%C3%97_208_cm,_Mus%C3%A9e_d%27Art_Moderne_de_la_ville_de_Paris.jpg",
+      "thumb": "/obras/mas/Q3205427.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Robert_Delaunay%2C_1913%2C_L%27%C3%89quipe_de_Cardiff%2C_oil_on_canvas%2C_326_%C3%97_208_cm%2C_Mus%C3%A9e_d%27Art_Moderne_de_la_ville_de_Paris.jpg/1920px-Robert_Delaunay%2C_1913%2C_L%27%C3%89quipe_de_Cardiff%2C_oil_on_canvas%2C_326_%C3%97_208_cm%2C_Mus%C3%A9e_d%27Art_Moderne_de_la_ville_de_Paris.jpg"
+    },
+    {
+      "title": "El primer disco",
+      "artist": "Robert Delaunay",
+      "date": "1912–1913",
+      "museum": "Colección privada",
+      "url": "https://commons.wikimedia.org/wiki/File:Delaunay_Disque_simultan%C3%A9.jpg",
+      "thumb": "/obras/mas/Q3030602.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Delaunay_Disque_simultan%C3%A9.jpg"
+    },
+    {
+      "title": "Mujer portuguesa",
+      "artist": "Robert Delaunay",
+      "date": "1916",
+      "museum": "Museo Thyssen-Bornemisza, Madrid",
+      "url": "https://commons.wikimedia.org/wiki/File:Robert_Delaunay_-_Portuguese_Woman_-_1916_-_Thyssen-Bornemisza_Museum.jpg",
+      "thumb": "/obras/mas/Q21711949.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Robert_Delaunay_-_Portuguese_Woman_-_1916_-_Thyssen-Bornemisza_Museum.jpg/1920px-Robert_Delaunay_-_Portuguese_Woman_-_1916_-_Thyssen-Bornemisza_Museum.jpg"
+    },
+    {
+      "title": "La ciudad de París",
+      "artist": "Robert Delaunay",
+      "date": "1910–1912",
+      "museum": "Centro Pompidou, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Robert_Delaunay,_1912,_La_Ville_de_Paris,_oil_on_canvas,_267_%C3%97_406_cm,_Mus%C3%A9e_National_d%27Art_Moderne.jpg",
+      "thumb": "/obras/mas/Q18927476.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Robert_Delaunay%2C_1912%2C_La_Ville_de_Paris%2C_oil_on_canvas%2C_267_%C3%97_406_cm%2C_Mus%C3%A9e_National_d%27Art_Moderne.jpg/1920px-Robert_Delaunay%2C_1912%2C_La_Ville_de_Paris%2C_oil_on_canvas%2C_267_%C3%97_406_cm%2C_Mus%C3%A9e_National_d%27Art_Moderne.jpg"
+    }
+  ],
+  "futurismo": [
+    {
+      "title": "La ciudad que se levanta",
+      "artist": "Umberto Boccioni",
+      "date": "1910",
+      "museum": "MoMA, Nueva York",
+      "url": "https://commons.wikimedia.org/wiki/File:The_City_Rises_by_Umberto_Boccioni_1910.jpg",
+      "thumb": "/obras/mas/Q587514.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/The_City_Rises_by_Umberto_Boccioni_1910.jpg/1920px-The_City_Rises_by_Umberto_Boccioni_1910.jpg"
+    },
+    {
+      "title": "La calle entra en la casa",
+      "artist": "Umberto Boccioni",
+      "date": "1911",
+      "museum": "Museo Sprengel, Hannover",
+      "url": "https://commons.wikimedia.org/wiki/File:Umberto_Boccioni,_1911,_The_Street_Enters_the_House,_oil_on_canvas,_100_x_100.6_cm,_Sprengel_Museum.jpg",
+      "thumb": "/obras/mas/Q934482.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Umberto_Boccioni%2C_1911%2C_The_Street_Enters_the_House%2C_oil_on_canvas%2C_100_x_100.6_cm%2C_Sprengel_Museum.jpg/1920px-Umberto_Boccioni%2C_1911%2C_The_Street_Enters_the_House%2C_oil_on_canvas%2C_100_x_100.6_cm%2C_Sprengel_Museum.jpg"
+    },
+    {
+      "title": "Estados de ánimo I: los adioses",
+      "artist": "Umberto Boccioni",
+      "date": "1911",
+      "museum": "MoMA, Nueva York",
+      "url": "https://commons.wikimedia.org/wiki/File:States_of_Mind-_The_Farewells_by_Umberto_Boccioni,_1911.jpeg",
+      "thumb": "/obras/mas/Q3230384.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/26/States_of_Mind-_The_Farewells_by_Umberto_Boccioni%2C_1911.jpeg"
+    },
+    {
+      "title": "Elasticidad",
+      "artist": "Umberto Boccioni",
+      "date": "1912",
+      "museum": "Museo del Novecento, Milán",
+      "url": "https://commons.wikimedia.org/wiki/File:Umberto_Boccioni,_1912,_Elasticity_(Elasticit%C3%A0),_oil_on_canvas,_100_x_100_cm,_Museo_del_Novecento.jpg",
+      "thumb": "/obras/mas/Q46998093.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/16/Umberto_Boccioni%2C_1912%2C_Elasticity_%28Elasticit%C3%A0%29%2C_oil_on_canvas%2C_100_x_100_cm%2C_Museo_del_Novecento.jpg"
+    },
+    {
+      "title": "Riña en la galería",
+      "artist": "Umberto Boccioni",
+      "date": "1910",
+      "museum": "Pinacoteca de Brera, Milán",
+      "url": "https://commons.wikimedia.org/wiki/File:Umberto_Boccioni,_Rissa_in_galleria,_Pinacoteca_di_Brera,_Milano.jpg",
+      "thumb": "/obras/mas/Q3937080.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Umberto_Boccioni%2C_Rissa_in_galleria%2C_Pinacoteca_di_Brera%2C_Milano.jpg",
+      "photo": "Foto: Umberto Boccioni, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "La risa",
+      "artist": "Umberto Boccioni",
+      "date": "1911",
+      "museum": "MoMA, Nueva York",
+      "url": "https://commons.wikimedia.org/wiki/File:Umberto_Boccioni_-_Laughter.jpg",
+      "thumb": "/obras/mas/Q19883586.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Umberto_Boccioni_-_Laughter.jpg"
+    }
+  ],
+  "vorticismo": [
+    {
+      "title": "Pájaros erguidos",
+      "artist": "Henri Gaudier-Brzeska",
+      "date": "1914",
+      "museum": "MoMA, Nueva York",
+      "url": "https://commons.wikimedia.org/wiki/File:Birds_Erect_1914.JPG",
+      "thumb": "/obras/mas/Q27781609.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Birds_Erect_1914.JPG/1920px-Birds_Erect_1914.JPG",
+      "photo": "Foto: Sissssou, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "Alfred Wolmark",
+      "artist": "Henri Gaudier-Brzeska",
+      "date": "1913",
+      "museum": "Galerías Nacionales de Escocia",
+      "url": "https://commons.wikimedia.org/wiki/File:Alfred_Wolmark_by_Henri_Gaudier-Brzeska,_1913.jpg",
+      "thumb": "/obras/mas/Q27781604.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Alfred_Wolmark_by_Henri_Gaudier-Brzeska%2C_1913.jpg/1920px-Alfred_Wolmark_by_Henri_Gaudier-Brzeska%2C_1913.jpg",
+      "photo": "Foto: Stephencdickson, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "Horace Brodzky",
+      "artist": "Henri Gaudier-Brzeska",
+      "date": "1913",
+      "museum": "Tate, Londres",
+      "url": "https://commons.wikimedia.org/wiki/File:Portrait_bust_of_Horace_Brodzky_by_Gaudier-Brzeska,_1913_(Tate_Gallery).jpg",
+      "thumb": "/obras/mas/Q27781618.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Portrait_bust_of_Horace_Brodzky_by_Gaudier-Brzeska%2C_1913_%28Tate_Gallery%29.jpg"
+    }
+  ],
+  "abstraccion": [
+    {
+      "title": "Composición VIII",
+      "artist": "Vasili Kandinsky",
+      "date": "1923",
+      "museum": "Museo Guggenheim, Nueva York",
+      "url": "https://commons.wikimedia.org/wiki/File:Kandinsky_-_Composition_8,_July_1923.jpg",
+      "thumb": "/obras/mas/Q19609199.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Kandinsky_-_Composition_8%2C_July_1923.jpg/1920px-Kandinsky_-_Composition_8%2C_July_1923.jpg"
+    },
+    {
+      "title": "Amarillo-rojo-azul",
+      "artist": "Vasili Kandinsky",
+      "date": "1925",
+      "museum": "Centro Pompidou, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Kandinsky_-_Jaune_Rouge_Bleu.jpg",
+      "thumb": "/obras/mas/Q18705525.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Kandinsky_-_Jaune_Rouge_Bleu.jpg/1920px-Kandinsky_-_Jaune_Rouge_Bleu.jpg"
+    },
+    {
+      "title": "Composición VI",
+      "artist": "Vasili Kandinsky",
+      "date": "1913",
+      "museum": "Museo del Hermitage, San Petersburgo",
+      "url": "https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky,_1913_-_Composition_6.jpg",
+      "thumb": "/obras/mas/Q16543389.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Vassily_Kandinsky%2C_1913_-_Composition_6.jpg"
+    },
+    {
+      "title": "Los diez mayores, n.º 7: edad adulta",
+      "artist": "Hilma af Klint",
+      "date": "1907",
+      "museum": "Fundación Hilma af Klint, Estocolmo",
+      "url": "https://commons.wikimedia.org/wiki/File:Hilma_af_Klint_-_The_Ten_Largest_No._7_-_Adulthood_-_1907.jpg",
+      "thumb": "/obras/mas/Q105009168.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/Hilma_af_Klint_-_The_Ten_Largest_No._7_-_Adulthood_-_1907.jpg"
+    },
+    {
+      "title": "Algunos círculos",
+      "artist": "Vasili Kandinsky",
+      "date": "1926",
+      "museum": "Museo Guggenheim, Nueva York",
+      "url": "https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky,_1926_-_Several_Circles,_Gugg_0910_25.jpg",
+      "thumb": "/obras/mas/Q3609042.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Vassily_Kandinsky%2C_1926_-_Several_Circles%2C_Gugg_0910_25.jpg"
+    },
+    {
+      "title": "El cisne",
+      "artist": "Hilma af Klint",
+      "date": "1914–1915",
+      "museum": "Fundación Hilma af Klint, Estocolmo",
+      "url": "https://commons.wikimedia.org/wiki/File:Hilma_af_Klint,_1915,_Svanen,_No._17.jpg",
+      "thumb": "/obras/mas/Q105579741.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Hilma_af_Klint%2C_1915%2C_Svanen%2C_No._17.jpg/1920px-Hilma_af_Klint%2C_1915%2C_Svanen%2C_No._17.jpg"
+    },
+    {
+      "title": "Evolución",
+      "artist": "Piet Mondrian",
+      "date": "1911",
+      "museum": "Kunstmuseum, La Haya",
+      "url": "https://commons.wikimedia.org/wiki/File:Mondrian,_Evolution_(Triptychon),_1911.jpg",
+      "thumb": "/obras/mas/Q18710645.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Mondrian%2C_Evolution_%28Triptychon%29%2C_1911.jpg"
+    }
+  ],
+  "suprematismo": [
+    {
+      "title": "Blanco sobre blanco",
+      "artist": "Kazimir Malévich",
+      "date": "1918",
+      "museum": "MoMA, Nueva York",
+      "url": "https://commons.wikimedia.org/wiki/File:White_on_White_(Malevich,_1918).png",
+      "thumb": "/obras/mas/Q579455.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/White_on_White_%28Malevich%2C_1918%29.png/1920px-White_on_White_%28Malevich%2C_1918%29.png"
+    },
+    {
+      "title": "Cuadrado rojo",
+      "artist": "Kazimir Malévich",
+      "date": "1915",
+      "museum": "Museo Ruso, San Petersburgo",
+      "url": "https://commons.wikimedia.org/wiki/File:Red_Square._Visual_Realism_of_a_Peasant_Woman_in_Two_Dimensions.jpg",
+      "thumb": "/obras/mas/Q17086791.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Red_Square._Visual_Realism_of_a_Peasant_Woman_in_Two_Dimensions.jpg"
+    },
+    {
+      "title": "Composición suprematista",
+      "artist": "Kazimir Malévich",
+      "date": "1916",
+      "museum": "Colección privada",
+      "url": "https://commons.wikimedia.org/wiki/File:Suprematist_Composition_-_Kazimir_Malevich.jpg",
+      "thumb": "/obras/mas/Q1523466.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Suprematist_Composition_-_Kazimir_Malevich.jpg/1920px-Suprematist_Composition_-_Kazimir_Malevich.jpg"
+    },
+    {
+      "title": "Cruz negra",
+      "artist": "Kazimir Malévich",
+      "date": "1915",
+      "museum": "Centro Pompidou, París",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D0%B5%D1%81%D1%82._1915.png",
+      "thumb": "/obras/mas/Q18170345.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/%D0%9A%D1%80%D0%B5%D1%81%D1%82._1915.png"
+    },
+    {
+      "title": "Círculo negro",
+      "artist": "Kazimir Malévich",
+      "date": "h. 1924",
+      "museum": "Museo Ruso, San Petersburgo",
+      "url": "https://commons.wikimedia.org/wiki/File:Black_circle.jpg",
+      "thumb": "/obras/mas/Q4518897.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Black_circle.jpg"
+    },
+    {
+      "title": "Línea verde",
+      "artist": "Olga Rózanova",
+      "date": "1917",
+      "museum": "Museo Kremlin de Rostov",
+      "url": "https://commons.wikimedia.org/wiki/File:Green_Stripe_(Rozanova,_1917).jpg",
+      "thumb": "/obras/mas/Q12015640.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Green_Stripe_%28Rozanova%2C_1917%29.jpg"
+    },
+    {
+      "title": "Suprematismo dinámico",
+      "artist": "Kazimir Malévich",
+      "date": "1915–1916",
+      "museum": "Tate Modern, Londres",
+      "url": "https://commons.wikimedia.org/wiki/File:Dynamic_Suprematism_(Malevich,_1916).jpg",
+      "thumb": "/obras/mas/Q28548384.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Dynamic_Suprematism_%28Malevich%2C_1916%29.jpg"
+    }
+  ],
+  "constructivismo": [
+    {
+      "title": "Proun 19D",
+      "artist": "El Lissitzky",
+      "date": "h. 1920–1921",
+      "museum": "MoMA, Nueva York",
+      "url": "https://commons.wikimedia.org/wiki/File:NY_Moma_lissitsky_19D.JPG",
+      "thumb": "/obras/mas/Q19883820.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/NY_Moma_lissitsky_19D.JPG"
+    },
+    {
+      "title": "Proun 99",
+      "artist": "El Lissitzky",
+      "date": "h. 1924",
+      "museum": "Yale University Art Gallery, New Haven",
+      "url": "https://commons.wikimedia.org/wiki/File:El_Lissitzky_-_Proun_99_-_1941.548_-_Yale_University_Art_Gallery.jpg",
+      "thumb": "/obras/mas/Q49211846.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/El_Lissitzky_-_Proun_99_-_1941.548_-_Yale_University_Art_Gallery.jpg"
+    },
+    {
+      "title": "Proun 1E (La ciudad)",
+      "artist": "El Lissitzky",
+      "date": "1920",
+      "museum": "Museo Nacional de Arte, Bakú",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B0%D0%B7%D0%B0%D1%80%D1%8C_%D0%9B%D0%B8%D1%81%D0%B8%D1%86%D0%BA%D0%B8%D0%B9_-_%D0%93%D0%BE%D1%80%D0%BE%D0%B4_(%D0%A1%D1%83%D0%BF%D1%80%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%BC).jpg",
+      "thumb": "/obras/mas/Q28709326.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/85/%D0%9B%D0%B0%D0%B7%D0%B0%D1%80%D1%8C_%D0%9B%D0%B8%D1%81%D0%B8%D1%86%D0%BA%D0%B8%D0%B9_-_%D0%93%D0%BE%D1%80%D0%BE%D0%B4_%28%D0%A1%D1%83%D0%BF%D1%80%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%BC%29.jpg"
+    },
+    {
+      "title": "Arquitectónica pictórica",
+      "artist": "Liubov Popova",
+      "date": "1917",
+      "museum": "MoMA, Nueva York",
+      "url": "https://commons.wikimedia.org/wiki/File:NY_Moma_popova_architectonic.JPG",
+      "thumb": "/obras/mas/Q19883785.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/NY_Moma_popova_architectonic.JPG/1920px-NY_Moma_popova_architectonic.JPG"
+    },
+    {
+      "title": "Proun G. B. A.",
+      "artist": "El Lissitzky",
+      "date": "h. 1923",
+      "museum": "Kunstmuseum, La Haya",
+      "url": "https://commons.wikimedia.org/wiki/File:El_lissitzky,_proun_G.B.A.,_1923_ca_(cropped).jpg",
+      "thumb": "/obras/mas/Q24046495.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/El_lissitzky%2C_proun_G.B.A.%2C_1923_ca_%28cropped%29.jpg",
+      "photo": "Foto: El Lissitzky, CC BY 3.0",
+      "license": "https://creativecommons.org/licenses/by/3.0"
+    },
+    {
+      "title": "Torre de Shújov",
+      "artist": "Vladímir Shújov",
+      "date": "1920–1922",
+      "museum": "Moscú",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE-%D0%B1%D0%B0%D1%88%D0%BD%D1%8F_%D0%A8%D1%83%D1%85%D0%BE%D0%B2%D0%B0_%D0%BD%D0%B0_%D0%A8%D0%B0%D0%B1%D0%BE%D0%BB%D0%BE%D0%B2%D0%BA%D0%B5_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0_2024.png",
+      "thumb": "/obras/mas/Q662367.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE-%D0%B1%D0%B0%D1%88%D0%BD%D1%8F_%D0%A8%D1%83%D1%85%D0%BE%D0%B2%D0%B0_%D0%BD%D0%B0_%D0%A8%D0%B0%D0%B1%D0%BE%D0%BB%D0%BE%D0%B2%D0%BA%D0%B5_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0_2024.png/1920px-%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE-%D0%B1%D0%B0%D1%88%D0%BD%D1%8F_%D0%A8%D1%83%D1%85%D0%BE%D0%B2%D0%B0_%D0%BD%D0%B0_%D0%A8%D0%B0%D0%B1%D0%BE%D0%BB%D0%BE%D0%B2%D0%BA%D0%B5_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0_2024.png",
+      "photo": "Foto: Никонико962, CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "de_stijl": [
+    {
+      "title": "Tableau I",
+      "artist": "Piet Mondrian",
+      "date": "1921",
+      "museum": "Kunstmuseum, La Haya",
+      "url": "https://commons.wikimedia.org/wiki/File:Tableau_I,_by_Piet_Mondriaan.jpg",
+      "thumb": "/obras/mas/Q7673433.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Tableau_I%2C_by_Piet_Mondriaan.jpg/1920px-Tableau_I%2C_by_Piet_Mondriaan.jpg"
+    },
+    {
+      "title": "Composición con gran plano rojo, amarillo, negro, gris y azul",
+      "artist": "Piet Mondrian",
+      "date": "1921",
+      "museum": "Kunstmuseum, La Haya",
+      "url": "https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1921_-_Composition_en_rouge,_jaune,_bleu_et_noir.jpg",
+      "thumb": "/obras/mas/Q18710661.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Piet_Mondriaan%2C_1921_-_Composition_en_rouge%2C_jaune%2C_bleu_et_noir.jpg/1920px-Piet_Mondriaan%2C_1921_-_Composition_en_rouge%2C_jaune%2C_bleu_et_noir.jpg"
+    },
+    {
+      "title": "Contracomposición V",
+      "artist": "Theo van Doesburg",
+      "date": "1924",
+      "museum": "Stedelijk Museum, Ámsterdam",
+      "url": "https://commons.wikimedia.org/wiki/File:Theo_van_Doesburg_082_version_02.jpg",
+      "thumb": "/obras/mas/Q2590144.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Theo_van_Doesburg_082_version_02.jpg"
+    },
+    {
+      "title": "Composición VIII (La vaca)",
+      "artist": "Theo van Doesburg",
+      "date": "h. 1918",
+      "museum": "MoMA, Nueva York",
+      "url": "https://commons.wikimedia.org/wiki/File:Theo_van_doesburg_de_koe.jpg",
+      "thumb": "/obras/mas/Q2648692.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Theo_van_doesburg_de_koe.jpg"
+    },
+    {
+      "title": "Ritmo de una danza rusa",
+      "artist": "Theo van Doesburg",
+      "date": "1918",
+      "museum": "MoMA, Nueva York",
+      "url": "https://commons.wikimedia.org/wiki/File:Theo_van_Doesburg-Rhythmus_eines_russischen_Tanzes.jpg",
+      "thumb": "/obras/mas/Q1816640.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/Theo_van_Doesburg-Rhythmus_eines_russischen_Tanzes.jpg"
+    },
+    {
+      "title": "Jugadores de cartas",
+      "artist": "Theo van Doesburg",
+      "date": "1916–1917",
+      "museum": "Kunstmuseum, La Haya",
+      "url": "https://commons.wikimedia.org/wiki/File:Theo_van_Doesburg_-_Card_players_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q2329816.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Theo_van_Doesburg_-_Card_players_-_Google_Art_Project.jpg/1920px-Theo_van_Doesburg_-_Card_players_-_Google_Art_Project.jpg"
+    }
+  ],
+  "bauhaus": [
+    {
+      "title": "Máquina de trinar",
+      "artist": "Paul Klee",
+      "date": "1922",
+      "museum": "MoMA, Nueva York",
+      "url": "https://commons.wikimedia.org/wiki/File:Die_Zwitscher-Maschine_(Twittering_Machine),_1922_-_Paul_Klee.jpg",
+      "thumb": "/obras/mas/Q3210239.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Die_Zwitscher-Maschine_%28Twittering_Machine%29%2C_1922_-_Paul_Klee.jpg"
+    },
+    {
+      "title": "Sobre blanco II",
+      "artist": "Vasili Kandinsky",
+      "date": "1923",
+      "museum": "Centro Pompidou, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky,_1923_-_On_White_II.jpg",
+      "thumb": "/obras/mas/Q18705520.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Vassily_Kandinsky%2C_1923_-_On_White_II.jpg/1920px-Vassily_Kandinsky%2C_1923_-_On_White_II.jpg"
+    },
+    {
+      "title": "Camino principal y caminos laterales",
+      "artist": "Paul Klee",
+      "date": "1929",
+      "museum": "Museo Ludwig, Colonia",
+      "url": "https://commons.wikimedia.org/wiki/File:Hauptweg_und_Nebenwege_-_Paul_Klee_-_Museum_Ludwig-7026_(cropped).jpg",
+      "thumb": "/obras/mas/Q1589802.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Hauptweg_und_Nebenwege_-_Paul_Klee_-_Museum_Ludwig-7026_%28cropped%29.jpg/1920px-Hauptweg_und_Nebenwege_-_Paul_Klee_-_Museum_Ludwig-7026_%28cropped%29.jpg"
+    },
+    {
+      "title": "Gato y pájaro",
+      "artist": "Paul Klee",
+      "date": "1928",
+      "museum": "MoMA, Nueva York",
+      "url": "https://commons.wikimedia.org/wiki/File:NY_Moma_klee_cat_and_bird.JPG",
+      "thumb": "/obras/mas/Q19883984.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/NY_Moma_klee_cat_and_bird.JPG/1920px-NY_Moma_klee_cat_and_bird.JPG"
+    },
+    {
+      "title": "Grupo concéntrico",
+      "artist": "Oskar Schlemmer",
+      "date": "1925",
+      "museum": "Staatsgalerie, Stuttgart",
+      "url": "https://commons.wikimedia.org/wiki/File:Konzentrische_Gruppe_-_Oskar_Schlemmer.jpg",
+      "thumb": "/obras/mas/Q22570081.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Konzentrische_Gruppe_-_Oskar_Schlemmer.jpg"
+    },
+    {
+      "title": "Angelus Novus",
+      "artist": "Paul Klee",
+      "date": "1920",
+      "museum": "Museo de Israel, Jerusalén",
+      "url": "https://commons.wikimedia.org/wiki/File:Angelus_Novus,_1920_-_Paul_Klee.jpg",
+      "thumb": "/obras/mas/Q537640.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Angelus_Novus%2C_1920_-_Paul_Klee.jpg"
+    }
+  ],
+  "dadaismo": [
+    {
+      "title": "Cabeza dadá",
+      "artist": "Sophie Taeuber-Arp",
+      "date": "1920",
+      "museum": "Centro Pompidou, París",
+      "url": "https://commons.wikimedia.org/wiki/File:Sophie_taeuber-arp,_testa_dada,_1920,_02.JPG",
+      "thumb": "/obras/mas/Q138581656.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Sophie_taeuber-arp%2C_testa_dada%2C_1920%2C_02.JPG",
+      "photo": "Foto: Sophie Taeuber-Arp, CC BY 3.0",
+      "license": "https://creativecommons.org/licenses/by/3.0"
+    },
+    {
+      "title": "Marionetas para El rey ciervo",
+      "artist": "Sophie Taeuber-Arp",
+      "date": "1918",
+      "museum": "Museum für Gestaltung, Zúrich",
+      "url": "https://commons.wikimedia.org/wiki/File:Sophie_Taeuber-Arp,_Marionettes.jpg",
+      "thumb": "/obras/mas/taeuber-marionetas.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Sophie_Taeuber-Arp%2C_Marionettes.jpg/1920px-Sophie_Taeuber-Arp%2C_Marionettes.jpg"
+    },
+    {
+      "title": "Estudio para una marioneta",
+      "artist": "Sophie Taeuber-Arp",
+      "date": "h. 1918",
+      "museum": "The Met, Nueva York",
+      "url": "https://commons.wikimedia.org/wiki/File:Study_for_a_Marionette_MET_DP213910.jpg",
+      "thumb": "/obras/mas/taeuber-estudio.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Study_for_a_Marionette_MET_DP213910.jpg/1920px-Study_for_a_Marionette_MET_DP213910.jpg"
+    }
+  ]
+}

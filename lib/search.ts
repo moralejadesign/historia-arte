@@ -1,3 +1,4 @@
+import { ARTISTS, type Artist } from "./artists";
 import type { Extra } from "./extras";
 import { LAYOUT, eraFor, type Node } from "./timeline";
 
@@ -6,17 +7,25 @@ export type Hit = { m: Node; why: string };
 /** Sin tildes ni mayúsculas: "Goya", "goya" y "GÓYA" son lo mismo. */
 const norm = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 
+/** Coincide al comienzo de una palabra: "roma" encuentra "Arte romano" pero no "cromático". */
+const starts = (s: string, q: string) => {
+  const t = norm(s);
+  for (let i = t.indexOf(q); i !== -1; i = t.indexOf(q, i + 1)) if (i === 0 || !/[a-z0-9]/.test(t[i - 1])) return true;
+  return false;
+};
+
+/** Artistas con ficha cuyo nombre coincide. */
+export function searchArtists(query: string): Artist[] {
+  const q = norm(query.trim());
+  return q ? ARTISTS.filter((a) => starts(a.name, q) || a.listed.some((n) => starts(n, q))) : [];
+}
+
 /** Busca por nombre, artista, obra, lugar, época y obras en museos, en ese orden de relevancia. */
 export function search(query: string, extras: Record<string, Extra>): Hit[] {
   const q = norm(query.trim());
   if (!q) return [];
   const hits: (Hit & { rank: number })[] = [];
-  // Coincide al comienzo de una palabra: "roma" encuentra "Arte romano" pero no "cromático"
-  const has = (s: string) => {
-    const t = norm(s);
-    for (let i = t.indexOf(q); i !== -1; i = t.indexOf(q, i + 1)) if (i === 0 || !/[a-z0-9]/.test(t[i - 1])) return true;
-    return false;
-  };
+  const has = (s: string) => starts(s, q);
   for (const m of LAYOUT.nodes) {
     const add = (rank: number, why: string) => hits.push({ m, why, rank });
     const artist = m.artists.find(has), work = m.works.find(has);

@@ -15,6 +15,7 @@ export type EngineEls = {
 };
 export type EngineCallbacks = {
   onOpen: (id: string) => void;
+  onArtist: (slug: string) => void;
   onEscape: () => void;
   isBlocked: () => boolean; // índice abierto: ignora teclado
   panelWidth: () => number;
@@ -42,9 +43,11 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
   const cam = { x: homeX(), y: 0, s: 1 };
   const tgt = { ...cam };
 
+  let activeId: string | null = null;
+  const openPanel = () => (activeId && innerWidth > 700 ? cb.panelWidth() : 0);
   function clampTarget() {
     const hw = innerWidth / 2 / tgt.s, hh = innerHeight / 2 / tgt.s;
-    tgt.x = clamp(tgt.x, introX - 100 + hw * 0.5, maxX - hw * 0.5);
+    tgt.x = clamp(tgt.x, introX - 100 + hw * 0.5, maxX - hw * 0.5 + openPanel() / tgt.s); // el panel tapa la derecha: deja sacar de ahí las últimas tarjetas
     const yMin = minY + hh - 60, yMax = maxY - hh + 60;
     tgt.y = yMin > yMax ? 0 : clamp(tgt.y, yMin, yMax);
     wake();
@@ -64,7 +67,6 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
   }
 
   // ───────── Resaltado de familia y tarjeta activa ─────────
-  let activeId: string | null = null;
   function setFocus(id: string | null) {
     cards.forEach((e) => e.classList.remove("rel"));
     linkEls.forEach((e) => e.classList.remove("rel"));
@@ -107,8 +109,7 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
   /** Centra una tarjeta en el espacio que deja libre el panel, si está abierto. */
   function centerOn(id: string) {
     const m = LAYOUT.byId[id];
-    const pw = activeId && innerWidth > 700 ? cb.panelWidth() : 0;
-    flyTo(m.x + m.w / 2 + pw / 2 / tgt.s, m.y + m.h / 2 - 20);
+    flyTo(m.x + m.w / 2 + openPanel() / 2 / tgt.s, m.y + m.h / 2 - 20);
   }
 
   // ───────── Regla y épocas escaladas ─────────
@@ -212,7 +213,10 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
   const pointers = new Map<number, { x: number; y: number }>();
 
   const unlockAudio = () => sound.unlock();
+  // Se anota al pulsar: con el puntero capturado la tarjeta pierde el :hover y el nombre deja de ser pulsable
+  let pressedArtist: string | undefined;
   const onDown = (e: PointerEvent) => {
+    pressedArtist = (e.target as HTMLElement).closest<HTMLElement>("[data-artist]")?.dataset.artist;
     unlockAudio();
     if (e.button !== 0 && e.pointerType === "mouse") return;
     // ⌘/Ctrl+clic es del navegador (abrir en otra pestaña): capturar el puntero le quitaría el clic al enlace
@@ -259,8 +263,10 @@ export function createEngine(els: EngineEls, cb: EngineCallbacks) {
       tgt.x -= (dd.v * 260) / tgt.s;
       clampTarget();
     } else {
-      const card = (document.elementFromPoint(e.clientX, e.clientY) as HTMLElement | null)?.closest<HTMLElement>(".card");
-      if (card && !e.metaKey && !e.ctrlKey) cb.onOpen(card.dataset.id!);
+      const at = document.elementFromPoint(e.clientX, e.clientY) as HTMLElement | null;
+      const card = at?.closest<HTMLElement>(".card");
+      if (pressedArtist && !e.metaKey && !e.ctrlKey) cb.onArtist(pressedArtist);
+      else if (card && !e.metaKey && !e.ctrlKey) cb.onOpen(card.dataset.id!);
     }
   };
   const onWheel = (e: WheelEvent) => {

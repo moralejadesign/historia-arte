@@ -2,15 +2,32 @@
 
 import { memo, useEffect, useMemo, useRef, useState } from "react";
 import type { Extra } from "@/lib/extras";
-import { search } from "@/lib/search";
+import { search, searchArtists, type Hit } from "@/lib/search";
 import { ERAS, LAYOUT, eraFor, fmtYear } from "@/lib/timeline";
-import { go, pathFor } from "./nav";
+import { artistThumb } from "./ArtistSheet";
+import { artistPath, go, pathFor } from "./nav";
 
-export function IndexPanel({ open, extras, onGo, onClose }: { open: boolean; extras: Record<string, Extra>; onGo: (id: string) => void; onClose: () => void }) {
+export function IndexPanel({ open, extras, onGo, onArtist, onClose }: { open: boolean; onArtist: (slug: string) => void; extras: Record<string, Extra>; onGo: (id: string) => void; onClose: () => void }) {
   const [query, setQuery] = useState("");
   const input = useRef<HTMLInputElement>(null);
   const body = useRef<HTMLDivElement>(null);
   const hits = useMemo(() => search(query, extras), [query, extras]);
+  const people = useMemo(() => searchArtists(query), [query]);
+  // Primero las corrientes que coinciden por nombre, luego los artistas y después el resto
+  const named = hits.filter((h) => !h.why), rest = hits.filter((h) => h.why);
+  const total = hits.length + people.length;
+  const goFirst = () => {
+    if (named[0]) onGo(named[0].m.id);
+    else if (people[0]) onArtist(people[0].slug);
+    else if (rest[0]) onGo(rest[0].m.id);
+  };
+  const row = ({ m, why }: Hit) => (
+    <a key={m.id} className="ix-hit" href={pathFor(m.id)} onClick={(e) => go(e, m.id, onGo)}>
+      <img src={extras[m.id].hero?.thumb ?? `/art/${m.id}.svg`} alt="" width={60} height={40} decoding="async" />
+      <span className="ix-hit-name">{m.name}{why && <small>{why}</small>}</span>
+      <span className="ix-hit-year">{fmtYear(m.start)}</span>
+    </a>
+  );
   const searching = query.trim() !== "";
 
   useEffect(() => {
@@ -24,7 +41,7 @@ export function IndexPanel({ open, extras, onGo, onClose }: { open: boolean; ext
   return (
     <div className={"index" + (open ? " open" : "")} inert={!open} role="dialog" aria-label="Índice de corrientes">
       <div className="index-head">
-        <form className="ix-search" role="search" onSubmit={(e) => { e.preventDefault(); if (hits[0]) onGo(hits[0].m.id); }}>
+        <form className="ix-search" role="search" onSubmit={(e) => { e.preventDefault(); goFirst(); }}>
           <input
             ref={input}
             type="search"
@@ -38,21 +55,25 @@ export function IndexPanel({ open, extras, onGo, onClose }: { open: boolean; ext
           />
         </form>
         <span className="mono ix-count" role="status">
-          {searching ? `${hits.length} ${hits.length === 1 ? "resultado" : "resultados"}` : `${LAYOUT.nodes.length} corrientes`}
+          {searching ? `${total} ${total === 1 ? "resultado" : "resultados"}` : `${LAYOUT.nodes.length} corrientes`}
         </span>
         <button className="panel-close" onClick={onClose} aria-label="Cerrar índice">×</button>
       </div>
       <div className="index-body" ref={body}>
-        {!searching ? <div className="ix-cols"><IndexList onGo={onGo} /></div> : hits.length === 0 ? (
+        {!searching ? <div className="ix-cols"><IndexList onGo={onGo} /></div> : total === 0 ? (
           <p className="ix-empty">Nada coincide con «{query.trim()}». Prueba con otro artista, obra o lugar.</p>
         ) : (
-          hits.map(({ m, why }) => (
-            <a key={m.id} className="ix-hit" href={pathFor(m.id)} onClick={(e) => go(e, m.id, onGo)}>
-              <img src={extras[m.id].hero?.thumb ?? `/art/${m.id}.svg`} alt="" width={60} height={40} decoding="async" />
-              <span className="ix-hit-name">{m.name}{why && <small>{why}</small>}</span>
-              <span className="ix-hit-year">{fmtYear(m.start)}</span>
-            </a>
-          ))
+          <>
+            {named.map(row)}
+            {people.map((a) => (
+              <a key={a.slug} className="ix-hit" href={artistPath(a.slug)} onClick={(e) => go(e, a.slug, onArtist)}>
+                <img src={artistThumb(a, extras)} alt="" width={60} height={40} decoding="async" />
+                <span className="ix-hit-name">{a.name}<small>Artista</small></span>
+                <span className="ix-hit-year">{a.dates}</span>
+              </a>
+            ))}
+            {rest.map(row)}
+          </>
         )}
       </div>
     </div>

@@ -1,0 +1,251 @@
+{
+ "giotto": {
+  "src": "/artistas/giotto.png",
+  "photo": "Basado en: foto de Frieda, CC BY-SA 3.0",
+  "license": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "duccio": {
+  "src": "/artistas/duccio.png"
+ },
+ "simone-martini": {
+  "src": "/artistas/simone-martini.png"
+ },
+ "gentile-da-fabriano": {
+  "src": "/artistas/gentile-da-fabriano.png"
+ },
+ "leonardo-da-vinci": {
+  "src": "/artistas/leonardo-da-vinci.png"
+ },
+ "miguel-angel": {
+  "src": "/artistas/miguel-angel.png"
+ },
+ "sandro-botticelli": {
+  "src": "/artistas/sandro-botticelli.png"
+ },
+ "masaccio": {
+  "src": "/artistas/masaccio.png"
+ },
+ "piero-della-francesca": {
+  "src": "/artistas/piero-della-francesca.png"
+ },
+ "jan-van-eyck": {
+  "src": "/artistas/jan-van-eyck.png"
+ },
+ "el-bosco": {
+  "src": "/artistas/el-bosco.png"
+ },
+ "alberto-durero": {
+  "src": "/artistas/alberto-durero.png"
+ },
+ "pieter-bruegel": {
+  "src": "/artistas/pieter-bruegel.png"
+ },
+ "pontormo": {
+  "src": "/artistas/pontormo.png"
+ },
+ "parmigianino": {
+  "src": "/artistas/parmigianino.png"
+ },
+ "el-greco": {
+  "src": "/artistas/el-greco.png"
+ },
+ "caravaggio": {
+  "src": "/artistas/caravaggio.png"
+ },
+ "gian-lorenzo-bernini": {
+  "src": "/artistas/gian-lorenzo-bernini.png"
+ },
+ "peter-paul-rubens": {
+  "src": "/artistas/peter-paul-rubens.png"
+ },
+ "diego-velazquez": {
+  "src": "/artistas/diego-velazquez.png"
+ },
+ "rembrandt": {
+  "src": "/artistas/rembrandt.png"
+ },
+ "artemisia-gentileschi": {
+  "src": "/artistas/artemisia-gentileschi.png"
+ },
+ "jose-de-ribera": {
+  "src": "/artistas/jose-de-ribera.png"
+ },
+ "johannes-vermeer": {
+  "src": "/artistas/johannes-vermeer.png"
+ },
+ "frans-hals": {
+  "src": "/artistas/frans-hals.png"
+ },
+ "francisco-de-zurbaran": {
+  "src": "/artistas/francisco-de-zurbaran.png"
+ },
+ "bartolome-esteban-murillo": {
+  "src": "/artistas/bartolome-esteban-murillo.png"
+ },
+ "antoine-watteau": {
+  "src": "/artistas/antoine-watteau.png",
+  "photo": "Basado en: Rosalba Carriera, CC BY-SA 4.0",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "francois-boucher": {
+  "src": "/artistas/francois-boucher.png"
+ },
+ "jean-honore-fragonard": {
+  "src": "/artistas/jean-honore-fragonard.png"
+ },
+ "jacques-louis-david": {
+  "src": "/artistas/jacques-louis-david.png"
+ },
+ "antonio-canova": {
+  "src": "/artistas/antonio-canova.png"
+ },
+ "jean-auguste-dominique-ingres": {
+  "src": "/artistas/jean-auguste-dominique-ingres.png"
+ },
+ "francisco-de-goya": {
+  "src": "/artistas/francisco-de-goya.png"
+ },
+ "eugene-delacroix": {
+  "src": "/artistas/eugene-delacroix.png"
+ },
+ "j-m-w-turner": {
+  "src": "/artistas/j-m-w-turner.png"
+ },
+ "caspar-david-friedrich": {
+  "src": "/artistas/caspar-david-friedrich.png"
+ },
+ "theodore-gericault": {
+  "src": "/artistas/theodore-gericault.png"
+ },
+ "dante-gabriel-rossetti": {
+  "src": "/artistas/dante-gabriel-rossetti.png"
+ },
+ "john-everett-millais": {
+  "src": "/artistas/john-everett-millais.png"
+ },
+ "edward-burne-jones": {
+  "src": "/artistas/edward-burne-jones.png"
+ },
+ "gustave-courbet": {
+  "src": "/artistas/gustave-courbet.png"
+ },
+ "jean-francois-millet": {
+  "src": "/artistas/jean-francois-millet.png"
+ },
+ "honore-daumier": {
+  "src": "/artistas/honore-daumier.png"
+ },
+ "camille-corot": {
+  "src": "/artistas/camille-corot.png"
+ },
+ "theodore-rousseau": {
+  "src": "/artistas/theodore-rousseau.png"
+ },
+ "claude-monet": {
+  "src": "/artistas/claude-monet.png"
+ },
+ "pierre-auguste-renoir": {
+  "src": "/artistas/pierre-auguste-renoir.png"
+ },
+ "edgar-degas": {
+  "src": "/artistas/edgar-degas.png"
+ },
+ "camille-pissarro": {
+  "src": "/artistas/camille-pissarro.png"
+ },
+ "berthe-morisot": {
+  "src": "/artistas/berthe-morisot.png"
+ },
+ "georges-seurat": {
+  "src": "/artistas/georges-seurat.png"
+ },
+ "paul-signac": {
+  "src": "/artistas/paul-signac.png"
+ },
+ "vincent-van-gogh": {
+  "src": "/artistas/vincent-van-gogh.png",
+  "photo": "Basado en: Vincent van Gogh, CC BY-SA 4.0",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "paul-cezanne": {
+  "src": "/artistas/paul-cezanne.png"
+ },
+ "paul-gauguin": {
+  "src": "/artistas/paul-gauguin.png"
+ },
+ "henri-de-toulouse-lautrec": {
+  "src": "/artistas/henri-de-toulouse-lautrec.png"
+ },
+ "gustave-moreau": {
+  "src": "/artistas/gustave-moreau.png"
+ },
+ "odilon-redon": {
+  "src": "/artistas/odilon-redon.png"
+ },
+ "gustav-klimt": {
+  "src": "/artistas/gustav-klimt.png"
+ },
+ "edvard-munch": {
+  "src": "/artistas/edvard-munch.png"
+ },
+ "antoni-gaudi": {
+  "src": "/artistas/antoni-gaudi.png"
+ },
+ "alphonse-mucha": {
+  "src": "/artistas/alphonse-mucha.png"
+ },
+ "pierre-bonnard": {
+  "src": "/artistas/pierre-bonnard.png"
+ },
+ "edouard-vuillard": {
+  "src": "/artistas/edouard-vuillard.png"
+ },
+ "paul-serusier": {
+  "src": "/artistas/paul-serusier.png"
+ },
+ "ernst-ludwig-kirchner": {
+  "src": "/artistas/ernst-ludwig-kirchner.png"
+ },
+ "vasili-kandinsky": {
+  "src": "/artistas/vasili-kandinsky.png"
+ },
+ "egon-schiele": {
+  "src": "/artistas/egon-schiele.png"
+ },
+ "franz-marc": {
+  "src": "/artistas/franz-marc.png"
+ },
+ "paul-klee": {
+  "src": "/artistas/paul-klee.png"
+ },
+ "juan-gris": {
+  "src": "/artistas/juan-gris.png"
+ },
+ "robert-delaunay": {
+  "src": "/artistas/robert-delaunay.png"
+ },
+ "umberto-boccioni": {
+  "src": "/artistas/umberto-boccioni.png"
+ },
+ "kazimir-malevich": {
+  "src": "/artistas/kazimir-malevich.png"
+ },
+ "piet-mondrian": {
+  "src": "/artistas/piet-mondrian.png"
+ },
+ "hilma-af-klint": {
+  "src": "/artistas/hilma-af-klint.png"
+ },
+ "el-lissitzky": {
+  "src": "/artistas/el-lissitzky.png"
+ },
+ "liubov-popova": {
+  "src": "/artistas/liubov-popova.png"
+ },
+ "theo-van-doesburg": {
+  "src": "/artistas/theo-van-doesburg.png"
+ },
+ "rafael": {
+  "src": "/artistas/rafael.png"
+ }
+}

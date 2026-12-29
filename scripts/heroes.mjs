@@ -1,5 +1,5 @@
 // Obra que representa a cada corriente: es la que se ve en la tarjeta y encabeza el panel.
-// Criterio de derechos: solo artistas muertos hace 80 años o más; en objetos y edificios, fotos de licencia abierta con su crédito.
+// Criterio de derechos: artistas muertos hace 80 años o más; en objetos y edificios, fotos de licencia abierta con su crédito. La excepción, el arte público reciente, va al final.
 // Las corrientes que no están aquí conservan la ilustración.
 // f = archivo en Wikimedia Commons (o met = imagen de The Met) · c = centro del recorte 3:2 de la tarjeta (0–1) · z = acercamiento del recorte · whole = la tarjeta la muestra entera, con el fondo prolongado
 const h = (f, title, artist, date, museum, c = [0.5, 0.5], z = 1) => ({ f, title, artist, date, museum, c, z });
@@ -62,4 +62,23 @@ export const HEROES = {
   de_stijl: h("Piet Mondriaan, 1930 - Mondrian Composition II in Red, Blue, and Yellow.jpg", "Composición II en rojo, azul y amarillo", "Piet Mondrian", "1930", "Kunsthaus, Zúrich", [0.5, 0.5]),
   bauhaus: h("Paul Klee, 1922, Senecio, oil on gauze, 40.3 × 37.4 cm, Kunstmuseum Basel.jpg", "Senecio", "Paul Klee", "1922", "Kunstmuseum, Basilea", [0.5, 0.48]),
   dadaismo: h("\"God\" by Baroness Elsa von Freytag-Loringhoven and Morton Schamberg MET DP137411.jpg", "God", "Elsa von Freytag-Loringhoven y Morton Schamberg", "1917", "The Met, Nueva York", [0.5, 0.35]),
+  // Artistas con derechos vigentes: solo obras en espacios públicos de países con libertad de panorama, o sin derechos en origen, con foto de licencia abierta.
+  muralismo: h("Diego Rivera Mural Palacio Nacional Mexico.jpg", "La civilización totonaca", "Diego Rivera", "1950", "Palacio Nacional, Ciudad de México", [0.5, 0.5], 1.12),
+  op_art: h("Nemzeti Színház, épületdísz, Victor Vasarely (1978), 2018 Győr.jpg", "Mural cerámico del Teatro Nacional", "Victor Vasarely", "1978", "Teatro Nacional, Győr", [0.68, 0.48], 1.6),
+  surrealismo: h("Dona i ocell (Joan Miró).jpg", "Mujer y pájaro", "Joan Miró", "1983", "Parque Joan Miró, Barcelona", [0.5, 0.4]),
+  exp_abstracto: h("Rotterdam RecliningFigure04.jpg", "Figura reclinada", "Willem de Kooning", "1969–1982", "Róterdam"),
+  action_painting: h("Number 1, 1950 (Lavender Mist) by Jackson Pollock (1950).jpg", "Número 1, 1950 (Lavender Mist)", "Jackson Pollock", "1950", "National Gallery of Art, Washington"),
+  informalismo: h("Fundació Tàpies - núvol i cadira.jpg", "Nube y silla", "Antoni Tàpies", "1990", "Fundació Antoni Tàpies, Barcelona"),
+  minimalismo: h("Terminal by Richard Serra 1.jpg", "Terminal", "Richard Serra", "1977", "Bochum, Alemania", [0.62, 0.62]),
+  land_art: h("Broken Circle - Spiral Hill, Robert Smithson - Q2867150 - 5.jpg", "Broken Circle", "Robert Smithson", "1971", "Emmen, Países Bajos", [0.7, 0.55], 1.9),
+  conceptual: h("Eiche und Basaltsäule, Joseph Beuys, Düsseldorf (1).jpg", "Roble y columna de basalto (7000 robles)", "Joseph Beuys", "1986", "Haroldstraße, Düsseldorf", [0.5, 0.8]),
+  fluxus: h("Marl Vostell 01.JPG", "La tortuga", "Wolf Vostell", "1987–1992", "Skulpturenmuseum Glaskasten, Marl", [0.5, 0.35]),
+  performance: h("Marina Abramović, The Artist is Present, 2010.jpg", "La artista está presente", "Marina Abramović", "2010", "MoMA, Nueva York"),
+  arte_povera: h("KMM Merz Igloo.jpg", "Iglú", "Mario Merz", "1982", "Museo Kröller-Müller, Otterlo"),
+  contemporaneo: h("Maman de Louise Bourgeois - Bilbao.jpg", "Mamá", "Louise Bourgeois", "1999", "Museo Guggenheim, Bilbao"),
+  neoexpresionismo: h("Leipzig, Beethoven-Skulptur von Markus Lüpertz vor dem Museum der Bildenden Künste.jpg", "Beethoven", "Markus Lüpertz", "2015", "Museo de Bellas Artes, Leipzig", [0.5, 0.3]),
+  street_art: h("Mural by Blu in Berlin-Kreuzberg 02.jpg", "Leviatán", "Blu", "2007", "Falckensteinstraße, Berlín"),
+  pop_art: h("Cap de Barcelona - Roy Lichtenstein.jpg", "La cara de Barcelona", "Roy Lichtenstein", "1991–1992", "Paseo de Colón, Barcelona", [0.5, 0.3]),
+  nuevo_realismo: h("Gwendolyn Niki de Saint Phalle Museum Park Basel Switzerland.jpg", "Gwendolyn", "Niki de Saint Phalle", "1966–1990", "Museo Tinguely, Basilea", [0.5, 0.4]),
+  arte_ia: h("Edmond de Belamy.png", "Edmond de Belamy", "Obvious, con una red generativa (GAN)", "2018", "Colección privada", [0.5, 0.2], 1.25),
 };

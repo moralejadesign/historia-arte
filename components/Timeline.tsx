@@ -8,14 +8,23 @@ import type { Extra } from "@/lib/extras";
 import { createEngine, type Engine } from "./engine";
 import { sfx } from "@/lib/sound";
 import { IndexPanel } from "./IndexPanel";
-import { go, pathFor } from "./nav";
+import { artistPath, go, pathFor } from "./nav";
+import { artistBySlug, artistOf, mainMovement, movementsOf } from "@/lib/artists";
+import { ArtistNav, Prose } from "./ArtistLink";
+import { ArtistList, ArtistSheet } from "./ArtistSheet";
 import { Hero, Works } from "./Works";
+import { Hotspots } from "./Hotspots";
 
 const { byId, principals, secondaries, links } = LAYOUT;
 // Orden cronológico para pasar de una corriente a la anterior o la siguiente
 const CHRONO = [...principals, ...secondaries].sort((a, b) => a.start - b.start);
 const SITE_TITLE = "Historia del Arte";
+const NOTICE = "Página educativa sin ánimo de lucro, creada solo para aprender sobre historia del arte.";
 const artSrc = (id: string, animated = false) => `/art/${id}${animated ? ".anim" : ""}.svg`;
+const artistFromPath = (p: string) => {
+  const m = p.match(/^\/artista\/([^/]+)/);
+  return m && artistBySlug[m[1]] ? m[1] : null;
+};
 const idFromPath = (p: string) => {
   const m = p.match(/^\/corriente\/([^/]+)/);
   return m && byId[m[1]] ? m[1] : null;
@@ -68,8 +77,8 @@ const Canvas = memo(function Canvas({ home, extras }: { home: boolean; extras: R
         >
           <span className="frame" data-frame={frameOf(m)}>
             <span className="pic" data-real={hero ? "" : undefined}>
-              <img src={hero?.thumb ?? artSrc(m.id)} alt="" width={300} height={200} loading={hero ? "lazy" : undefined} decoding="async" draggable={false} />
-              {hero && <span className="pic-credit">{[hero.title, hero.artist].filter(Boolean).join(" · ")}</span>}
+              <img src={`/obras/${m.id}-ascii.webp`} alt="" width={300} height={200} loading="lazy" decoding="async" draggable={false} />
+              {hero && <span className="pic-credit">{hero.title}{hero.artist && <> · <span data-artist={artistOf(hero)?.slug}>{hero.artist}</span></>}</span>}
             </span>
           </span>
           <span className="cap">
@@ -148,11 +157,14 @@ function Chip({ m, onGo }: { m: Node; onGo: (id: string) => void }) {
   );
 }
 // ───────── Ancho del panel: riel arrastrable medido en caracteres ─────────
-const PANEL_DEFAULT = 460, PANEL_MIN = 380, PANEL_PAD = 56; // PANEL_PAD = relleno horizontal del cuerpo
-const WIDTH_KEY = "historia-arte:panel-width";
+// Por defecto ocupa media pantalla (lo resuelve el CSS); al arrastrar el riel pasa a un ancho propio que se recuerda.
+const PANEL_MIN = 380, PANEL_PAD = 56; // PANEL_PAD = relleno horizontal del cuerpo
+const WIDTH_KEY = "historia-arte:panel-width-2";
 
 function usePanelWidth(onResized: () => void) {
-  const [width, setWidth] = useState(PANEL_DEFAULT);
+  const [custom, setCustom] = useState<number | null>(null);
+  const [half, setHalf] = useState(720);
+  const width = custom ?? half;
   const [dragging, setDragging] = useState(false);
   const chPx = useRef(8.6);
   const maxW = () => Math.max(PANEL_MIN, Math.min(innerWidth - 120, 1200));
@@ -170,10 +182,14 @@ function usePanelWidth(onResized: () => void) {
     document.body.appendChild(probe);
     chPx.current = probe.getBoundingClientRect().width / 10 || 8.6;
     probe.remove();
+    const measure = () => setHalf(Math.max(PANEL_MIN, innerWidth / 2));
+    measure();
+    addEventListener("resize", measure);
     try {
       const saved = Number(localStorage.getItem(WIDTH_KEY));
-      if (saved) setWidth(snap(saved));
+      if (saved) setCustom(snap(saved));
     } catch {}
+    return () => removeEventListener("resize", measure);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -182,9 +198,9 @@ function usePanelWidth(onResized: () => void) {
     onResized();
   };
   const set = (w: number, sound = true) => {
-    setWidth((cur) => {
+    setCustom((cur) => {
       const next = snap(w);
-      if (next !== cur && sound) sfx().play(toCh(next) % 10 === 0 ? "tickMajor" : "tick", { minGap: 0.012 });
+      if (next !== (cur ?? half) && sound) sfx().play(toCh(next) % 10 === 0 ? "tickMajor" : "tick", { minGap: 0.012 });
       return next;
     });
   };
@@ -214,12 +230,16 @@ function usePanelWidth(onResized: () => void) {
     if (e.key === "ArrowLeft") { e.preventDefault(); e.stopPropagation(); const w = snap(width + step); set(w); commit(w); }
     if (e.key === "ArrowRight") { e.preventDefault(); e.stopPropagation(); const w = snap(width - step); set(w); commit(w); }
   };
-  const reset = () => { set(PANEL_DEFAULT); commit(PANEL_DEFAULT); };
+  const reset = () => {
+    setCustom(null);
+    try { localStorage.removeItem(WIDTH_KEY); } catch {}
+    requestAnimationFrame(onResized); // con el nuevo ancho ya aplicado
+  };
 
-  return { width, ch: toCh(width), dragging, onPointerDown, onKeyDown, reset, maxCh: () => toCh(maxW()) };
+  return { custom, ch: toCh(width), dragging, onPointerDown, onKeyDown, reset, maxCh: () => toCh(maxW()) };
 }
 
-function Panel({ id, asPage, onlyMain, extras, onGo, onClose, onResized }: { id: string | null; asPage: boolean; onlyMain: boolean; extras: Record<string, Extra>; onGo: (id: string) => void; onClose: () => void; onResized: () => void }) {
+function Panel({ id, artist, asPage, onlyMain, extras, onGo, onArtist, onClose, onResized }: { id: string | null; artist: string | null; onArtist: (slug: string) => void; asPage: boolean; onlyMain: boolean; extras: Record<string, Extra>; onGo: (id: string) => void; onClose: () => void; onResized: () => void }) {
   const bodyRef = useRef<HTMLDivElement>(null);
   const size = usePanelWidth(onResized);
   const [spot, setSpot] = useState<number | null>(null);
@@ -230,12 +250,30 @@ function Panel({ id, asPage, onlyMain, extras, onGo, onClose, onResized }: { id:
     setShown(id);
     setSpot(null);
   }
-  useEffect(() => { bodyRef.current?.scrollTo(0, 0); }, [id]);
+  const [sheet, setSheet] = useState(artist);
+  if (id && artist !== sheet) setSheet(artist); // igual: la ficha no cambia mientras el panel se cierra
+  const a = sheet ? artistBySlug[sheet] : null;
+  // Al volver de una ficha se recupera la posición que tenía la corriente
+  const last = useRef({ id, artist, top: 0 });
+  const openArtist = (slug: string) => {
+    if (!artist) last.current.top = bodyRef.current?.scrollTop ?? 0;
+    onArtist(slug);
+  };
+  useEffect(() => {
+    const was = last.current, back = !artist && !!was.artist && was.id === id;
+    if (was.id === id && was.artist === artist) return;
+    bodyRef.current?.scrollTo(0, back ? was.top : 0);
+    // El enlace pulsado desaparece con el cambio de contenido: el foco pasa al panel
+    if (id && was.artist !== artist && document.activeElement === document.body) bodyRef.current?.focus({ preventScroll: true });
+    last.current = { id, artist, top: artist ? was.top : 0 };
+  }, [id, artist]);
   const m = shown ? byId[shown] : null;
-  // El barrido de la imagen sigue el sentido del tiempo: hacia adelante entra desde la izquierda.
-  const dir = m && prev ? (m.start >= byId[prev].start ? "fwd" : "rev") : "";
   const ex = m ? extras[m.id] : null;
   const hero = ex?.hero;
+  // Solo hay barrido entre dos ilustraciones; las obras reales se muestran sin transición.
+  const from = m && prev && prev !== m.id && !hero && !extras[prev].hero ? prev : null;
+  // El barrido de la imagen sigue el sentido del tiempo: hacia adelante entra desde la izquierda.
+  const dir = m && from ? (m.start >= byId[from].start ? "fwd" : "rev") : "";
   const order = onlyMain ? principals : CHRONO;
   const at = m ? order.indexOf(m) : -1;
   const Title = asPage ? "h1" : "h2";
@@ -244,7 +282,7 @@ function Panel({ id, asPage, onlyMain, extras, onGo, onClose, onResized }: { id:
   return (
     <aside
       className={"panel" + (id ? " open" : "") + (size.dragging ? " resizing" : "")}
-      style={{ "--pw": `${size.width}px` } as React.CSSProperties}
+      style={size.custom ? { "--pw": `${size.custom}px` } as React.CSSProperties : undefined}
       inert={!id}
       aria-labelledby="pTitle"
     >
@@ -263,8 +301,19 @@ function Panel({ id, asPage, onlyMain, extras, onGo, onClose, onResized }: { id:
         <span className="p-readout">{size.ch}ch</span>
       </div>
       <button className="panel-close" onClick={onClose} aria-label="Cerrar">×</button>
+      <ArtistNav value={{ onArtist: openArtist, current: a?.slug ?? null }}>
       <div className="panel-body" ref={bodyRef} tabIndex={-1}>
-        {m && (
+        {m && a && (
+          <>
+            <ArtistSheet
+              key={a.slug} a={a} from={m} extras={extras} Title={Title}
+              chip={(x) => <Chip key={x.id} m={x} onGo={onGo} />}
+              onBack={(e) => go(e, m.id, onGo)}
+            />
+            <p className="p-notice">{NOTICE}</p>
+          </>
+        )}
+        {m && !a && (
           <>
             <header className="p-head">
             <div className="p-meta mono">
@@ -280,37 +329,21 @@ function Panel({ id, asPage, onlyMain, extras, onGo, onClose, onResized }: { id:
             </header>
             <div className="p-cols">
             <div className="p-visual">
-            {hero && ex && <Hero key={`obra-${m.id}`} hero={hero} works={ex.works} frame={frameOf(m)} />}
-            {hero && <h3 className="p-label">Dibujo de la corriente</h3>}
-            <div className="p-art frame" data-frame={frameOf(m)}>
-              <div className="pic p-pic">
-                {prev && prev !== m.id && (
-                  <Art key={`out-${prev}`} id={prev} className="out" alt="" onAnimationEnd={() => setPrev(null)} />
-                )}
-                <Art key={m.id} id={m.id} className={dir ? `in ${dir}` : ""} alt={`Composición que evoca ${m.name}`} />
+            {hero && ex ? (
+              <Hero key={`obra-${m.id}`} hero={hero} works={ex.works} frame={frameOf(m)} ann={ex.ann} spot={spot} setSpot={setSpot} />
+            ) : (
+              <div className="p-art frame" data-frame={frameOf(m)}>
+                <div className="pic p-pic">
+                  {from && <Art key={`out-${from}`} id={from} className="out" alt="" onAnimationEnd={() => setPrev(null)} />}
+                  <Art key={m.id} id={m.id} className={from ? `in ${dir}` : ""} alt={`Composición que evoca ${m.name}`} />
+                </div>
+                {ex && <Hotspots key={`hs-${m.id}`} ann={ex.ann} spot={spot} setSpot={setSpot} />}
               </div>
-              <div className="hotspots" key={`hs-${m.id}`}>
-                {ex?.ann.map((a, i) => (
-                  <button
-                    key={i}
-                    className={"hs" + (spot === i ? " on" : "")}
-                    style={{ left: `${a.x}%`, top: `${a.y}%`, animationDelay: `${500 + i * 120}ms` }}
-                    onPointerEnter={() => setSpot(i)}
-                    onPointerLeave={() => setSpot(null)}
-                    onFocus={() => setSpot(i)}
-                    onBlur={() => setSpot(null)}
-                    aria-label={`${i + 1}. ${a.title}`}
-                  >
-                    {i + 1}
-                    <span className="hs-tip" data-side={a.x > 60 ? "l" : "r"}>{a.title}</span>
-                  </button>
-                ))}
-              </div>
-            </div>
+            )}
             {ex && ex.palette.length > 0 && <Palette colors={ex.palette} />}
             </div>
             <div className="p-text">
-            <p className="p-desc">{m.desc}</p>
+            <p className="p-desc"><Prose>{m.desc}</Prose></p>
             {ex && ex.ann.length > 0 && (
               <div className="p-sec">
                 <h3>Qué mirar</h3>
@@ -318,12 +351,14 @@ function Panel({ id, asPage, onlyMain, extras, onGo, onClose, onResized }: { id:
                   {ex.ann.map((a, i) => (
                     <li key={`${m.id}-${i}`} className={spot === i ? "on" : ""} onPointerEnter={() => setSpot(i)} onPointerLeave={() => setSpot(null)}>
                       <b>{i + 1}</b>
-                      <span><strong>{a.title}</strong>{a.note}</span>
+                      <span><strong>{a.title}</strong><Prose>{a.note}</Prose></span>
                     </li>
                   ))}
                 </ol>
               </div>
             )}
+            {!hero ? <Works works={ex?.works ?? []} empty={ex?.noWorks} />
+              : ex && ex.works.length > 1 && <Works title="Más obras" works={ex.works.slice(1)} />}
             {m.parent && (
               <div className="p-sec">
                 <h3>Nace de</h3>
@@ -336,17 +371,17 @@ function Panel({ id, asPage, onlyMain, extras, onGo, onClose, onResized }: { id:
                 <div className="chips">{m.children.map((c) => <Chip key={c.id} m={c} onGo={onGo} />)}</div>
               </div>
             )}
-            {!hero ? <Works works={ex?.works ?? []} empty={ex?.noWorks} />
-              : ex && ex.works.length > 1 && <Works title="Más obras en museos" works={ex.works.slice(1)} />}
             <List title="Rasgos" items={m.traits} />
-            <List title="Artistas" items={m.artists} />
+            <ArtistList names={m.artists} extras={extras} onArtist={openArtist} />
             <List title="Obras clave" items={m.works} />
             </div>
             </div>
+            <p className="p-notice">{NOTICE}</p>
           </>
         )}
       </div>
-      {at >= 0 && (
+      </ArtistNav>
+      {at >= 0 && !a && (
         <nav className="p-steps" aria-label="Recorrer en orden cronológico">
           <Step m={order[at - 1]} dir="prev" onGo={onGo} />
           <Step m={order[at + 1]} dir="next" onGo={onGo} />
@@ -364,7 +399,7 @@ function Palette({ colors }: { colors: Extra["palette"] }) {
     });
   };
   return (
-    <div className="palette" aria-label="Paleta de la composición">
+    <div className="palette" aria-label="Paleta de colores">
       <div className="pal-bar">
         {colors.map((c) => (
           <button key={c.hex} style={{ background: c.hex, flexGrow: Math.max(c.share, 0.06) }} onClick={() => copy(c.hex)} title={`Copiar ${c.hex}`} aria-label={`Copiar ${c.hex}`} />
@@ -386,7 +421,7 @@ function List({ title, items }: { title: string; items: string[] }) {
   return (
     <div className="p-sec">
       <h3>{title}</h3>
-      <ul>{items.map((t) => <li key={t}>{t}</li>)}</ul>
+      <ul>{items.map((t) => <li key={t}><Prose>{t}</Prose></li>)}</ul>
     </div>
   );
 }
@@ -421,8 +456,10 @@ function SoundToggle() {
 }
 
 // ───────── Componente principal ─────────
-export default function Timeline({ initialId = null, extras }: { initialId?: string | null; extras: Record<string, Extra> }) {
+export default function Timeline({ initialId: initialMovement = null, initialArtist = null, extras }: { initialId?: string | null; initialArtist?: string | null; extras: Record<string, Extra> }) {
+  const initialId = initialArtist ? mainMovement(artistBySlug[initialArtist]) : initialMovement;
   const [activeId, setActiveId] = useState<string | null>(initialId);
+  const [artist, setArtist] = useState<string | null>(initialArtist);
   const [indexOpen, setIndexOpen] = useState(false);
   const [hideSec, setHideSec] = useState(false);
 
@@ -447,9 +484,21 @@ export default function Timeline({ initialId = null, extras }: { initialId?: str
     }
     setIndexOpen(false);
     setActiveId(id);
+    setArtist(null);
     if (push && location.pathname !== pathFor(id)) history.pushState(null, "", pathFor(id));
     document.title = id ? `${byId[id].name} · ${SITE_TITLE}` : SITE_TITLE;
   }, []);
+  const openArtist = useCallback((slug: string, push = true) => {
+    const a = artistBySlug[slug], cur = state.current.activeId;
+    // Se queda en la corriente abierta si el artista pertenece a ella; si no, va a la suya
+    const id = cur && movementsOf(a, extras).some((m) => m.id === cur) ? cur : mainMovement(a);
+    if (state.current.hideSec && byId[id].parent) setHideSec(false);
+    setIndexOpen(false);
+    setActiveId(id);
+    setArtist(slug);
+    if (push && location.pathname !== artistPath(slug)) history.pushState(null, "", artistPath(slug));
+    document.title = `${a.name} · ${SITE_TITLE}`;
+  }, [extras]);
   const close = useCallback(() => open(null), [open]);
   const indexBtn = useRef<HTMLButtonElement>(null);
   const closeIndex = useCallback(() => {
@@ -466,6 +515,7 @@ export default function Timeline({ initialId = null, extras }: { initialId?: str
       },
       {
         onOpen: (id) => open(id),
+        onArtist: (slug) => openArtist(slug),
         onEscape: () => (state.current.indexOpen ? closeIndex() : open(null)),
         isBlocked: () => state.current.indexOpen,
         panelWidth: () => panelRef.current?.querySelector<HTMLElement>(".panel")?.offsetWidth ?? 460,
@@ -475,7 +525,11 @@ export default function Timeline({ initialId = null, extras }: { initialId?: str
     // Se espera a que el panel aplique su ancho guardado antes de centrar la tarjeta
     if (initialId) requestAnimationFrame(() => requestAnimationFrame(() => e.setActive(initialId, { instant: true })));
     const onKeyOpen = (ev: Event) => open((ev as CustomEvent<string>).detail);
-    const onPop = () => open(idFromPath(location.pathname), false);
+    const onPop = () => {
+      const slug = artistFromPath(location.pathname);
+      if (slug) openArtist(slug, false);
+      else open(idFromPath(location.pathname), false);
+    };
     addEventListener("timeline:open", onKeyOpen);
     addEventListener("popstate", onPop);
     // "/" abre el buscador desde cualquier parte
@@ -541,6 +595,8 @@ export default function Timeline({ initialId = null, extras }: { initialId?: str
         <div className="ruler-needle" />
       </div>
 
+      <p className="notice">{NOTICE}</p>
+
       <div className="hud">
         <span className="hud-swipe">Desliza <i aria-hidden="true">→</i></span>
         <span className="hud-hint">Arrastra / scroll para moverte</span>
@@ -558,10 +614,10 @@ export default function Timeline({ initialId = null, extras }: { initialId?: str
       </div>
 
       <div ref={panelRef}>
-        <Panel id={activeId} asPage={!!initialId} onlyMain={hideSec} extras={extras} onGo={open} onClose={close} onResized={() => engine.current?.refocus()} />
+        <Panel id={activeId} artist={artist} onArtist={openArtist} asPage={!!initialId} onlyMain={hideSec} extras={extras} onGo={open} onClose={close} onResized={() => engine.current?.refocus()} />
       </div>
 
-      <IndexPanel open={indexOpen} extras={extras} onGo={open} onClose={closeIndex} />
+      <IndexPanel open={indexOpen} extras={extras} onGo={open} onArtist={openArtist} onClose={closeIndex} />
     </div>
   );
 }

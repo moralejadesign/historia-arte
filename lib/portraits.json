@@ -247,5 +247,145 @@
  },
  "rafael": {
   "src": "/artistas/rafael.png"
+ },
+ "henri-matisse": {
+  "src": "/artistas/henri-matisse.png"
+ },
+ "andre-derain": {
+  "src": "/artistas/andre-derain.png"
+ },
+ "maurice-de-vlaminck": {
+  "src": "/artistas/maurice-de-vlaminck.png"
+ },
+ "pablo-picasso": {
+  "src": "/artistas/pablo-picasso.png"
+ },
+ "georges-braque": {
+  "src": "/artistas/georges-braque.png"
+ },
+ "marcel-duchamp": {
+  "src": "/artistas/marcel-duchamp.png"
+ },
+ "salvador-dali": {
+  "src": "/artistas/salvador-dali.png"
+ },
+ "rene-magritte": {
+  "src": "/artistas/rene-magritte.png"
+ },
+ "max-ernst": {
+  "src": "/artistas/max-ernst.png"
+ },
+ "man-ray": {
+  "src": "/artistas/man-ray.png"
+ },
+ "hannah-hoch": {
+  "src": "/artistas/hannah-hoch.png",
+  "photo": "Basado en: Dietmar Bührer (de:Dietmar Bührer), CC BY-SA 4.0",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "tristan-tzara": {
+  "src": "/artistas/tristan-tzara.png",
+  "photo": "Basado en: original author: unknown; cropped and retouched by: Rlevente, CC BY-SA 4.0",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "sonia-delaunay": {
+  "src": "/artistas/sonia-delaunay.png"
+ },
+ "frantisek-kupka": {
+  "src": "/artistas/frantisek-kupka.png"
+ },
+ "gino-severini": {
+  "src": "/artistas/gino-severini.png"
+ },
+ "filippo-tommaso-marinetti": {
+  "src": "/artistas/filippo-tommaso-marinetti.png"
+ },
+ "wyndham-lewis": {
+  "src": "/artistas/wyndham-lewis.png"
+ },
+ "vladimir-tatlin": {
+  "src": "/artistas/vladimir-tatlin.png"
+ },
+ "aleksandr-rodchenko": {
+  "src": "/artistas/aleksandr-rodchenko.png"
+ },
+ "gerrit-rietveld": {
+  "src": "/artistas/gerrit-rietveld.png",
+  "photo": "Basado en: Oscar at Dutch Wikipedia, CC BY-SA 3.0",
+  "license": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "walter-gropius": {
+  "src": "/artistas/walter-gropius.png"
+ },
+ "laszlo-moholy-nagy": {
+  "src": "/artistas/laszlo-moholy-nagy.png"
+ },
+ "oskar-kokoschka": {
+  "src": "/artistas/oskar-kokoschka.png"
+ },
+ "karl-schmidt-rottluff": {
+  "src": "/artistas/karl-schmidt-rottluff.png"
+ },
+ "george-grosz": {
+  "src": "/artistas/george-grosz.png"
+ },
+ "victor-horta": {
+  "src": "/artistas/victor-horta.png"
+ },
+ "diego-rivera": {
+  "src": "/artistas/diego-rivera.png"
+ },
+ "jose-clemente-orozco": {
+  "src": "/artistas/jose-clemente-orozco.png",
+  "photo": "Basado en: Los Angeles Times, CC BY 4.0",
+  "license": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "jackson-pollock": {
+  "src": "/artistas/jackson-pollock.png"
+ },
+ "willem-de-kooning": {
+  "src": "/artistas/willem-de-kooning.png"
+ },
+ "lee-krasner": {
+  "src": "/artistas/lee-krasner.png"
+ },
+ "barnett-newman": {
+  "src": "/artistas/barnett-newman.png"
+ },
+ "helen-frankenthaler": {
+  "src": "/artistas/helen-frankenthaler.png"
+ },
+ "antoni-tapies": {
+  "src": "/artistas/antoni-tapies.png",
+  "photo": "Basado en: Teresa Tàpies Domènech, CC BY-SA 4.0",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "alberto-burri": {
+  "src": "/artistas/alberto-burri.png",
+  "photo": "Basado en: Nanda Lanfranco, CC BY-SA 4.0",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "victor-vasarely": {
+  "src": "/artistas/victor-vasarely.png"
+ },
+ "bridget-riley": {
+  "src": "/artistas/bridget-riley.png",
+  "photo": "Basado en: Carolineandrieu, CC BY-SA 4.0",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "carlos-cruz-diez": {
+  "src": "/artistas/carlos-cruz-diez.png",
+  "photo": "Basado en: Ateliercruzdiez, CC BY-SA 3.0",
+  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "otto-dix": {
+  "src": "/artistas/otto-dix.png",
+  "photo": "Basado en: Hans-Joachim Koch, CC BY-SA 4.0",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "jean-dubuffet": {
+  "src": "/artistas/jean-dubuffet.png",
+  "photo": "Basado en: Paolo Monti, CC BY-SA 4.0",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 }

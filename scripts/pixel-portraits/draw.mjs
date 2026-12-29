@@ -10,12 +10,14 @@ import fs from "node:fs";
 import sharp from "sharp";
 import { HAND } from "./hand.mjs";
 const at=(p)=>new URL(p,import.meta.url).pathname;
-const D=at("../../.cache/pixel"),SRC=at("../../.cache/retratos/"),DEST=at("../../public/artistas/"),SEG=D+"/segment";
+const only=process.argv.slice(2).filter(a=>!a.startsWith("--"));
+// con artistas concretos se trabaja en una carpeta aparte, para no repetir la segmentación de todos
+const D=at("../../.cache/pixel"+(only.length?"-parcial":"")),SRC=at("../../.cache/retratos/"),DEST=at("../../public/artistas/"),SEG=D+"/segment";
 const N=90,C=720,fast=process.argv.includes("--rapido");
 const OPT=JSON.parse(fs.readFileSync(at("options.json")));
-const only=process.argv.slice(2).filter(a=>!a.startsWith("--"));
-const ids=fs.readdirSync(SRC).map(f=>f.slice(0,-5)).sort();
+const ids=only.length?only:fs.readdirSync(SRC).map(f=>f.slice(0,-5)).sort();
 if(!fast){
+  fs.rmSync(D,{recursive:true,force:true});
   for(const d of["in","out"])fs.mkdirSync(`${D}/${d}`,{recursive:true});
   execFileSync("swiftc",["-O",at("segment.swift"),"-o",SEG]);
   await Promise.all(ids.map(id=>sharp(SRC+id+".webp").resize(960).removeAlpha().png().toFile(`${D}/in/${id}.png`)));
@@ -112,6 +114,6 @@ async function draw(id){
 }
 // Lo oscuro queda transparente, para que se vea el fondo de la página; lo claro usa el --fg del sitio
 fs.mkdirSync(DEST,{recursive:true});
-const todo=only.length?only:ids;
+const todo=ids.filter(id=>HAND[id]||fs.existsSync(`${D}/crop/${id}.json`));
 await Promise.all(todo.map(async id=>sharp(Buffer.from([...await draw(id)].flatMap(v=>[0xf2,0xf2,0xef,v?255:0])),{raw:{width:N,height:N,channels:4}}).png({compressionLevel:9}).toFile(DEST+id+".png")));
 console.log(todo.length,"retratos");

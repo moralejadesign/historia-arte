@@ -69,7 +69,7 @@ const out = JSON.parse(fs.readFileSync(OUT, "utf8"));
 const want = artists.filter((a) => a.file && !NO_PORTRAIT.has(a.slug));
 const info = {};
 for (const part of chunk(want, 25)) {
-  const { query } = await api("commons.wikimedia.org", { action: "query", prop: "imageinfo", iiprop: "url|extmetadata", iiurlwidth: "500", iiextmetadatafilter: "LicenseShortName|LicenseUrl|Artist", titles: part.map((a) => `File:${a.file}`).join("|") });
+  const { query } = await api("commons.wikimedia.org", { action: "query", prop: "imageinfo", iiprop: "url|extmetadata", iiurlwidth: "1280", iiextmetadatafilter: "LicenseShortName|LicenseUrl|Artist", titles: part.map((a) => `File:${a.file}`).join("|") });
   for (const p of query.pages) if (p.imageinfo) info[p.title.slice(5)] = p.imageinfo[0];
 }
 for (const a of want) {
@@ -79,7 +79,7 @@ for (const a of want) {
   if (!i || !/public domain|^pd|cc0|^cc by/i.test(lic)) { console.log("SIN LICENCIA", a.slug, lic); continue; }
   try {
     const buf = Buffer.from(await (await get(i.thumburl)).arrayBuffer());
-    await sharp(buf).resize({ width: 480, withoutEnlargement: true }).webp({ quality: 80 }).toFile(file.pathname);
+    await sharp(buf).resize({ width: 1280, withoutEnlargement: true }).webp({ quality: 80 }).toFile(file.pathname);
     out[a.slug] = { src: `/artistas/${a.slug}.png` };
     if (/^cc by/i.test(lic)) Object.assign(out[a.slug], { photo: `Basado en: ${plain(i.extmetadata.Artist?.value).slice(0, 60)}, ${lic}`, license: i.extmetadata.LicenseUrl?.value });
     fs.writeFileSync(OUT, JSON.stringify(out, null, 1) + "\n");

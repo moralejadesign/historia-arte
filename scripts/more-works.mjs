@@ -32,7 +32,8 @@ export const MORE = {
     Q12508|Pirámides de Guiza||h. 2600–2500 a. C.|Guiza
     Q1540871|El jardín de Nebamun||h. 1350 a. C.|Museo Británico, Londres
     Q378034|El escriba sentado||h. 2600–2350 a. C.|Museo del Louvre, París
-    Q368138|Paleta de Narmer||h. 3100 a. C.|Museo Egipcio, El Cairo`),
+    Q368138|Paleta de Narmer||h. 3100 a. C.|Museo Egipcio, El Cairo
+    Q192418|Pirámide escalonada de Zoser|Imhotep|h. 2650 a. C.|Saqqara`),
   griego: list(`
     Q10288|Partenón|Ictino y Calícrates|447–432 a. C.|Acrópolis, Atenas
     Q133732|Discóbolo|Copia romana de Mirón|Original h. 450 a. C.|Palazzo Massimo, Roma
@@ -56,13 +57,15 @@ export const MORE = {
     Q151952|Venus de Milo||h. 150–125 a. C.|Museo del Louvre, París
     Q848790|Gálata moribundo|Copia romana|Original h. 230–220 a. C.|Museos Capitolinos, Roma
     Q158058|Altar de Pérgamo||h. 170 a. C.|Museo de Pérgamo, Berlín
-    Q2294491|Gálata Ludovisi|Copia romana|Original h. 230–220 a. C.|Palazzo Altemps, Roma`),
+    Q2294491|Gálata Ludovisi|Copia romana|Original h. 230–220 a. C.|Palazzo Altemps, Roma
+    Q431029|Apoxiómeno|Copia romana de Lisipo|Original h. 320 a. C.|Museos Vaticanos, Roma
+    Q374591|Hércules Farnesio|Copia romana de Lisipo|Original s. IV a. C.|Museo Arqueológico Nacional, Nápoles`),
   romano: list(`
     Q10285|Coliseo||70–80|Roma
     Q99309|Panteón||h. 118–128|Roma
     Q667124|Augusto de Prima Porta||s. I|Museos Vaticanos
     Q1241298|Frescos de la Villa de los Misterios||s. I a. C.|Pompeya|Fresque des mytères, Pompéi.jpg
-    Q192784|Columna de Trajano||113|Roma
+    Q192784|Columna de Trajano|Atribuida a Apolodoro de Damasco|113|Roma
     Q189764|Pont du Gard||s. I|Vers-Pont-du-Gard, Francia`),
   paleocristiano: list(`
     Q644288|Mausoleo de Gala Placidia||h. 425–450|Rávena|Mausoleum of Galla Placidia ceiling mosaics.jpg
@@ -78,7 +81,9 @@ export const MORE = {
     Q9141|Taj Mahal|Ustad Ahmad Lahauri|1632–1653|Agra, India
     Q172077|Cúpula de la Roca||691–692|Jerusalén|Dome of Rock (Jerusalem 2018) 02.jpg
     Q643098|Mezquita del Sah||1611–1629|Isfahán, Irán
-    Q1255269|Gran Mezquita de Kairuán||670; rehecha en el s. IX|Kairuán, Túnez`),
+    Q1255269|Gran Mezquita de Kairuán||670; rehecha en el s. IX|Kairuán, Túnez
+    Q178643|Mezquita de Solimán|Mimar Sinan|1550–1557|Estambul
+    Q184534|Mezquita de Selim|Mimar Sinan|1568–1575|Edirne`),
   mudejar: list(`
     Q498261|Real Alcázar||Palacio mudéjar: 1364–1366|Sevilla
     Q1568115|Santa María la Blanca||h. 1180|Toledo
@@ -116,7 +121,9 @@ export const MORE = {
     Q500242|La creación de Adán|Miguel Ángel|h. 1511|Capilla Sixtina, Vaticano
     Q727875|La Venus de Urbino|Tiziano|1538|Galería Uffizi, Florencia
     Q215486|El hombre de Vitruvio|Leonardo da Vinci|h. 1490|Gallerie dell'Accademia, Venecia
-    Q2293953|Venus y Marte|Sandro Botticelli|h. 1485|National Gallery, Londres`),
+    Q2293953|Venus y Marte|Sandro Botticelli|h. 1485|National Gallery, Londres
+    Q3699556|Cúpula de la catedral de Florencia|Filippo Brunelleschi|1420–1436|Florencia
+    Q1257947|Hospital de los Inocentes|Filippo Brunelleschi|Desde 1419|Florencia`),
   quattrocento: list(`
     Q977200|La Trinidad|Masaccio|h. 1427|Santa Maria Novella, Florencia
     Q2378534|La Anunciación|Fra Angelico|h. 1440–1445|Museo de San Marcos, Florencia
@@ -124,7 +131,9 @@ export const MORE = {
     Q546297|Lamentación sobre Cristo muerto|Andrea Mantegna|h. 1480|Pinacoteca de Brera, Milán
     Q2265370|La batalla de San Romano|Paolo Uccello|h. 1438–1440|National Gallery, Londres
     Q1227359|Los duques de Urbino|Piero della Francesca|h. 1465–1472|Galería Uffizi, Florencia
-    Q2736379|La expulsión del paraíso|Masaccio|h. 1425|Capilla Brancacci, Florencia`),
+    Q2736379|La expulsión del paraíso|Masaccio|h. 1425|Capilla Brancacci, Florencia
+    Q735085|David|Donatello|h. 1440|Museo del Bargello, Florencia
+    Q771017|Monumento a Gattamelata|Donatello|1447–1453|Padua`),
   alto_renacimiento: list(`
     Q128910|La última cena|Leonardo da Vinci|h. 1495–1498|Santa Maria delle Grazie, Milán
     Q179900|David|Miguel Ángel|1501–1504|Galería de la Academia, Florencia
@@ -132,7 +141,8 @@ export const MORE = {
     Q474338|La dama del armiño|Leonardo da Vinci|h. 1489–1491|Museo Czartoryski, Cracovia
     Q930137|La tempestad|Giorgione|h. 1508|Gallerie dell'Accademia, Venecia
     Q269342|La Virgen de las rocas|Leonardo da Vinci|h. 1483–1486|Museo del Louvre, París
-    Q235242|Piedad del Vaticano|Miguel Ángel|1498–1499|Basílica de San Pedro, Vaticano`),
+    Q235242|Piedad del Vaticano|Miguel Ángel|1498–1499|Basílica de San Pedro, Vaticano
+    Q12960184|Templete de San Pietro in Montorio|Donato Bramante|h. 1502|Roma`),
   ren_nordico: list(`
     Q321303|El jardín de las delicias|El Bosco|h. 1490–1500|Museo del Prado, Madrid
     Q500985|Cazadores en la nieve|Pieter Bruegel el Viejo|1565|Kunsthistorisches Museum, Viena
@@ -187,7 +197,9 @@ export const MORE = {
     Q3556817|Diana saliendo del baño|François Boucher|1742|Museo del Louvre, París
     Q2629423|Joven leyendo|Jean-Honoré Fragonard|h. 1769|National Gallery of Art, Washington
     Q3228069|El cerrojo|Jean-Honoré Fragonard|h. 1777|Museo del Louvre, París
-    Q766011|La muestra de Gersaint|Antoine Watteau|1720–1721|Palacio de Charlottenburg, Berlín`),
+    Q766011|La muestra de Gersaint|Antoine Watteau|1720–1721|Palacio de Charlottenburg, Berlín
+    Q18167078|El banquete de Cleopatra|Giambattista Tiepolo|1743–1744|National Gallery of Victoria, Melbourne
+    Q19911765|Alegoría de los planetas y los continentes|Giambattista Tiepolo|1752|Museo Metropolitano, Nueva York`),
   neoclasicismo: list(`
     Q636537|La muerte de Marat|Jacques-Louis David|1793|Museos Reales de Bellas Artes, Bruselas
     Q517408|Psique reanimada por el beso del Amor|Antonio Canova|1787–1793|Museo del Louvre, París

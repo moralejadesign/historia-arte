@@ -224,6 +224,17 @@
       "url": "https://commons.wikimedia.org/wiki/File:NarmerPalette_ROM.jpg",
       "thumb": "/obras/mas/Q368138.webp",
       "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/NarmerPalette_ROM.jpg"
+    },
+    {
+      "title": "Pirámide escalonada de Zoser",
+      "artist": "Imhotep",
+      "date": "h. 2650 a. C.",
+      "museum": "Saqqara",
+      "url": "https://commons.wikimedia.org/wiki/File:Sakkara_01.jpg",
+      "thumb": "/obras/mas/Q192418.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Sakkara_01.jpg/1920px-Sakkara_01.jpg",
+      "photo": "Foto: Olaf Tausch, CC BY 3.0",
+      "license": "https://creativecommons.org/licenses/by/3.0"
     }
   ],
   "griego": [
@@ -437,6 +448,26 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/10_2023_-_Palazzo_Altemps%2C_Roma%2C_Lazio%2C_00186%2C_Italia_-_Galata_suicida_%28Ludovisi_Gaul%29_-_Arte_Ellenistica_Greca_-_Copia_Romana_-_Photo_Paolo_Villa_FO232046_ombre_gimp_bis.jpg/1920px-thumbnail.jpg",
       "photo": "Foto: Epigono di Pergamo, CC BY-SA 4.0",
       "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "Apoxiómeno",
+      "artist": "Copia romana de Lisipo",
+      "date": "Original h. 320 a. C.",
+      "museum": "Museos Vaticanos, Roma",
+      "url": "https://commons.wikimedia.org/wiki/File:Apoxyomenos_Pio-Clementino_Inv1185.jpg",
+      "thumb": "/obras/mas/Q431029.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Apoxyomenos_Pio-Clementino_Inv1185.jpg"
+    },
+    {
+      "title": "Hércules Farnesio",
+      "artist": "Copia romana de Lisipo",
+      "date": "Original s. IV a. C.",
+      "museum": "Museo Arqueológico Nacional, Nápoles",
+      "url": "https://commons.wikimedia.org/wiki/File:Herakles_Farnese_MAN_Napoli_Inv6001_n01.jpg",
+      "thumb": "/obras/mas/Q374591.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Herakles_Farnese_MAN_Napoli_Inv6001_n01.jpg/1920px-Herakles_Farnese_MAN_Napoli_Inv6001_n01.jpg",
+      "photo": "Foto: Glycon of Athens (copy), Lysippos (original type), CC BY 2.5",
+      "license": "https://creativecommons.org/licenses/by/2.5"
     }
   ],
   "romano": [
@@ -484,7 +515,7 @@
     },
     {
       "title": "Columna de Trajano",
-      "artist": "",
+      "artist": "Atribuida a Apolodoro de Damasco",
       "date": "113",
       "museum": "Roma",
       "url": "https://commons.wikimedia.org/wiki/File:Trajan_column_(Rome)_September_2015-2.jpg",
@@ -635,6 +666,26 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Grande_Mosqu%C3%A9e_de_Kairouan%2C_vue_d%27ensemble.jpg/1920px-Grande_Mosqu%C3%A9e_de_Kairouan%2C_vue_d%27ensemble.jpg",
       "photo": "Foto: weetoon66, CC BY-SA 2.0",
       "license": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "title": "Mezquita de Solimán",
+      "artist": "Mimar Sinan",
+      "date": "1550–1557",
+      "museum": "Estambul",
+      "url": "https://commons.wikimedia.org/wiki/File:S%C3%BCleymaniyeMosqueIstanbul_(cropped).jpg",
+      "thumb": "/obras/mas/Q178643.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/S%C3%BCleymaniyeMosqueIstanbul_%28cropped%29.jpg/1920px-S%C3%BCleymaniyeMosqueIstanbul_%28cropped%29.jpg"
+    },
+    {
+      "title": "Mezquita de Selim",
+      "artist": "Mimar Sinan",
+      "date": "1568–1575",
+      "museum": "Edirne",
+      "url": "https://commons.wikimedia.org/wiki/File:Edirne_7333_Nevit.JPG",
+      "thumb": "/obras/mas/Q184534.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Edirne_7333_Nevit.JPG",
+      "photo": "Foto: Nevit Dilmen, CC BY-SA 3.0",
+      "license": "http://creativecommons.org/licenses/by-sa/3.0/"
     }
   ],
   "mudejar": [
@@ -963,6 +1014,28 @@
       "url": "https://commons.wikimedia.org/wiki/File:Botticelli_-_Venus_and_Mars2.jpeg",
       "thumb": "/obras/mas/Q2293953.webp",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Botticelli_-_Venus_and_Mars2.jpeg/1920px-Botticelli_-_Venus_and_Mars2.jpeg"
+    },
+    {
+      "title": "Cúpula de la catedral de Florencia",
+      "artist": "Filippo Brunelleschi",
+      "date": "1420–1436",
+      "museum": "Florencia",
+      "url": "https://commons.wikimedia.org/wiki/File:Cupola_di_santa_maria_del_fiore_dal_campanile_di_giotto,_01.JPG",
+      "thumb": "/obras/mas/Q3699556.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Cupola_di_santa_maria_del_fiore_dal_campanile_di_giotto%2C_01.JPG",
+      "photo": "Foto: sailko, CC BY 2.5",
+      "license": "https://creativecommons.org/licenses/by/2.5"
+    },
+    {
+      "title": "Hospital de los Inocentes",
+      "artist": "Filippo Brunelleschi",
+      "date": "Desde 1419",
+      "museum": "Florencia",
+      "url": "https://commons.wikimedia.org/wiki/File:Spedale_innocenti,_veduta_01.JPG",
+      "thumb": "/obras/mas/Q1257947.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Spedale_innocenti%2C_veduta_01.JPG/1920px-Spedale_innocenti%2C_veduta_01.JPG",
+      "photo": "Foto: sailko, CC BY-SA 3.0",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0"
     }
   ],
   "quattrocento": [
@@ -1030,6 +1103,26 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/03_2015_Basilica_di_Santa_Maria_del_Carmine_%28Firenze%29-Cappella_Brancacci-Adamo_Eva_Cacciata_Paradiso_terrestre-Masaccio-_Photo_Paolo_Villa_FOTO9202bis.JPG/1920px-03_2015_Basilica_di_Santa_Maria_del_Carmine_%28Firenze%29-Cappella_Brancacci-Adamo_Eva_Cacciata_Paradiso_terrestre-Masaccio-_Photo_Paolo_Villa_FOTO9202bis.JPG",
       "photo": "Foto: Paolo Villa (photo and corrections), CC BY-SA 4.0",
       "license": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "David",
+      "artist": "Donatello",
+      "date": "h. 1440",
+      "museum": "Museo del Bargello, Florencia",
+      "url": "https://commons.wikimedia.org/wiki/File:Donatello_-_David_-_Floren%C3%A7a.jpg",
+      "thumb": "/obras/mas/Q735085.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Donatello_-_David_-_Floren%C3%A7a.jpg",
+      "photo": "Foto: original file by Patrick A. Rodgers, CC BY-SA 2.0",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "title": "Monumento a Gattamelata",
+      "artist": "Donatello",
+      "date": "1447–1453",
+      "museum": "Padua",
+      "url": "https://commons.wikimedia.org/wiki/File:Gattamelata.jpg",
+      "thumb": "/obras/mas/Q771017.webp",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Gattamelata.jpg"
     }
   ],
   "alto_renacimiento": [
@@ -1099,6 +1192,17 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Michelangelo%27s_Pieta_5450_cropncleaned_edit.jpg",
       "photo": "Foto: Stanislav Traykov, CC BY 2.5",
       "license": "https://creativecommons.org/licenses/by/2.5"
+    },
+    {
+      "title": "Templete de San Pietro in Montorio",
+      "artist": "Donato Bramante",
+      "date": "h. 1502",
+      "museum": "Roma",
+      "url": "https://commons.wikimedia.org/wiki/File:Tempietto_di_San_Pietro_in_Montorio.jpg",
+      "thumb": "/obras/mas/Q12960184.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Tempietto_di_San_Pietro_in_Montorio.jpg/1920px-Tempietto_di_San_Pietro_in_Montorio.jpg",
+      "photo": "Foto: Labicanense, CC BY 4.0",
+      "license": "https://creativecommons.org/licenses/by/4.0"
     }
   ],
   "ren_nordico": [
@@ -1553,6 +1657,24 @@
       "url": "https://commons.wikimedia.org/wiki/File:Gersaint.jpg",
       "thumb": "/obras/mas/Q766011.webp",
       "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Gersaint.jpg"
+    },
+    {
+      "title": "El banquete de Cleopatra",
+      "artist": "Giambattista Tiepolo",
+      "date": "1743–1744",
+      "museum": "National Gallery of Victoria, Melbourne",
+      "url": "https://commons.wikimedia.org/wiki/File:Giambattista_Tiepolo_-_The_Banquet_of_Cleopatra_-_Google_Art_Project.jpg",
+      "thumb": "/obras/mas/Q18167078.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Giambattista_Tiepolo_-_The_Banquet_of_Cleopatra_-_Google_Art_Project.jpg/1920px-Giambattista_Tiepolo_-_The_Banquet_of_Cleopatra_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": "Alegoría de los planetas y los continentes",
+      "artist": "Giambattista Tiepolo",
+      "date": "1752",
+      "museum": "Museo Metropolitano, Nueva York",
+      "url": "https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Tiepolo_-_Allegory_of_the_Planets_and_Continents.jpg",
+      "thumb": "/obras/mas/Q19911765.webp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Giovanni_Battista_Tiepolo_-_Allegory_of_the_Planets_and_Continents.jpg/1920px-Giovanni_Battista_Tiepolo_-_Allegory_of_the_Planets_and_Continents.jpg"
     }
   ],
   "neoclasicismo": [

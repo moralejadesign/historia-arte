@@ -1,0 +1,5 @@
+Inter: Copyright The Inter Project Authors (https://github.com/rsms/inter)
+Geist Mono: Copyright The Geist Project Authors (https://github.com/vercel/geist-font)
+
+Ambas bajo SIL Open Font License 1.1: https://openfontlicense.org
+Inter es una versión recortada (pesos 400 y 600); las dos van sin sustituciones OpenType. Solo se usan para generar las imágenes de redes.

@@ -633,8 +633,9 @@ a.photo-credit:hover { color: var(--fg); text-decoration: underline; }
 .a-top .p-desc { margin-top: 0; }
 .a-portrait { margin: 0 0 20px; width: 180px; }
 .a-portrait img { display: block; width: 180px; height: 180px; border-radius: 3px; }
-img[src^="/artistas/"] { background: none; }
-.a-portrait img { image-rendering: pixelated; } /* 90 px de rejilla: el doble exacto; en las listas se suaviza */
+/* Caras de 30 × 30: a 180 y 60 px cada píxel mide un número entero */
+img[src^="/artistas/"] { background: none; image-rendering: pixelated; }
+.ix-hit img[src^="/artistas/"] { height: 60px; }
 .a-portrait figcaption { margin-top: 6px; font-size: 11px; }
 @container (min-width: 520px) {
   .a-top:not(.solo) { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 0 28px; align-items: start; }

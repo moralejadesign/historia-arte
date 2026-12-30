@@ -4,7 +4,7 @@ import { ImageResponse } from "next/og";
 import sharp from "sharp";
 import { initialsPath } from "@/components/ArtistThumb";
 import { LINES, PIXELS } from "@/components/Headline";
-import { ARTISTS, artistFor, mainMovement, portraits, type Artist } from "./artists";
+import { artistFor, mainMovement, portraits, type Artist } from "./artists";
 import { getExtras } from "./extras";
 import { LAYOUT, fmtRange, type Node } from "./timeline";
 
@@ -132,29 +132,6 @@ export async function artistOG(a: Artist) {
       <Column kicker={LAYOUT.byId[mainMovement(a)].name} title={a.name} lines={[a.dates]} max={104} height={312} />
       <div style={{ display: "flex", position: "absolute", right: 0, top: 0, width: PANEL, height: OG_SIZE.height, background: ACCENT, alignItems: "center", justifyContent: "center" }}>
         <img src={await face(a, 510)} width={510} height={510} alt="" />
-      </div>
-    </Page>,
-  );
-}
-
-/** Portada: el titular y un muro de caras, con una destacada. */
-export async function homeOG(slugs: string[], featured: string) {
-  const wall = await Promise.all(slugs.map(async (slug) => ({ slug, src: await face(ARTISTS.find((a) => a.slug === slug)!, 90) })));
-  return render(
-    <Page>
-      <div style={{ display: "flex", flexDirection: "column", justifyContent: "space-between", paddingLeft: PAD, paddingTop: PAD - 6, paddingBottom: PAD - 6 }}>
-        <Mono color={KICKER}>40.000 años</Mono>
-        <div style={{ display: "flex", flexDirection: "column", marginLeft: -6 }}>
-          {LINES.map((l) => <Mixed key={l} text={l} size={121} />)}
-        </div>
-        <Mono>{`${LAYOUT.nodes.length} corrientes · ${ARTISTS.length} artistas`}</Mono>
-      </div>
-      <div style={{ display: "flex", flexWrap: "wrap", position: "absolute", right: 0, top: 0, width: 540, height: 630 }}>
-        {wall.map(({ slug, src }) => (
-          <div key={slug} style={{ display: "flex", width: 108, height: 105, alignItems: "center", justifyContent: "center", background: slug === featured ? ACCENT : "#000" }}>
-            <img src={src} width={90} height={90} alt="" />
-          </div>
-        ))}
       </div>
     </Page>,
   );

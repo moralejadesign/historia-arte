@@ -1,6 +1,6 @@
 // Busca en Wikidata las fechas y el retrato de cada artista de lib/artists.ts, guarda los originales en .cache/retratos
 // y sus créditos en lib/portraits.json. Solo se usan imágenes de dominio público o con licencia abierta.
-// Después, scripts/pixel-portraits/draw.mjs los convierte en los retratos de píxeles que muestra el sitio.
+// Sirven de referencia para describir los rasgos en scripts/faces/faces.txt, con los que faces/draw.mjs dibuja las caras del sitio.
 // Uso: node scripts/portraits.mjs [--fechas | --lista] · --fechas solo compara los años; --lista muestra los archivos que faltan por descargar.
 import fs from "node:fs";
 import sharp from "sharp"; // viene con Next

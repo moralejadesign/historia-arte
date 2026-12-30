@@ -1,0 +1,171 @@
+# artista | rasgos
+# f: forma de la cara · h: pelo estilo/volumen/lados/hasta la fila/línea de nacimiento · b: barba · m: bigote · br: cejas · e: ojos · n: nariz · o: boca · g: gafas · hat: sombrero
+# light: pelo claro o canoso (solo contorno y mechones) · curly: rizado · w: arrugas · bags: ojeras · cig: cigarrillo · dy: desplaza el dibujo
+agnes-martin | f:round h:fringe/2/2/15/7 light curly br:thin o:smile w
+ai-weiwei | f:round h:M/1/0/13/8 b:full,soft m:thick br:thin e:gap
+alberto-burri | f:square h:partR/1/1/14/9 light m:thick br:thick w o:sad
+alberto-durero | f:long h:center/2/4/29/8 curly b:full,soft m:down br:thin
+aleksandr-rodchenko | f:oval h:none br:angry cig o:line w n:big
+alphonse-mucha | f:square h:sweepR/3/1/15/8 b:goatee m:handle br:thick
+ana-mendieta | f:oval h:center/2/4/27/9 br:thick e:big o:lips
+andre-derain | f:round h:partL/1/0/15/8 br:thick n:big o:sad
+andy-warhol | f:long h:fringe/3/2/14/9 light g:round o:lips
+anselm-kiefer | f:long h:bald/0/0/13/8 g:round br:flat o:line
+antoine-watteau | f:long h:center/3/5/27/7 light curly br:thin o:lips n:long
+antoni-gaudi | f:oval h:partR/2/1/16/9 b:full m:thick br:thick
+antoni-tapies | f:square h:sweepL/3/2/16/9 curly g:rect br:thick o:line
+antonio-canova | f:long h:M/1/1/17/8 br:flat o:line n:long
+arman | f:round h:none br:thick o:line n:big
+artemisia-gentileschi | f:round h:center/1/3/25/11 hat:turban br:arch o:lips
+barnett-newman | f:round h:bald/0/2/16/10 light m:walrus br:thick bags
+bartolome-esteban-murillo | f:oval h:M/2/4/26/8 m:thin b:tip br:arch
+beatriz-gonzalez | f:oval h:fringe/2/2/18/10 br:none e:big o:smile w
+berthe-morisot | f:oval h:center/4/2/24/9 curly br:flat o:lips
+bridget-riley | f:point h:fringe/3/2/16/11 br:none e:big o:lips n:small
+camille-corot | f:square h:sweepL/2/1/14/8 light br:angry o:sad n:big
+camille-pissarro | f:oval h:bald/0/3/17/9 light b:long,light m:walrus br:thick dy:0
+caravaggio | f:oval h:partL/3/3/18/9 curly m:down b:goatee br:thick e:big
+carlos-cruz-diez | f:oval h:sweepR/3/3/17/9 light curly b:full,light m:walrus br:thick
+caspar-david-friedrich | f:point h:fringe/2/2/18/8 curly b:none br:arch n:long o:line
+claude-monet | f:oval h:round/1/0/14/7 light b:long m:thick br:thick
+dante-gabriel-rossetti | f:oval h:M/2/4/19/7 curly b:goatee m:down br:flat bags
+david-alfaro-siqueiros | f:long h:round/3/2/14/8 curly br:thick n:long e:big o:sad
+david-bomberg | f:oval h:none hat:bowler b:full m:thick br:thick
+diego-rivera | f:round h:M/3/1/13/8 curly br:thin e:big bags o:wide n:big
+diego-velazquez | f:oval h:center/3/5/23/8 m:dali br:thick
+donald-judd | f:square h:sweepR/1/1/15/8 b:full m:thick br:flat
+donatello | f:oval h:flat/0/1/16/10 hat:skull b:full,soft m:down br:flat
+donato-bramante | f:round h:bald/1/3/17/7 curly br:angry n:big o:sad w
+doris-salcedo | f:oval h:round/4/5/17/8 curly br:arch e:big o:smile
+duccio | f:long h:flat/0/2/18/10 hat:beretR br:angry n:long w o:sad
+edgar-degas | f:oval h:partR/2/2/17/9 br:flat e:lid o:lips b:none m:thin
+edouard-vuillard | f:long h:sweepR/2/0/15/9 b:full,soft m:thick br:flat
+edvard-munch | f:long h:bald/0/1/15/10 br:angry n:long o:line chin
+edward-burne-jones | f:long h:partL/1/2/17/8 b:long m:down br:sad
+egon-schiele | f:point h:flat/4/1/13/7 br:arch e:big n:std o:lips
+el-bosco | f:square h:flat/0/2/19/10 light hat:skull br:angry w bags o:sad n:big
+el-greco | f:point h:bald/0/1/15/11 b:full,light m:down br:sad e:big n:long
+el-lissitzky | f:oval h:M/1/0/14/8 br:thick n:long o:line
+erich-heckel | f:long h:partL/3/1/14/8 br:angry n:long o:line chin
+ernst-ludwig-kirchner | f:long h:center/1/1/16/7 br:flat e:big o:lips
+eugene-delacroix | f:oval h:partR/3/3/19/10 curly m:thin br:thick
+filippo-brunelleschi | f:oval h:none hat:hood br:thin e:lid n:long o:line
+filippo-tommaso-marinetti | f:round h:bald/0/0/14/8 m:handle br:thick e:big o:line
+francisco-de-goya | f:round h:M/1/3/19/7 light curly br:thick bags o:sad n:big
+francisco-de-zurbaran | f:long h:bald/0/2/25/10 b:full m:down br:flat n:long
+francois-boucher | f:round h:round/3/4/19/8 light curly br:arch o:smile
+frans-hals | f:oval h:flat/1/4/21/10 curly hat:wide m:handle b:goatee br:flat bags
+frantisek-kupka | f:long h:sweepR/3/2/14/7 m:brush br:thick w bags
+franz-kline | f:square h:sweepL/2/1/14/8 m:thin br:thick o:line
+franz-marc | f:square h:sweepL/2/0/14/9 br:thick n:long o:line
+gentile-da-fabriano | f:square h:flat/0/2/18/10 curly hat:turban br:angry o:line w
+georg-baselitz | f:round h:round/1/0/14/7 light b:goatee br:thick n:big o:line
+george-grosz | f:round h:M/1/0/14/8 br:angry o:smirk n:big
+george-maciunas | f:oval h:M/1/0/13/8 g:round o:line
+georges-braque | f:square h:center/3/1/14/10 curly br:thick o:line
+georges-seurat | f:oval h:round/3/1/15/7 curly b:long m:thick br:flat
+gerrit-rietveld | f:square h:sweepR/3/1/13/8 br:flat e:shut o:smile n:big
+giacomo-balla | f:long h:sweepR/2/1/15/8 m:handle b:tip br:thick
+gian-lorenzo-bernini | f:point h:center/2/3/20/9 curly m:thin b:tip br:thick e:big
+gino-severini | f:oval h:flat/0/0/14/10 hat:bowler g:mono br:flat o:line
+giotto | f:square h:none hat:hood br:angry o:sad n:big w
+gustav-klimt | f:round h:bald/0/3/15/6 curly b:full m:thick br:flat
+gustave-courbet | f:oval h:partL/2/4/19/8 b:long m:thick br:flat
+gustave-moreau | f:long h:sweepL/2/2/17/8 b:full,soft m:down br:flat
+hannah-hoch | f:round h:sweepR/2/2/17/11 light br:thin e:big bags w o:line
+helen-frankenthaler | f:oval h:sweepL/3/3/19/9 curly g:rect br:thin o:smile
+henri-de-toulouse-lautrec | f:oval h:flat/0/0/14/10 hat:bowler g:small b:full m:thick br:thick
+henri-matisse | f:oval h:bald/0/1/14/9 light g:round b:full,light m:thick br:thick
+hilma-af-klint | f:oval h:center/2/1/14/9 bun br:arch o:line n:std
+holly-herndon | f:oval h:fringe/2/2/20/11 br:none e:big o:smile n:small
+honore-daumier | f:round h:sweepL/2/4/19/7 light br:angry n:big o:sad
+j-m-w-turner | f:oval h:center/2/2/18/8 light curly br:arch e:big o:lips n:long
+jackson-pollock | f:square h:bald/0/0/13/7 br:angry e:lid w o:sad cig
+jacques-louis-david | f:oval h:fringe/3/3/19/8 curly br:thick e:big o:smirk
+jan-van-eyck | f:long h:none hat:turban br:thin e:lid o:line n:long w
+jannis-kounellis | f:square h:sweepL/3/3/17/7 light curly m:thick br:thick n:big
+jean-auguste-dominique-ingres | f:round h:partL/3/2/16/10 curly br:arch e:big o:lips
+jean-dubuffet | f:square h:none br:flat bags w o:smile n:big
+jean-francois-millet | f:oval h:sweepR/3/1/16/8 b:long m:walrus br:thick
+jean-honore-fragonard | f:square h:round/1/0/14/8 light br:arch bags w o:line n:big
+jean-michel-basquiat | f:oval h:round/3/1/13/8 curly locks br:thick e:big o:smile n:big
+jesus-rafael-soto | f:square h:sweepR/2/2/16/8 light m:thick br:thick w
+johannes-vermeer | f:oval h:flat/1/4/22/10 curly hat:beretL br:arch o:smile
+john-everett-millais | f:long h:M/2/2/20/6 curly br:flat o:line n:long
+jose-clemente-orozco | f:square h:sweepR/3/1/13/8 g:round m:thick br:thick o:line
+jose-de-ribera | f:oval h:center/2/4/22/8 m:handle b:tip br:thick
+joseph-beuys | f:long h:none hat:wide br:sad e:big n:long w o:line
+joseph-kosuth | f:long h:none hat:bowler g:round b:goatee o:line
+juan-gris | f:oval h:peak/3/1/15/8 br:thick e:big o:lips
+kara-walker | f:oval h:round/1/0/13/7 br:arch e:big o:smile
+karl-schmidt-rottluff | f:long h:partR/1/0/14/7 g:small b:goatee m:brush br:flat
+kazimir-malevich | f:square h:sweepL/2/2/15/9 br:angry o:sad n:big
+keith-haring | f:long h:M/2/0/13/7 curly g:round o:line n:long
+laszlo-moholy-nagy | f:oval h:sweepL/2/1/14/9 g:round br:thick o:line n:long
+lee-krasner | f:oval h:sweepR/2/3/21/10 light br:thin e:big o:lips w n:big
+leonardo-da-vinci | f:oval h:bald/1/4/27/9 light b:long,light m:walrus br:thick n:long
+leonora-carrington | f:long h:sweepL/3/2/15/9 curly br:thick e:big o:lips
+liubov-popova | f:oval h:center/2/3/20/11 br:flat o:smile e:big
+man-ray | f:point h:M/3/1/13/9 curly br:thick e:big w o:line
+marcel-duchamp | f:long h:sweepL/2/0/14/7 br:flat n:long o:smirk
+marina-abramovic | f:long h:sweepR/2/3/24/8 br:thick e:big n:long o:lips
+mario-merz | f:round h:bald/1/4/19/7 light curly br:thick n:big o:line w
+marisol-escobar | f:oval h:sweepR/2/4/23/9 br:arch e:big n:long o:lips
+mark-rothko | f:round h:bald/1/1/15/6 g:round br:thick o:line n:big
+masaccio | f:round h:round/3/2/16/9 curly br:thick e:big n:long o:line
+maurice-de-vlaminck | f:round h:sweepL/2/1/14/8 br:thin e:gap n:big o:wide cig
+max-ernst | f:square h:sweepR/2/2/15/6 light br:angry n:long o:sad w
+michelangelo-pistoletto | f:square h:round/0/0/14/7 light b:full,light m:thick br:thick
+miguel-angel | f:oval h:round/2/2/16/8 curly b:full m:down br:flat n:big w
+nam-june-paik | f:oval h:flat/4/0/13/7 br:thick e:gap o:line n:std
+niki-de-saint-phalle | f:long h:center/1/3/20/9 br:arch e:big o:lips
+odilon-redon | f:oval h:none hat:beretR b:full m:thick br:flat
+oskar-kokoschka | f:long h:fringe/1/0/14/9 br:thick e:big n:big o:lips
+otto-dix | f:square h:sweepL/2/0/14/7 br:angry w o:sad n:std chin
+pablo-picasso | f:round h:none hat:cap br:thin e:big n:big o:line w
+parmigianino | f:oval h:center/1/3/20/8 br:arch e:big o:lips n:small
+paul-cezanne | f:oval h:bald/1/4/16/7 curly b:full m:walrus br:thick
+paul-gauguin | f:oval h:sweepR/3/2/15/9 curly m:handle b:goatee br:flat e:lid n:big
+paul-klee | f:square h:flat/1/0/14/8 b:full,soft m:thick br:thick e:big
+paul-serusier | f:oval h:M/1/0/14/8 b:goatee m:handle br:flat
+paul-signac | f:round h:bald/0/1/15/10 b:goatee m:walrus br:thick bags
+peter-paul-rubens | f:oval h:flat/0/2/16/10 curly hat:wide b:full,soft m:handle br:arch
+piero-della-francesca | f:square h:round/4/3/15/9 curly br:sad e:shut o:lips n:big
+pierre-auguste-renoir | f:long h:M/2/1/16/8 b:full,soft m:thick br:flat w
+pierre-bonnard | f:oval h:round/3/1/17/9 curly g:small b:full,soft br:flat o:lips
+piet-mondrian | f:point h:sweepL/4/3/15/8 curly m:handle br:thick
+pieter-bruegel | f:long h:flat/1/4/19/9 light curly hat:skull b:long,light m:down br:thick
+pontormo | f:long h:round/2/2/16/8 curly b:long m:down br:sad bags
+rafael | f:oval h:flat/1/3/25/10 hat:beretR br:arch e:big n:small o:lips
+rafael-lozano-hemmer | f:oval h:M/2/1/15/7 curly g:rect b:full,soft m:thin
+refik-anadol | f:round h:sweepR/4/0/13/7 g:round o:smile
+rembrandt | f:round h:flat/0/4/19/10 light curly hat:beretL br:flat m:thin bags n:big w
+remedios-varo | f:long h:sweepR/4/3/17/8 curly br:arch e:big n:long o:lips
+rene-magritte | f:square h:sweepL/1/1/14/7 light br:flat o:line w
+richard-hamilton | f:long h:bald/0/3/17/8 light curly b:full,light m:thick br:thin
+richard-long | f:long h:round/0/0/13/7 light br:thin n:long o:line w
+robert-delaunay | f:oval h:sweepL/3/1/15/9 br:flat e:lid o:lips
+robert-smithson | f:long h:center/2/3/20/9 g:rect o:line
+roy-lichtenstein | f:long h:sweepL/2/1/15/9 br:thin e:big n:long o:smirk
+salvador-dali | f:point h:sweepR/2/1/15/8 m:dali br:arch e:big o:none
+sandro-botticelli | f:square h:center/2/4/20/8 light curly br:flat e:lid o:lips n:long
+simone-martini | f:long h:round/2/3/19/9 curly b:full,soft m:down br:angry n:long
+sol-lewitt | f:oval h:round/2/0/13/8 g:rect o:smile n:big
+sonia-delaunay | f:round h:center/2/1/14/10 bun br:thick o:lips
+sougwen-chung | f:oval h:center/1/3/27/8 bun br:flat e:gap o:lips n:small
+theo-van-doesburg | f:oval h:flat/0/0/14/11 hat:army br:flat o:line cig
+theodore-gericault | f:oval h:none hat:skull b:full,soft br:arch e:big n:long
+theodore-rousseau | f:oval h:bald/1/2/16/7 curly b:long m:walrus br:flat
+tristan-tzara | f:round h:partR/2/0/14/8 g:mono br:flat o:lips
+umberto-boccioni | f:point h:M/1/0/14/8 br:thick n:long o:sad
+vasili-kandinsky | f:oval h:partL/2/0/14/8 g:small br:flat o:line
+victor-horta | f:oval h:partR/2/1/15/9 m:walrus b:goatee br:thick
+victor-vasarely | f:oval h:sweepR/2/1/14/8 br:flat e:big o:lips
+vincent-van-gogh | f:point h:round/1/1/15/7 light b:full m:thick br:angry
+vladimir-tatlin | f:oval h:sweepR/1/0/14/9 light br:thin e:big o:lips n:big
+walter-gropius | f:square h:M/1/0/14/8 br:thick n:std o:sad w
+willem-de-kooning | f:long h:sweepR/2/3/17/8 light br:angry n:long w o:line
+wyndham-lewis | f:oval h:center/3/3/17/9 m:handle cig br:flat e:big
+yayoi-kusama | f:round h:fringe/3/3/19/11 br:none e:big o:line n:small
+yoko-ono | f:round h:flat/0/2/18/10 hat:wide g:dark o:smile
+yves-klein | f:oval h:M/2/0/14/9 br:thick e:big n:long o:lips

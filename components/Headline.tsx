@@ -1,6 +1,6 @@
 // Titular en letra limpia con algunas letras en píxeles. La altura de las mayúsculas de Inter es 8/11 del cuerpo:
 // con 8 píxeles de alto, cada uno mide 1/11, casi lo mismo que el trazo de las demás letras.
-const PIXELS: Record<string, string[]> = {
+export const PIXELS: Record<string, string[]> = {
   O: ["..####..", ".#....#.", "#......#", "#......#", "#......#", "#......#", ".#....#.", "..####.."],
   A: ["...#...", "..#.#..", "..#.#..", ".#...#.", ".#...#.", ".#####.", "#.....#", "#.....#"],
   D: ["#####..", "#....#.", "#.....#", "#.....#", "#.....#", "#.....#", "#....#.", "#####.."],
@@ -16,7 +16,7 @@ function Pixel({ letter }: { letter: string }) {
 /** Texto en mayúsculas; cada letra entre corchetes se dibuja en píxeles. */
 const Letters = ({ text }: { text: string }) => text.split(/\[|\]/).map((part, i) => (i % 2 ? <Pixel key={i} letter={part} /> : part));
 
-const LINES = ["HIST[O]RI[A]", "[D]EL A[R]TE"];
+export const LINES = ["HIST[O]RI[A]", "[D]EL A[R]TE"];
 
 export function Headline({ as: Tag }: { as: "h1" | "div" }) {
   return (

@@ -418,7 +418,8 @@ a.photo-credit:hover { color: var(--fg); text-decoration: underline; }
   transition: color 0.2s, padding 0.3s var(--ease);
 }
 .ix-row:hover { color: var(--accent); padding-left: 6px; }
-.ix-row.sec { font-size: 13px; font-weight: 400; color: #b4b4b0; padding-left: 18px; border-top-color: transparent; }
+/* Relativa: la flecha se coloca respecto a su fila y se desplaza con ella */
+.ix-row.sec { position: relative; font-size: 13px; font-weight: 400; color: #b4b4b0; padding-left: 18px; border-top-color: transparent; }
 .ix-row.sec::before { content: "↳"; position: absolute; margin-left: -16px; color: #555; }
 .ix-row.sec:hover { color: var(--accent); padding-left: 24px; }
 .ix-row span:last-child { font-family: var(--mono); text-transform: uppercase; font-size: 10.5px; color: var(--muted); white-space: nowrap; padding-top: 3px; }
